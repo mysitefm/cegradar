@@ -61,7 +61,7 @@ add('bn-liwo', [
  ('2026-03-04', 'hír', "A B+N Csoport LIWO Group néven folytatja; 9 országban, közel 30 000 fővel, kb. 21 000 helyszínen.", 'egy forrás', [("Xpatloop – B+N becomes LIWO Group", "https://xpatloop.com/channels/2026/specials/hungarys-b-plus-n-rebranding-to-liwo-group.html")]),
  ('2026', 'háttér', "Magyarországon kb. 16 000 munkavállaló.", 'egy forrás', [("Xpatloop – LIWO Group Hungary", "https://xpatloop.com/channels/2026/specials/liwo-group-hungary-scaled-from-a-family-home-to-a-regional-giant.html")]),
  ('2026', 'háttér', "Kapcsolat: Kokas János, Head of Hard FM Hungary (Portfolio Property Investment Forum 2026 előadó).", 'egy forrás', [("Portfolio – Property Investment Forum 2026 program", "https://www.portfolio.hu/en/events/conference-property/property-investment-forum-2026/2034/program")]),
- ('2026-05-01', 'háttér', "Az új egészségügyi miniszter, Hegedűs Zsolt Semmelweis-rendet hozott létre a kórházi fertőzések visszaszorítására, a takarításért felelősöket is bevonva. A kórházi takarítás így politikailag figyelt terület (Claude értékelése, nem a LIWO-ról szóló hír).", 'egy forrás',
+ ('2026-05-01', 'háttér', "Az új egészségügyi miniszter, Hegedűs Zsolt Semmelweis-rendet hozott létre a kórházi fertőzések visszaszorítására, a takarításért felelősöket is bevonva. A kórházi takarítás így politikailag figyelt terület (értékelés, nem a LIWO-ról szóló hír).", 'egy forrás',
   [("444 – Semmelweis-rend", "https://444.hu/2026/05/01/lex-guriga-utan-jon-a-semmelweis-rend-az-o-dolguk-lesz-hogy-mindig-legyen-wc-papir-es-szappan-a-korhazakban")]),
 ])
 add('future-fm', [

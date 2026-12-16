@@ -33,7 +33,7 @@ def company(cid, **k):
         "news": k.get("news", []),
         "state": k["state"], "political": k["political"],
         "risk": {"rating": k["rating"], "scores": [{"dim": d, "score": s, "why": w} for d, (s, w) in zip(DIMS, k["scores"])],
-                 "overall": k["overall"], "forJobSeeker": k["forJob"], "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."},
+                 "overall": k["overall"], "forJobSeeker": k["forJob"], "method": "Értékelés a hivatkozott források alapján, nem tényállítás."},
         "checks": k["checks"], "myNotes": k.get("notes", ""), "sources": k["sources"],
     }
     return c

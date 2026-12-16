@@ -284,7 +284,7 @@
     ],
     "overall": "Alacsony politikai kockázat. A helyi létszám csökken.",
     "forJobSeeker": "Kis magyar létszám. Nagyvállalati FM-szerződés (IFM) esetén lehet vezetői igény, ezt az álláshirdetések mutatják meg.",
-    "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+    "method": "Értékelés a hivatkozott források alapján, nem tényállítás."
   },
   "checks": [
     {

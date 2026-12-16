@@ -764,7 +764,7 @@
   ],
   "overall": "Alacsony politikai és állami kockázat, közepes üzleti kockázat (autóipari függés, várható tulajdonosváltás).",
   "forJobSeeker": "Állami kitettség nem korlátozza. Tulajdonosváltásnál vezetői átszervezés várható, ez kockázat és lehetőség is. A BMW debreceni bővülés miatt ott épít szervezetet.",
-  "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+  "method": "Értékelés a hivatkozott források alapján, nem tényállítás."
  },
  "checks": [
   {

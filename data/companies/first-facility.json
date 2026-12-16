@@ -286,7 +286,7 @@
     ],
     "overall": "Kevés adat. Politikai kockázat nem található, a pénzügyi helyzet ismeretlen.",
     "forJobSeeker": "Kisebb szereplő. Érdemes a cégjegyzékből lekérni a tulajdonost és a beszámolót, mielőtt foglalkozol vele.",
-    "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+    "method": "Értékelés a hivatkozott források alapján, nem tényállítás."
   },
   "checks": [
     {

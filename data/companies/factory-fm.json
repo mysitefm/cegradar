@@ -249,7 +249,7 @@
     ],
     "overall": "Kis cég, vezetői szerephez valószínűleg kicsi.",
     "forJobSeeker": "Kis létszám, ezért csak akkor érdekes, ha nő, vagy ha az azonosítás nem ez a cég.",
-    "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+    "method": "Értékelés a hivatkozott források alapján, nem tényállítás."
   },
   "checks": [
     {

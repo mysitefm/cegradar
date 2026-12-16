@@ -249,7 +249,7 @@
   ],
   "overall": "Alacsony kockázat; kis, tulajdonosi oldali üzemeltető szervezet.",
   "forJobSeeker": "Tulajdonosi oldali üzemeltetésvezető vagy park-üzemeltetési igazgató szerep lehet. Kis csapat, de nagy, egyedi ingatlanegyüttes.",
-  "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+  "method": "Értékelés a hivatkozott források alapján, nem tényállítás."
  },
  "checks": [
   {

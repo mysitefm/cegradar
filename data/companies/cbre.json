@@ -369,7 +369,7 @@
   ],
   "overall": "Alacsony kockázat. Az FM-ág külön cégben (GWS) van.",
   "forJobSeeker": "FM-vezetői szerep inkább a CBRE Global Workplace Solutions Kft.-nél lehet, ennek adatait érdemes külön felvenni.",
-  "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+  "method": "Értékelés a hivatkozott források alapján, nem tényállítás."
  },
  "checks": [
   {

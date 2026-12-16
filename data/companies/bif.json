@@ -377,7 +377,7 @@
   ],
   "overall": "Pénzügyileg erős, politikailag exponált tulajdonosú ingatlancég. Az üzleti kockázat alacsony, a megítélési kockázat közepes.",
   "forJobSeeker": "Kis létszámú (66 fő) ingatlantulajdonos, saját üzemeltetéssel. Üzemeltetési vagy asset-vezetői szerep lehet, de a szervezet kicsi.",
-  "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+  "method": "Értékelés a hivatkozott források alapján, nem tényállítás."
  },
  "checks": [
   {

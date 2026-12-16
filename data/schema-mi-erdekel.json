@@ -385,7 +385,7 @@
       "category": "Kockázat",
       "path": "risk.scores[]",
       "period": "aktuális",
-      "source": "Claude értékelése a fenti, forrással ellátott adatokból",
+      "source": "Értékelés a fenti, forrással ellátott adatok alapján",
       "backup": "–",
       "refresh": "minden frissítéskor",
       "priority": "kötelező",
@@ -420,6 +420,6 @@
       "Tulajdonosi stabilitás",
       "Ügyfél- és ágazati koncentráció"
     ],
-    "note": "A pontszám Claude értékelése a hivatkozott tényekből, nem tényállítás. Politikai kapcsolatként csak forrással dokumentált tény vagy megnevezett szereplő állítása szerepelhet."
+    "note": "A pontszám a hivatkozott tényeken alapuló értékelés, nem tényállítás. Politikai kapcsolatként csak forrással dokumentált tény vagy megnevezett szereplő állítása szerepelhet."
   }
 }

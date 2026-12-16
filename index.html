@@ -113,7 +113,6 @@ main{padding:22px max(3vw,16px) 48px}
     <label for="q">Keresés a cégek között · sorrend: 2025-ös árbevétel</label>
     <input id="q" type="search" placeholder="Cégnév, szegmens, város" autocomplete="off">
     <ul class="list" id="list"></ul>
-    <p class="hint">Új cég vagy frissítés: írd be a chatbe, hogy „vedd fel a Cégradarba: …” vagy „frissítsd a Leadecet”.</p>
   </aside>
   <main id="main"><p>Betöltés…</p></main>
 </div>
@@ -263,7 +262,7 @@ function renderCompany(c){
   <section class="head">
     <div><h2>${esc(c.name)}</h2><p class="sum">${esc(c.summary)}</p>
       <div class="chips"><span class="chip">${esc(c.segment)}</span><span class="chip hot">Prioritás: ${esc(c.priority)}</span><span class="chip">Státusz: ${esc(c.status)}</span></div></div>
-    <div class="act"><button class="btn" id="refresh" type="button">Frissítés kérése</button><span id="rmsg">Adatok frissítve: ${esc(c.updated)}</span></div>
+    <div class="act"><span id="rmsg">Adatok frissítve: ${esc(c.updated)}</span></div>
   </section>
   <section class="kpis">
     ${kpi('Árbevétel '+last.year+', Mrd Ft',last.revenue,prev?.revenue,mrd)}
@@ -376,18 +375,13 @@ function renderCompany(c){
   <section class="sec"><h3>Források</h3>
     <ol class="src">${Object.entries(c.sources).map(([k,s])=>`<li value="${esc(k.replace('s',''))}"><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join('')}</ol>
   </section>`;
-  $('refresh').addEventListener('click',async()=>{
-    const t=`Frissítsd a Cégradarban a(z) ${c.name} adatlapját: pénzügyek, létszám, vezetők, állások, hírek, forrásokkal.`;
-    try{await navigator.clipboard.writeText(t);$('rmsg').textContent='Kérés kimásolva, illeszd be a chatbe.';}
-    catch(e){$('rmsg').textContent='Írd be a chatbe: '+t;}
-  });
 }
 
 function renderSchema(){
   const cats=schema.categories;
   const covs=index.companies.map(x=>({x,c:cache[x.id]})).filter(o=>o.c);
   $('main').innerHTML=`
-  <section class="head"><div><h2>Mi érdekel egy cégről</h2><p class="sum">${esc(schema.description)} Új adatpontot a chatben tudsz kérni, például: „vedd fel a Mi érdekel listába a közbeszerzéseket”.</p></div>
+  <section class="head"><div><h2>Mi érdekel egy cégről</h2><p class="sum">${esc(schema.description)}</p></div>
     <div class="act"><span>Séma: v${esc(schema.version)}, ${esc(schema.updated)}</span><span>${schema.fields.filter(f=>f.active).length} aktív adatpont</span></div></section>
   ${covs.length?`<div class="panel" style="margin-top:20px">${covs.map(({x,c})=>{const v=coverage(c);return `<div class="meter" style="margin:4px 0"><b style="min-width:9em">${esc(x.name)}</b><div class="tr"><span style="width:${(v.ok/v.all*100).toFixed(0)}%"></span></div><span class="num">${v.ok} / ${v.all}</span></div>`}).join('')}</div>`:''}
   <div class="grid2"><div class="panel"><h3>Ellenőrzési jelölések</h3><dl class="dl">${Object.entries(schema.verification||{}).map(([k,v])=>`<dt>${badge(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl></div>
@@ -484,7 +478,7 @@ function heat(list){
  const rows=list.filter(c=>c.risk?.scores?.length).sort((a,b)=>riskAvg(b)-riskAvg(a));
  return `<div class="scroll"><table class="hm"><thead><tr><th>Cég</th>${dims.map((d,i)=>`<th class="d" title="${esc(d)}">${esc(short[i]||d)}</th>`).join('')}<th class="d">Átlag</th></tr></thead><tbody>
  ${rows.map(c=>{const sc=dims.map(d=>c.risk.scores.find(s=>s.dim===d));return `<tr data-go="${esc(c.id)}" style="cursor:pointer"><td>${esc(shortName(c.name))}</td>${sc.map((s,i)=>{const v=s?.score;const pct=v?[0,12,30,50,72,95][v]:0;return `<td class="c" ${tipAttr(`${c.name}\n${dims[i]}: ${v??'–'}/5\n${s?.why||''}`)} style="background:color-mix(in oklab,var(--brick) ${pct}%,var(--panel));color:${v>=4?'#fff':'var(--ink)'}">${v??'–'}</td>`}).join('')}<td class="c"><b>${riskAvg(c).toLocaleString('hu-HU',{maximumFractionDigits:1})}</b></td></tr>`}).join('')}
- </tbody></table></div><p class="foot">1 = alacsony, 5 = magas kockázat. Claude értékelése a hivatkozott forrásokból, nem tényállítás.</p>`;
+ </tbody></table></div><p class="foot">1 = alacsony, 5 = magas kockázat. Értékelés a hivatkozott források alapján, nem tényállítás.</p>`;
 }
 
 function renderStats(){

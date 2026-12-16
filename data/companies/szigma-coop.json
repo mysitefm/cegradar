@@ -428,7 +428,7 @@
     ],
     "overall": "Alacsony kockázat. Kicsi, nagyon nyereséges épületgépész cég; az üzemeltetési üzletág súlya nem ismert.",
     "forJobSeeker": "Neked releváns: ipari (gyári) épületgépészet és karbantartás Győr és Komárom-Esztergom környékén (Környe-i ipari park). 26 fővel kicsi szervezet; az üzemeltetés-karbantartás ág felépítése, bővítése lehet téma, ha a tulajdonosok erre nyitottak.",
-    "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+    "method": "Értékelés a hivatkozott források alapján, nem tényállítás."
   },
   "checks": [
     {
@@ -477,7 +477,7 @@
       "src": [
         "s1"
       ],
-      "text": "Nagyon magas árbevétel/fő (kb. 200 M Ft) és 2024-ben 20% feletti nettó eredményhányad: a munka nagy részét valószínűleg alvállalkozók végzik (Claude értékelése)."
+      "text": "Nagyon magas árbevétel/fő (kb. 200 M Ft) és 2024-ben 20% feletti nettó eredményhányad: a munka nagy részét valószínűleg alvállalkozók végzik (értékelés)."
     },
     {
       "date": "1990",

@@ -33,7 +33,7 @@ c=company("szigma-coop", name="Szigma-Coop Kft.", segment="Épületgépészeti k
   "s6":{"title":"EMIS – Szigma-Coop Kft.","url":"https://www.emis.cn/php/company-profile/HU/Szigma-Coop_Kft_en_4100258.html"}})
 c["references"]=[{"name":n,"src":["s4"]} for n in ["Bridgestone (Környe)","Becton Dickinson (Környe)","AGC (Környe)","Baolong (Szigetszentmiklós)","Coloplast (Környe)","Graphisoft Park (Budapest)","IC Hotel (Budapest)","Lotte (Környe)","Jégcsarnok (Budapest)","Nordiclight (Budapest)","Robert Bosch (Hatvan)","Tetra Pak (Budaörs)","Toray (Nyergesújfalu)","Wuppermann (Gönyű)"]]
 c["goodToKnow"]=[
- {"date":"2025","kind":"háttér","check":"egy forrás","src":["s1"],"text":"Nagyon magas árbevétel/fő (kb. 200 M Ft) és 2024-ben 20% feletti nettó eredményhányad: a munka nagy részét valószínűleg alvállalkozók végzik (Claude értékelése)."},
+ {"date":"2025","kind":"háttér","check":"egy forrás","src":["s1"],"text":"Nagyon magas árbevétel/fő (kb. 200 M Ft) és 2024-ben 20% feletti nettó eredményhányad: a munka nagy részét valószínűleg alvállalkozók végzik (értékelés)."},
  {"date":"1990","kind":"háttér","check":"egy forrás","src":["s5"],"text":"A Szigma-Coop Group Kft. korábbi neve HOPFERWIESER Kft.; 1990 óta működik."},
  {"date":"2026","kind":"háttér","check":"cég álláspontja","src":["s3"],"text":"ISO 9001 és ISO 14001 tanúsítás; egyes munkatársak LEED-akkreditált tervezők."},
  {"date":"2026","kind":"háttér","check":"egy forrás","src":["s4"],"text":"Referenciái között szerepel a Graphisoft Park is, amely szintén a Cégradarban van."}]

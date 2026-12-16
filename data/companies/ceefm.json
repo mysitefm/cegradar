@@ -256,7 +256,7 @@
     ],
     "overall": "Mikrovállalkozás, vezetői szerephez túl kicsi.",
     "forJobSeeker": "5–9 fős cég: álláslehetőségként nem releváns, legfeljebb alvállalkozói/partneri kapcsolatként.",
-    "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+    "method": "Értékelés a hivatkozott források alapján, nem tényállítás."
   },
   "checks": [
     {

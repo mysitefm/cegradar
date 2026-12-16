@@ -566,7 +566,7 @@
     ],
     "overall": "Közepes kockázat. Ingyen kevés az adat, a tulajdonosi kört érdemes lekérni.",
     "forJobSeeker": "1 500 fős integrált csoport, erős közétkeztetési lábbal. Az FM- és a takarítási ág az erősségeidhez illik. A kórházi tenderek (2027) itt lehetőséget is jelenthetnek.",
-    "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+    "method": "Értékelés a hivatkozott források alapján, nem tényállítás."
   },
   "checks": [
     {

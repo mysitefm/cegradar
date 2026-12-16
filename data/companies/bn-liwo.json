@@ -761,7 +761,7 @@
   ],
   "overall": "Magas politikai és állami kockázat. A magyar működés jövője az új kórházi tenderektől és az állami kifizetések rendeződésétől függ, a külföldi üzletág stabilabb.",
   "forJobSeeker": "A magyar egység (B+N Magyarország) átszervezése és szerződésvesztése az adatok alapján valószínű, ezért ott a vezetői pozíció 2027 közepéig bizonytalan. A külföldi leányok, például a Köberl, más kockázati profilúak; a csoport mérete miatt regionális vezetői szerep is szóba jöhet.",
-  "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+  "method": "Értékelés a hivatkozott források alapján, nem tényállítás."
  },
  "checks": [
   {
@@ -1010,7 +1010,7 @@
   {
    "date": "2026-05-01",
    "kind": "háttér",
-   "text": "Az új egészségügyi miniszter, Hegedűs Zsolt Semmelweis-rendet hozott létre a kórházi fertőzések visszaszorítására, a takarításért felelősöket is bevonva. A kórházi takarítás így politikailag figyelt terület (Claude értékelése, nem a LIWO-ról szóló hír).",
+   "text": "Az új egészségügyi miniszter, Hegedűs Zsolt Semmelweis-rendet hozott létre a kórházi fertőzések visszaszorítására, a takarításért felelősöket is bevonva. A kórházi takarítás így politikailag figyelt terület (értékelés, nem a LIWO-ról szóló hír).",
    "check": "egy forrás",
    "src": [
     "s39"

@@ -405,7 +405,7 @@
     ],
     "overall": "Alacsony politikai kockázat. A magyar FM/PM-ág kicsi (kb. 1 Mrd Ft, 20–49 fő), a csoport súlypontja a tanácsadás.",
     "forJobSeeker": "FM-vezetői szempontból szűk mozgástér: az üzemeltetési ág kb. 1 Mrd Ft, 25 fő körül, főleg property management. Egy PM/FM-ág felépítése, bővítése lehet a téma; a Colliers 2020-ban is ezzel a céllal vett fel PM/FM-vezetőt.",
-    "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+    "method": "Értékelés a hivatkozott források alapján, nem tényállítás."
   },
   "checks": [
     {

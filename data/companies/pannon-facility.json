@@ -261,7 +261,7 @@
   ],
   "overall": "Alacsony kockázat, kicsi, csoporton belüli üzemeltető.",
   "forJobSeeker": "Captive (csoporton belüli) üzemeltető ipari parkban – műszaki FM-vezetői szerephez illik, de a szervezet kicsi. A Videoton-csoport más tagjainál is lehet ingatlanos/üzemeltetési vezetői igény.",
-  "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+  "method": "Értékelés a hivatkozott források alapján, nem tényállítás."
  },
  "checks": [
   {

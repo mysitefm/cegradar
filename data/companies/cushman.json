@@ -397,7 +397,7 @@
   ],
   "overall": "Alacsony politikai és állami kockázat, közepes piaci (ciklikus) kockázat.",
   "forJobSeeker": "Főleg tanácsadói és ügynöki szervezet. FM-vezetői szerep az asset services és a GOS (nagyvállalati FM) területén lehet.",
-  "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+  "method": "Értékelés a hivatkozott források alapján, nem tényállítás."
  },
  "checks": [
   {

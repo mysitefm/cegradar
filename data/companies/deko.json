@@ -251,7 +251,7 @@
     ],
     "overall": "Átláthatatlan csoport; az FM csak egy mellékág.",
     "forJobSeeker": "Az FM itt mellékterület egy ipari szolgáltató csoportban. Akkor érdekes, ha üzemeltetési üzletágat akarnak építeni – ezt érdemes rákérdezni.",
-    "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+    "method": "Értékelés a hivatkozott források alapján, nem tényállítás."
   },
   "checks": [
     {

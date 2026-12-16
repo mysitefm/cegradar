@@ -450,7 +450,7 @@
   ],
   "overall": "Közepes kockázat: növekvő bevétel, de vékony marzs és tőke; állami tőkekapcsolat.",
   "forJobSeeker": "Jelenlegi (formális) munkáltatód. Az adatlap piaci összevetéshez hasznos.",
-  "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+  "method": "Értékelés a hivatkozott források alapján, nem tényállítás."
  },
  "checks": [
   {
