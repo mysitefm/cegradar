@@ -1,0 +1,302 @@
+{
+  "id": "pg-holding",
+  "name": "PG-HOLDING Zrt.",
+  "updated": "2026-12-04",
+  "segment": "Takarítás, zöldterület, műszaki üzemeltetés",
+  "status": "figyelés",
+  "priority": "magas",
+  "summary": "Budaörsi takarító- és FM-cég (2016). Műszaki üzemeltetés, hóeltakarítás, takarítás robotokkal és szárazjeges tisztítással. Gyors, nyereséges növekedés: bevétel 4,17 → 5,53 → 6,25 Mrd Ft (2023–2025), adózott eredmény 2025-ben 490 M Ft, létszám 560 → 664 fő. Igazgatóság: Kovács Lajos József, Balogh Zsoltné Kiss Ágnes Virág, Balogh Levente.",
+  "basics": {
+    "fullName": "PG-HOLDING Zrt.",
+    "shortName": "PG-HOLDING Zrt.",
+    "regNo": "13-10-041628",
+    "taxNo": "25734698-2-13",
+    "seat": "2040 Budaörs, Gyár utca 2.",
+    "activity": "Takarítás (janitorial services)",
+    "founded": "2016. 06. 30.",
+    "capital": "nem ismert",
+    "formerNames": [],
+    "rating": "AA- (CompanyWall, 2026)",
+    "src": [
+      "s1",
+      "s3"
+    ]
+  },
+  "group": {
+    "ownerChain": [],
+    "related": [],
+    "facts": [],
+    "note": "A tulajdonosok nem voltak lekérhetők."
+  },
+  "financials": {
+    "unit": "M Ft",
+    "years": [
+      {
+        "year": 2021,
+        "basis": "–",
+        "revenue": null,
+        "netProfit": null,
+        "ebitda": null,
+        "equity": null,
+        "totalAssets": null,
+        "fixedAssets": null,
+        "headcount": null
+      },
+      {
+        "year": 2022,
+        "basis": "–",
+        "revenue": null,
+        "netProfit": null,
+        "ebitda": null,
+        "equity": null,
+        "totalAssets": null,
+        "fixedAssets": null,
+        "headcount": null
+      },
+      {
+        "year": 2023,
+        "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+        "revenue": {
+          "v": 4170,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "netProfit": {
+          "v": 193,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "ebitda": null,
+        "equity": {
+          "v": 356,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "totalAssets": null,
+        "fixedAssets": {
+          "v": 97,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "headcount": {
+          "v": 560,
+          "src": "s3",
+          "check": "egy forrás"
+        }
+      },
+      {
+        "year": 2024,
+        "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+        "revenue": {
+          "v": 5528,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "netProfit": {
+          "v": 447,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "ebitda": null,
+        "equity": {
+          "v": 697,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "totalAssets": null,
+        "fixedAssets": {
+          "v": 271,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "headcount": {
+          "v": 609,
+          "src": "s3",
+          "check": "egy forrás"
+        }
+      },
+      {
+        "year": 2025,
+        "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+        "revenue": {
+          "v": 6247,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "netProfit": {
+          "v": 490,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "ebitda": null,
+        "equity": {
+          "v": 1073,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "totalAssets": null,
+        "fixedAssets": {
+          "v": 316,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "headcount": {
+          "v": 664,
+          "src": "s3",
+          "check": "egy forrás"
+        }
+      }
+    ],
+    "extra2025": [
+      {
+        "label": "Bevételnövekedés 2023–2025",
+        "value": "+50%",
+        "src": "s3",
+        "year": 2025
+      },
+      {
+        "label": "Nettó eredményhányad",
+        "value": "7,8%",
+        "src": "s3",
+        "year": 2025
+      }
+    ],
+    "gaps": "2023–2025: CompanyWall (teljes bevétel). EBITDA és mérlegfőösszeg nincs benne; ezek az e-beszámolóból pótolhatók."
+  },
+  "people": [
+    {
+      "name": "Kovács Lajos József",
+      "role": "Igazgatósági tag",
+      "note": "",
+      "src": "s3"
+    },
+    {
+      "name": "Balogh Zsoltné Kiss Ágnes Virág",
+      "role": "Igazgatósági tag",
+      "note": "",
+      "src": "s3"
+    },
+    {
+      "name": "Balogh Levente",
+      "role": "Igazgatósági tag",
+      "note": "",
+      "src": "s3"
+    }
+  ],
+  "contact": {
+    "phone": "nem ismert",
+    "email": "nem ismert",
+    "web": "http://www.pg-holding.hu",
+    "career": "http://www.pg-holding.hu",
+    "linkedin": "",
+    "src": "s1"
+  },
+  "sites": [
+    {
+      "city": "Budaörs",
+      "address": "Gyár utca 2."
+    }
+  ],
+  "sitesSrc": "s1",
+  "references": [],
+  "industries": "",
+  "services": [
+    "Műszaki üzemeltetés",
+    "Takarítás (robotokkal, szárazjéggel is)",
+    "Hóeltakarítás",
+    "Zöldterület-kezelés"
+  ],
+  "certifications": [],
+  "jobs": {
+    "checked": "",
+    "totalPortal": 0,
+    "totalProfession": 0,
+    "src": [],
+    "items": [],
+    "otherSummary": "Az állások ennél a cégnél még nincsenek ellenőrizve. A következő frissítéskor pótolandó."
+  },
+  "news": [],
+  "state": {
+    "summary": "Nincs vizsgálva.",
+    "publicShare": {
+      "value": "Nem ismert.",
+      "src": "s1",
+      "check": "egy forrás"
+    },
+    "procurements": [],
+    "subsidies": [],
+    "financing": []
+  },
+  "political": {
+    "summary": "Nincs vizsgálva, a tulajdonos nincs azonosítva.",
+    "items": [],
+    "proceedings": [],
+    "policy": []
+  },
+  "risk": {
+    "rating": {
+      "value": "Nem ismert.",
+      "src": []
+    },
+    "scores": [
+      {
+        "dim": "Állami bevételfüggés",
+        "score": 2,
+        "why": "Nem ismert, takarítási piacon jellemzően vegyes."
+      },
+      {
+        "dim": "Politikai kitettség",
+        "score": 2,
+        "why": "Nincs adat."
+      },
+      {
+        "dim": "Kormányzati intézkedések, szerződéses kockázat",
+        "score": 2,
+        "why": "Nincs adat."
+      },
+      {
+        "dim": "Pénzügyi stabilitás, likviditás",
+        "score": 1,
+        "why": "Erős növekedés, 8% körüli marzs, AA− minősítés, saját tőke 1,07 Mrd Ft."
+      },
+      {
+        "dim": "Tulajdonosi stabilitás",
+        "score": 3,
+        "why": "A tulajdonos nem ismert."
+      },
+      {
+        "dim": "Ügyfél- és ágazati koncentráció",
+        "score": 2,
+        "why": "Takarítás-túlsúly."
+      }
+    ],
+    "overall": "Kevés adat. Előzetes kép: közepes méretű takarító-FM cég.",
+    "forJobSeeker": "600 fölötti létszámú takarító-FM cég: operatív vezetői szerep illhet hozzád, ha a műszaki üzemeltetés is erős.",
+    "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+  },
+  "checks": [
+    {
+      "item": "Cég azonosítása",
+      "result": "egy forrás",
+      "detail": "EMIS és companydata.com. A pénzügyi adatok és a tulajdonos nincsenek ellenőrizve."
+    },
+    {
+      "item": "Pénzügyek 2023–2025, tulajdonos, vezetők",
+      "result": "egy forrás",
+      "detail": "CompanyWall (bejelentkezett lekérés, 2026-12-04)."
+    }
+  ],
+  "myNotes": "",
+  "sources": {
+    "s1": {
+      "title": "EMIS – PG-HOLDING Zrt.",
+      "url": "https://www.emis.cn/php/company-profile/HU/PG-HOLDING_Zrt_en_8906272.html"
+    },
+    "s3": {
+      "title": "CompanyWall – PG-HOLDING Zrt. (2023–2025)",
+      "url": "https://www.companywall.hu/v%C3%A1llalat/pg-holding-zrt/MMKJQAhq"
+    }
+  },
+  "forJob": "664 fős, gyorsan növő takarító-FM cég (+50% két év alatt) – a szervezet mérete és üteme nagyon közel áll ahhoz, amit vezettél (150–400 fő, 3–6 Mrd Ft). Operatív igazgatói/COO szerep reális lehet.",
+  "overall": "Alacsony–közepes kockázat, erős, nyereséges növekedés."
+}

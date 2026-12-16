@@ -1,0 +1,276 @@
+{
+  "id": "atalian",
+  "name": "ATALIAN Global Services Hungary Zrt.",
+  "updated": "2026-12-04",
+  "segment": "Integrált FM",
+  "status": "figyelés",
+  "priority": "közepes",
+  "summary": "A francia Atalian-csoport magyar cége (2008), építményüzemeltetés (TEÁOR 8110). 2025-ös nettó árbevétele 4,92 Mrd Ft (+0,8%), adózott eredménye 200–300 M Ft, létszáma 300–499 fő. Igazgatóság: Velky Levente Mihály, Balogh Zoltán, Ottmár Zoltán. A CompanyWall ennél a cégnél nem közöl pénzügyi összefoglalót, ezért csak a 2025-ös év érhető el ingyen.",
+  "basics": {
+    "fullName": "ATALIAN Global Services Hungary Zrt.",
+    "shortName": "ATALIAN Zrt.",
+    "regNo": "01-10-046084",
+    "taxNo": "14390586-2-41",
+    "seat": "1138 Budapest, Váci út 191. 1. em.",
+    "activity": "8110 Építményüzemeltetés",
+    "founded": "2008. 07. 09.",
+    "capital": "250–500 M Ft",
+    "formerNames": [],
+    "rating": "nincs (CompanyWall nem értékeli)",
+    "src": [
+      "s1",
+      "s2"
+    ]
+  },
+  "group": {
+    "ownerChain": [
+      {
+        "name": "Atalian-csoport (Franciaország, alapítva 1944)",
+        "role": "Nemzetközi anyacsoport; a közvetlen magyar tulajdonos nincs ellenőrizve",
+        "src": "s4"
+      }
+    ],
+    "related": [],
+    "facts": [],
+    "note": "Más magyar Atalian-cég nem azonosítható; ha van (pl. biztonsági vagy takarító leány), csoportszintre összesítendő."
+  },
+  "financials": {
+    "unit": "M Ft",
+    "years": [
+      {
+        "year": 2021,
+        "basis": "–",
+        "revenue": null,
+        "netProfit": null,
+        "ebitda": null,
+        "equity": null,
+        "totalAssets": null,
+        "fixedAssets": null,
+        "headcount": null
+      },
+      {
+        "year": 2022,
+        "basis": "–",
+        "revenue": null,
+        "netProfit": null,
+        "ebitda": null,
+        "equity": null,
+        "totalAssets": null,
+        "fixedAssets": null,
+        "headcount": null
+      },
+      {
+        "year": 2023,
+        "basis": "–",
+        "revenue": null,
+        "netProfit": null,
+        "ebitda": null,
+        "equity": null,
+        "totalAssets": null,
+        "fixedAssets": null,
+        "headcount": null
+      },
+      {
+        "year": 2024,
+        "basis": "–",
+        "revenue": null,
+        "netProfit": null,
+        "ebitda": null,
+        "equity": null,
+        "totalAssets": null,
+        "fixedAssets": null,
+        "headcount": null
+      },
+      {
+        "year": 2025,
+        "basis": "egyedi (Nemzeti Cégtár, nettó árbevétel)",
+        "revenue": {
+          "v": 4917,
+          "src": "s2",
+          "check": "egy forrás"
+        },
+        "netProfit": {
+          "v": 250,
+          "src": "s2",
+          "check": "egy forrás",
+          "note": "Becslés: a Nemzeti Cégtár 200–300 M Ft-os sávjának közepe."
+        },
+        "ebitda": null,
+        "equity": null,
+        "totalAssets": null,
+        "fixedAssets": null,
+        "headcount": null
+      }
+    ],
+    "extra2025": [
+      {
+        "label": "Adózott eredmény",
+        "value": "200–300 M Ft (sáv)",
+        "src": "s2",
+        "year": 2025
+      },
+      {
+        "label": "Létszám",
+        "value": "300–499 fő (sáv)",
+        "src": "s2",
+        "year": 2025
+      },
+      {
+        "label": "Nettó árbevétel változása",
+        "value": "+0,8%",
+        "src": "s3",
+        "year": 2025
+      }
+    ],
+    "gaps": "A CompanyWall ennél a Zrt.-nél nem közöl pénzügyi összefoglalót. A 2023–2024-es számok és a pontos eredmény az e-beszámolóból pótolhatók."
+  },
+  "people": [
+    {
+      "name": "Velky Levente Mihály",
+      "role": "Igazgatósági tag",
+      "note": "",
+      "src": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "name": "Balogh Zoltán",
+      "role": "Igazgatósági tag",
+      "note": "",
+      "src": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "name": "Ottmár Zoltán",
+      "role": "Igazgatósági tag",
+      "note": "",
+      "src": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "contact": {
+    "phone": "+36 1 231 4029",
+    "email": "info@atalian.hu",
+    "web": "https://atalian.hu",
+    "career": "https://atalian.hu",
+    "linkedin": "",
+    "src": "s1"
+  },
+  "sites": [
+    {
+      "city": "Budapest",
+      "address": "Váci út 191. (központ)"
+    }
+  ],
+  "sitesSrc": "s1",
+  "references": [],
+  "industries": "",
+  "services": [
+    "Integrált FM",
+    "Takarítás",
+    "Műszaki üzemeltetés",
+    "Biztonsági szolgáltatás",
+    "Recepció"
+  ],
+  "certifications": [],
+  "jobs": {
+    "checked": "",
+    "totalPortal": 0,
+    "totalProfession": 0,
+    "src": [],
+    "items": [],
+    "otherSummary": "Az állások ennél a cégnél még nincsenek ellenőrizve. A következő frissítéskor pótolandó."
+  },
+  "news": [],
+  "state": {
+    "summary": "Állami megrendelő nem azonosítható; a CompanyWall szerint közbeszerzésen nem indul ajánlattevőként.",
+    "publicShare": {
+      "value": "Valószínűleg kicsi: közbeszerzési ajánlattevőként nem szerepel.",
+      "src": "s1",
+      "check": "egy forrás"
+    },
+    "procurements": [],
+    "subsidies": [],
+    "financing": []
+  },
+  "political": {
+    "summary": "Francia magántulajdonú csoport; politikai kapcsolatra utaló jel nem található.",
+    "items": [],
+    "proceedings": [],
+    "policy": []
+  },
+  "risk": {
+    "rating": {
+      "value": "A CompanyWall ennél a cégtípusnál nem ad minősítést.",
+      "src": [
+        "s1"
+      ]
+    },
+    "scores": [
+      {
+        "dim": "Állami bevételfüggés",
+        "score": 1,
+        "why": "Közbeszerzésen nem indul."
+      },
+      {
+        "dim": "Politikai kitettség",
+        "score": 1,
+        "why": "Nincs utaló jel."
+      },
+      {
+        "dim": "Kormányzati intézkedések, szerződéses kockázat",
+        "score": 1,
+        "why": "Nincs adat."
+      },
+      {
+        "dim": "Pénzügyi stabilitás, likviditás",
+        "score": 2,
+        "why": "Nyereséges (5–6% körüli marzs a sávból), stagnáló bevétel."
+      },
+      {
+        "dim": "Tulajdonosi stabilitás",
+        "score": 2,
+        "why": "Nemzetközi FM-csoport."
+      },
+      {
+        "dim": "Ügyfél- és ágazati koncentráció",
+        "score": 2,
+        "why": "Multinacionális vállalati ügyfélkör."
+      }
+    ],
+    "overall": "Alacsony kockázat; stabil, de nem növekvő magyar egység.",
+    "forJobSeeker": "300–499 fős, 4,9 Mrd Ft-os integrált FM-cég – méretben közel ahhoz, amit vezettél. Itt a magyar szervezetet belülről ismered (igazgatósági tag 2017–2020).",
+    "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+  },
+  "checks": [
+    {
+      "item": "Pénzügyek és vezetők",
+      "result": "egy forrás",
+      "detail": "Nemzeti Cégtár (2025), CompanyWall (vezetők, elérhetőség), EMIS (változás %)."
+    }
+  ],
+  "myNotes": "Korábbi munkahelyed: üzletfejlesztési igazgató és igazgatósági tag 2017–2020.",
+  "sources": {
+    "s1": {
+      "title": "CompanyWall – ATALIAN Zrt.",
+      "url": "https://www.companywall.hu/v%C3%A1llalat/atalian-zrt/MM9q92PY"
+    },
+    "s2": {
+      "title": "Nemzeti Cégtár – ATALIAN Zrt.",
+      "url": "https://www.nemzeticegtar.hu/atalian-zrt-c0110046084.html"
+    },
+    "s3": {
+      "title": "EMIS – ATALIAN Zrt.",
+      "url": "https://www.emis.cn/php/company-profile/HU/ATALIAN_Zrt_en_3409783.html"
+    },
+    "s4": {
+      "title": "Atalian Annual Report 2025",
+      "url": "https://atalian.com/wp-content/uploads/2026/07/ATA-RAcorporate2025-260723-EN.pdf"
+    }
+  }
+}

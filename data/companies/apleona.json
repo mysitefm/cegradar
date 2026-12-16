@@ -1,0 +1,380 @@
+{
+ "id": "apleona",
+ "name": "Apleona Magyarország Kft.",
+ "updated": "2026-12-04",
+ "segment": "FM-szolgáltató",
+ "status": "figyelés",
+ "priority": "közepes",
+ "summary": "A német Apleona-csoport magyar cége, korábbi neve Apleona HSG Kft. Ügyvezető: Hristov Georgi. 2025-ös összes bevétele 11,8 Mrd Ft (nettó árbevétel 11,69 Mrd Ft, Opten), 161 fővel. 2024-ben 558 M Ft veszteséget írt, a saját tőke negatív lett. 2025-ben 586 M Ft nyereséggel fordult. A csoport 2026-ban 4,34 Mrd EUR árbevételt ért el.",
+ "basics": {
+  "fullName": "Apleona Magyarország Korlátolt Felelősségű Társaság",
+  "shortName": "Apleona Magyarország Kft.",
+  "regNo": "01-09-863056",
+  "taxNo": "13588177-2-43",
+  "seat": "1095 Budapest, Ipar utca 5. 2. em.",
+  "activity": "7020 Üzletviteli, egyéb üzletvezetési tanácsadás",
+  "founded": "2005",
+  "capital": "nem ismert",
+  "formerNames": [
+   "Apleona HSG Kft."
+  ],
+  "rating": "A− (CompanyWall, 2026)",
+  "src": [
+   "s1",
+   "s2",
+   "s7"
+  ]
+ },
+ "group": {
+  "ownerChain": [
+   {
+    "name": "Apleona GmbH",
+    "role": "100%-os közvetlen tulajdonos",
+    "src": "s7"
+   },
+   {
+    "name": "Apleona Group (Neu-Isenburg)",
+    "role": "Anyavállalat",
+    "src": "s3"
+   },
+   {
+    "name": "Befektetők: Bain Capital, Mubadala, PAI Partners, EQT (CB Insights szerint)",
+    "role": "Magántőke-befektetők",
+    "src": "s4"
+   }
+  ],
+  "related": [],
+  "facts": [
+   {
+    "label": "Csoport árbevétele",
+    "value": "4,341 Mrd EUR, ebből Németország 3,233 Mrd EUR",
+    "src": "s5"
+   },
+   {
+    "label": "Csoport vezetése 2026. 05. 21-től",
+    "value": "Dr. Jochen Keysberg (CEO), Dr. Georg J. Fronja (CFO), Dr. Pascal Engel (CTO)",
+    "src": "s6"
+   }
+  ],
+  "note": ""
+ },
+ "financials": {
+  "unit": "M Ft",
+  "years": [
+   {
+    "year": 2021,
+    "basis": "–",
+    "revenue": null,
+    "netProfit": null,
+    "ebitda": null,
+    "equity": null,
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": null
+   },
+   {
+    "year": 2022,
+    "basis": "egyedi (HU GAAP)",
+    "revenue": null,
+    "netProfit": null,
+    "ebitda": null,
+    "equity": null,
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": {
+     "v": 65,
+     "src": "s2",
+     "check": "egy forrás"
+    }
+   },
+   {
+    "year": 2023,
+    "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+    "revenue": {
+     "v": 10170,
+     "src": "s7",
+     "check": "egy forrás"
+    },
+    "netProfit": {
+     "v": -22,
+     "src": "s7",
+     "check": "egy forrás"
+    },
+    "ebitda": null,
+    "equity": {
+     "v": 131,
+     "src": "s7",
+     "check": "egy forrás"
+    },
+    "totalAssets": null,
+    "fixedAssets": {
+     "v": 166,
+     "src": "s7",
+     "check": "egy forrás"
+    },
+    "headcount": {
+     "v": 105,
+     "src": "s7",
+     "check": "egy forrás"
+    }
+   },
+   {
+    "year": 2024,
+    "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+    "revenue": {
+     "v": 10652,
+     "src": "s7",
+     "check": "egy forrás"
+    },
+    "netProfit": {
+     "v": -558,
+     "src": "s7",
+     "check": "egy forrás"
+    },
+    "ebitda": null,
+    "equity": {
+     "v": -427,
+     "src": "s7",
+     "check": "egy forrás"
+    },
+    "totalAssets": null,
+    "fixedAssets": {
+     "v": 88,
+     "src": "s7",
+     "check": "egy forrás"
+    },
+    "headcount": {
+     "v": 173,
+     "src": "s7",
+     "check": "egy forrás"
+    }
+   },
+   {
+    "year": 2025,
+    "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+    "revenue": {
+     "v": 11800,
+     "src": "s7",
+     "check": "egy forrás"
+    },
+    "netProfit": {
+     "v": 586,
+     "src": "s7",
+     "check": "egy forrás"
+    },
+    "ebitda": null,
+    "equity": {
+     "v": 159,
+     "src": "s7",
+     "check": "egy forrás"
+    },
+    "totalAssets": null,
+    "fixedAssets": {
+     "v": 9,
+     "src": "s7",
+     "check": "egy forrás"
+    },
+    "headcount": {
+     "v": 161,
+     "src": "s7",
+     "check": "egy forrás"
+    }
+   }
+  ],
+  "extra2025": [
+   {
+    "label": "Nettó árbevétel (Opten)",
+    "value": "11 685 M Ft",
+    "src": "s1",
+    "year": 2025
+   },
+   {
+    "label": "Nettó eredményhányad",
+    "value": "5,0%",
+    "src": "s7",
+    "year": 2025
+   },
+   {
+    "label": "Saját tőke 2024-ben",
+    "value": "−427 M Ft (negatív)",
+    "src": "s7",
+    "year": 2024
+   },
+   {
+    "label": "Követelések",
+    "value": "895 M Ft (2024: 3 531 M Ft)",
+    "src": "s7",
+    "year": 2025
+   }
+  ],
+  "gaps": "Az adatok a CompanyWall pénzügyi összefoglalójából valók (teljes bevétel, nem csak nettó árbevétel). EBITDA és mérlegfőösszeg nincs benne, ezek az e-beszámolóból pótolhatók. A 2021–2022-es évek (JLL: 2021 és 2025) nincsenek lekérve."
+ },
+ "people": [
+  {
+   "name": "Hristov Georgi",
+   "role": "Ügyvezető",
+   "note": "",
+   "src": "s7"
+  }
+ ],
+ "contact": {
+  "phone": "nem ismert",
+  "email": "nem ismert",
+  "web": "https://apleona.com",
+  "career": "https://apleona.com",
+  "linkedin": "https://www.linkedin.com/company/apleona",
+  "src": "s3"
+ },
+ "sites": [
+  {
+   "city": "Budapest",
+   "address": "Ipar utca 5."
+  }
+ ],
+ "sitesSrc": "s1",
+ "references": [],
+ "industries": "",
+ "services": [
+  "Infrastrukturális és kereskedelmi FM",
+  "Műszaki üzemeltetés",
+  "Vagyonvédelem",
+  "FM-tanácsadás"
+ ],
+ "certifications": [],
+ "jobs": {
+  "checked": "",
+  "totalPortal": 0,
+  "totalProfession": 0,
+  "src": [],
+  "items": [],
+  "otherSummary": "Az állások ennél a cégnél még nincsenek ellenőrizve. A következő frissítéskor pótolandó."
+ },
+ "news": [],
+ "state": {
+  "summary": "Megnevezett magyar állami megbízás nem található.",
+  "publicShare": {
+   "value": "Nem ismert.",
+   "src": "s1",
+   "check": "egy forrás"
+  },
+  "procurements": [],
+  "subsidies": [],
+  "financing": []
+ },
+ "political": {
+  "summary": "Német, magántőke-befektetők tulajdonában álló csoport. Politikai kapcsolat nem található.",
+  "items": [
+   {
+    "fact": "Tulajdonosi lánc: Apleona Group, mögötte magántőke-befektetők.",
+    "type": "tény",
+    "src": [
+     "s3",
+     "s4"
+    ],
+    "check": "egy forrás"
+   }
+  ],
+  "proceedings": [],
+  "policy": []
+ },
+ "risk": {
+  "rating": {
+   "value": "Helyi minősítés nem található.",
+   "src": []
+  },
+  "scores": [
+   {
+    "dim": "Állami bevételfüggés",
+    "score": 1,
+    "why": "Állami megbízás nem található."
+   },
+   {
+    "dim": "Politikai kitettség",
+    "score": 1,
+    "why": "Politikai kapcsolat nem található."
+   },
+   {
+    "dim": "Kormányzati intézkedések, szerződéses kockázat",
+    "score": 1,
+    "why": "Közvetlenül nem érintett."
+   },
+   {
+    "dim": "Pénzügyi stabilitás, likviditás",
+    "score": 3,
+    "why": "2024-ben −558 M Ft veszteség és negatív saját tőke. 2025-ben +586 M Ft nyereség, de a tőke vékony (159 M Ft)."
+   },
+   {
+    "dim": "Tulajdonosi stabilitás",
+    "score": 3,
+    "why": "Magántőke-tulajdon, ezért időszakos tulajdonosváltás várható."
+   },
+   {
+    "dim": "Ügyfél- és ágazati koncentráció",
+    "score": 2,
+    "why": "Az ügyfélkör nem ismert."
+   }
+  ],
+  "overall": "Alacsony politikai kockázat. 2024-es veszteség és negatív tőke után 2025-ben nyereséges.",
+  "forJobSeeker": "161 fős, 11,8 Mrd Ft-os FM-cég nemzetközi háttérrel; a 2024-es mélypont utáni fordulat vezetői igényt teremthet. Ügyvezető: Hristov Georgi.",
+  "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+ },
+ "checks": [
+  {
+   "item": "Csoportvezetés",
+   "result": "ellenőrzött",
+   "detail": "Az Apleona sajtóközleménye és az FMJ egyezik."
+  },
+  {
+   "item": "Pénzügyek 2023–2025",
+   "result": "egy forrás",
+   "detail": "CompanyWall. A 2024-es Opten-árbevétel (10,62 Mrd Ft nettó) és a CompanyWall teljes bevétele (10,65 Mrd Ft) összhangban van."
+  },
+  {
+   "item": "Vezetés és tulajdonos",
+   "result": "egy forrás",
+   "detail": "CompanyWall: Apleona GmbH, Hristov Georgi."
+  }
+ ],
+ "myNotes": "2026-12-04: a korábbi kizárást feloldottad.",
+ "sources": {
+  "s1": {
+   "title": "OPTEN webshop – Apleona Magyarország Kft.",
+   "url": "https://webshop.opten.hu/apleona-magyarorszag-kft-e10370079.html"
+  },
+  "s2": {
+   "title": "EMIS – Apleona Magyarország Kft.",
+   "url": "https://emis.cn/php/company-profile/HU/Apleona_Magyarorszag_Kft_en_2602336.html"
+  },
+  "s3": {
+   "title": "Apleona – a vállalatról",
+   "url": "https://apleona.com/en/about-apleona/company/"
+  },
+  "s4": {
+   "title": "CB Insights – Apleona",
+   "url": "https://www.cbinsights.com/company/apleona"
+  },
+  "s5": {
+   "title": "Apleona: ismét első Németországban (Lünendonk 2026)",
+   "url": "https://apleona.com/en/about-apleona/news-stories/details/apleona-erneut-nr-1-in-deutschland/"
+  },
+  "s6": {
+   "title": "FMJ: Apleona Executive Board változás (2026)",
+   "url": "https://www.fmj.co.uk/?p=174658"
+  },
+  "s7": {
+   "title": "CompanyWall – Apleona Magyarország Kft. (2023–2025 pénzügyi összefoglaló)",
+   "url": "https://www.companywall.hu/v%C3%A1llalat/apleona-magyarorszag-kft/MM9rDvLD"
+  }
+ },
+ "goodToKnow": [
+  {
+   "date": "2026-06",
+   "kind": "háttér",
+   "text": "Korábbi név: Apleona HSG Kft.; 2005 óta van jelen a magyar piacon.",
+   "check": "egy forrás",
+   "src": [
+    "s1"
+   ]
+  }
+ ]
+}

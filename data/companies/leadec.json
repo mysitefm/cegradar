@@ -1,0 +1,866 @@
+{
+ "id": "leadec",
+ "name": "Leadec Kft.",
+ "updated": "2026-12-04",
+ "segment": "Ipari szolgáltatás / FM",
+ "status": "figyelés",
+ "priority": "magas",
+ "summary": "A német Leadec-csoport magyar cége, központja Győrben van. Autógyárak teljes körű ipari szolgáltatója: műszaki és infrastrukturális FM, karbantartás, logisztika, technikai takarítás és villamos kivitelezés. 2025-ben 25,2 Mrd Ft árbevételt ért el, átlagosan 995 fővel. A debreceni FISS Automatika 2023 végén beolvadt.",
+ "basics": {
+  "fullName": "Leadec Korlátolt Felelősségű Társaság",
+  "shortName": "Leadec Kft.",
+  "regNo": "08-09-004033",
+  "taxNo": "11133836-2-08",
+  "seat": "9025 Győr, Csipkegyári út 2.",
+  "activity": "8110 Építményüzemeltetés",
+  "founded": "1994",
+  "capital": "71,42 M Ft",
+  "formerNames": [
+   "Hörmann Győr Kft. (1994)",
+   "Voith Industrial Services Kft. (2010)",
+   "Leadec Kft. (2017-től)"
+  ],
+  "rating": "A+ (companywall), negatív információ nincs (Nemzeti Cégtár)",
+  "src": [
+   "s3",
+   "s4",
+   "s5",
+   "s7"
+  ]
+ },
+ "group": {
+  "ownerChain": [
+   {
+    "name": "Leadec Beteiligungen GmbH",
+    "role": "Közvetlen tulajdonos",
+    "src": "s4"
+   },
+   {
+    "name": "Leadec Group (Stuttgart)",
+    "role": "Cégcsoport, anyavállalat",
+    "src": "s1"
+   },
+   {
+    "name": "Triton (Fund IV)",
+    "role": "Végső tulajdonos 2016 óta. Sajtóértesülés szerint 2026-ban eladásra készítik, UBS közreműködésével.",
+    "src": "s14"
+   }
+  ],
+  "related": [
+   {
+    "name": "FISS AUTOMATIKA Kft.",
+    "regNo": "09-09-019175",
+    "taxNo": "22720555-2-09",
+    "seat": "4030 Debrecen, Híd utca 3.",
+    "status": "Beolvadt: 2023. 12. 31-én átalakulással, jogutóddal megszűnt",
+    "detail": "A Leadec 2023. május 31-én vásárolta meg. Villamos kivitelezés, automatizálás, épületautomatika. Árbevétele 2021-ben 4,1 Mrd Ft, 2022-ben 3,7 Mrd Ft (adózott eredmény 433 M Ft), 2023-ban 4,13 Mrd Ft volt. Létszáma 88–94 fő.",
+    "src": [
+     "s8",
+     "s9",
+     "s10"
+    ]
+   },
+   {
+    "name": "Leadec SSC Győr",
+    "regNo": "",
+    "taxNo": "",
+    "seat": "Győr",
+    "status": "A Kft. része, nem külön cég",
+    "detail": "2020-ban alakult regionális szolgáltató központ (beszerzés, számvitel) az európai divízió számára. 2026-ban 2,9 M EUR-s beruházással bővült, közel 100 fővel.",
+    "src": [
+     "s1",
+     "s11"
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "label": "Csoport árbevétele 2025",
+    "value": "1,35 Mrd EUR felett (+5% devizahatás nélkül)",
+    "src": "s12"
+   },
+   {
+    "label": "Csoport létszáma",
+    "value": "22 500 fő felett, 380 telephely felett",
+    "src": "s1"
+   },
+   {
+    "label": "Jelenlét",
+    "value": "16 ország",
+    "src": "s12"
+   },
+   {
+    "label": "Csoport vezetése",
+    "value": "Markus Glaser-Gallion (CEO), Christian Geißler (CFO), Markus Hucko (COO)",
+    "src": "s13"
+   }
+  ],
+  "note": "A szabadon elérhető forrásokban nem található más magyar leány- vagy társcég. A Bisnode 2018-as adata szerint érdekeltségei száma 0 volt."
+ },
+ "financials": {
+  "unit": "M Ft",
+  "years": [
+   {
+    "year": 2021,
+    "revenue": {
+     "v": 9700,
+     "src": "s6",
+     "check": "egy forrás"
+    },
+    "netProfit": {
+     "v": 327,
+     "src": "s6",
+     "check": "egy forrás"
+    },
+    "ebitda": null,
+    "equity": null,
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": null,
+    "basis": "egyedi (HU GAAP)"
+   },
+   {
+    "year": 2022,
+    "revenue": {
+     "v": 10500,
+     "src": "s6",
+     "check": "egy forrás"
+    },
+    "netProfit": {
+     "v": 439,
+     "src": "s6",
+     "check": "egy forrás"
+    },
+    "ebitda": null,
+    "equity": null,
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": null,
+    "basis": "egyedi (HU GAAP)"
+   },
+   {
+    "year": 2023,
+    "revenue": {
+     "v": 17400,
+     "src": "s2",
+     "note": "A cég közlése (VG). A companywall 13 924 M Ft összes bevételt és 62 M Ft adózott eredményt mutat. Ellenőrizni kell az e-beszámolóban.",
+     "check": "ellentmondó"
+    },
+    "netProfit": {
+     "v": 397,
+     "src": "s2",
+     "note": "Companywall szerint 62 M Ft.",
+     "check": "ellentmondó"
+    },
+    "ebitda": null,
+    "equity": {
+     "v": 2281,
+     "src": "s4",
+     "check": "egy forrás"
+    },
+    "totalAssets": null,
+    "fixedAssets": {
+     "v": 3566,
+     "src": "s4",
+     "check": "egy forrás"
+    },
+    "headcount": {
+     "v": 693,
+     "src": "s4",
+     "note": "A cég 2024-es közlése szerint 900 fő felett (FISS-szel együtt).",
+     "check": "egy forrás"
+    },
+    "basis": "egyedi (HU GAAP)"
+   },
+   {
+    "year": 2024,
+    "revenue": {
+     "v": 23881,
+     "src": "s15",
+     "check": "ellenőrzött"
+    },
+    "netProfit": {
+     "v": 819,
+     "src": "s4",
+     "check": "ellenőrzött"
+    },
+    "ebitda": null,
+    "equity": {
+     "v": 1156,
+     "src": "s4",
+     "check": "ellenőrzött"
+    },
+    "totalAssets": null,
+    "fixedAssets": {
+     "v": 405,
+     "src": "s4",
+     "check": "egy forrás"
+    },
+    "headcount": {
+     "v": 908,
+     "src": "s4",
+     "check": "egy forrás"
+    },
+    "basis": "egyedi (HU GAAP)"
+   },
+   {
+    "year": 2025,
+    "revenue": {
+     "v": 25223,
+     "src": "s3",
+     "check": "ellenőrzött"
+    },
+    "netProfit": {
+     "v": 894,
+     "src": "s4",
+     "check": "ellenőrzött"
+    },
+    "ebitda": null,
+    "equity": {
+     "v": 2050,
+     "src": "s4",
+     "check": "ellenőrzött"
+    },
+    "totalAssets": null,
+    "fixedAssets": {
+     "v": 374,
+     "src": "s4",
+     "check": "egy forrás"
+    },
+    "headcount": {
+     "v": 995,
+     "src": "s4",
+     "check": "egy forrás",
+     "note": "Más források 1 081 főt írnak (2026), a Nemzeti Cégtár szerint a sáv 1000–1999 fő."
+    },
+    "basis": "egyedi (HU GAAP)"
+   }
+  ],
+  "extra2025": [
+   {
+    "label": "Rövid lejáratú kötelezettségek",
+    "value": "5 590 M Ft",
+    "src": "s4",
+    "year": 2025
+   },
+   {
+    "label": "Követelések",
+    "value": "6 853 M Ft",
+    "src": "s4",
+    "year": 2025
+   },
+   {
+    "label": "EBITDA változás 2024→2025",
+    "value": "+10,4% (összeg ingyen nem elérhető)",
+    "src": "s16",
+    "year": 2025
+   },
+   {
+    "label": "Mérlegfőösszeg változás 2024→2025",
+    "value": "+2,6% (összeg ingyen nem elérhető)",
+    "src": "s16",
+    "year": 2025
+   }
+  ],
+  "gaps": "Az EBITDA és a mérlegfőösszeg összegszerűen csak az e-beszámolóból nyerhető ki. Az e-beszámoló keresője captchát használ, ezért ezt te tudod kézzel letölteni, és utána beírom. A 2023-as év két forrása eltér: a FISS beolvadása (2023. 12. 31.) miatt valószínűleg más körre vonatkoznak."
+ },
+ "people": [
+  {
+   "name": "Dákai Ferenc",
+   "role": "Ügyvezető (Managing Director, Leadec Hungary)",
+   "note": "Villamosmérnök (SZE). Majdnem 30 éve a cégnél.",
+   "src": [
+    "s5",
+    "s17"
+   ]
+  },
+  {
+   "name": "Dr. Antreter Ferenc",
+   "role": "Cégvezető, pénzügyi igazgató",
+   "note": "",
+   "src": [
+    "s5",
+    "s8"
+   ]
+  },
+  {
+   "name": "Major Hédi",
+   "role": "Cégvezető, HR-igazgató",
+   "note": "",
+   "src": [
+    "s5",
+    "s8"
+   ]
+  }
+ ],
+ "contact": {
+  "phone": "+36 96 550 640",
+  "email": "info-hungary@leadec-services.com",
+  "web": "https://hungary.leadec-services.com/",
+  "career": "http://jobs.leadec-services.com/go/Jobs-Hungary/9063155/",
+  "linkedin": "https://www.linkedin.com/company/leadec",
+  "src": "s1"
+ },
+ "sites": [
+  {
+   "city": "Győr",
+   "address": "Csipkegyári út 2. (központ)"
+  },
+  {
+   "city": "Győr",
+   "address": "Audi Hungária út 1."
+  },
+  {
+   "city": "Győr",
+   "address": "Kardán út 6."
+  },
+  {
+   "city": "Győr",
+   "address": "Kardán út 8."
+  },
+  {
+   "city": "Győr",
+   "address": "Körtefa utca 6."
+  },
+  {
+   "city": "Győr",
+   "address": "Hűtőház utca 31."
+  },
+  {
+   "city": "Budapest",
+   "address": "Árpád út 53. 4/1."
+  },
+  {
+   "city": "Cegléd",
+   "address": "Ipartelep út 3."
+  },
+  {
+   "city": "Debrecen",
+   "address": "Híd utca 1."
+  },
+  {
+   "city": "Debrecen",
+   "address": "BMW körút 1."
+  },
+  {
+   "city": "Kecskemét",
+   "address": "Mercedes út 1."
+  },
+  {
+   "city": "Makó",
+   "address": "Rákosi út 3."
+  },
+  {
+   "city": "Szeged",
+   "address": "Budapesti út 10."
+  },
+  {
+   "city": "Szentgotthárd",
+   "address": "Füzesi út 15."
+  },
+  {
+   "city": "Szentgotthárd",
+   "address": "Felső liget utca 6."
+  },
+  {
+   "city": "Szentgotthárd",
+   "address": "Haris út 3."
+  },
+  {
+   "city": "Szombathely",
+   "address": "Zanati út 31."
+  }
+ ],
+ "sitesSrc": "s18",
+ "references": [
+  {
+   "client": "Audi Hungaria, Győr",
+   "scope": "Közel 30 éves kapcsolat: létesítményüzemeltetés, karbantartás, villamos rendszerek, acélszerkezetek",
+   "basis": "sajtó",
+   "src": "s2"
+  },
+  {
+   "client": "BMW Group, Debrecen",
+   "scope": "2023 óta infrastrukturális FM, belső logisztika és több mint 150 000 m² technikai takarítása. 2026 januárjától TFM és gyártásközeli karbantartás is (AGV, szállítástechnika, hegesztés, ATEX). 120 fős helyi csapat.",
+   "basis": "cég közleménye",
+   "src": "s19"
+  },
+  {
+   "client": "Mercedes-Benz, Kecskemét",
+   "scope": "Telephely a gyár címén. Karbantartási, villamos és logisztikai (AGV) állások.",
+   "basis": "telephelycím és álláshirdetések",
+   "src": "s18"
+  },
+  {
+   "client": "Opel, Szentgotthárd",
+   "scope": "Logisztika (targonca) és karbantartás",
+   "basis": "álláshirdetések",
+   "src": "s20"
+  },
+  {
+   "client": "Komárom (projekt)",
+   "scope": "Projektvezetői pozíció, épülettakarítás",
+   "basis": "álláshirdetések",
+   "src": "s20"
+  }
+ ],
+ "industries": "Elsősorban autóipar, emellett félvezető-, műanyag-, gyógyszer- és vegyipar",
+ "services": [
+  "Műszaki létesítménygazdálkodás (TFM)",
+  "Infrastrukturális FM",
+  "Gyártóberendezések karbantartása",
+  "Automatizálás",
+  "Gyártási IT",
+  "Villamos és gépészeti kivitelezés",
+  "Logisztika",
+  "Technikai takarítás",
+  "Áttelepítés (relocation)"
+ ],
+ "certifications": [
+  "ISO 9001:2015",
+  "ISO 14001:2015",
+  "NIS2 audit (2026, első fázis: megfelelt)"
+ ],
+ "jobs": {
+  "checked": "2026-12-04",
+  "totalPortal": 28,
+  "totalProfession": 10,
+  "src": [
+   "s20",
+   "s21"
+  ],
+  "items": [
+   {
+    "title": "Részlegvezető – Karbantartás",
+    "location": "Debrecen",
+    "level": "vezető",
+    "posted": "2026-11-23",
+    "url": "https://www.profession.hu/allas/reszlegvezeto-karbantartas-leadec-kft-debrecen-3056854/p/572",
+    "note": "20–30 fős karbantartó csapat vezetése, angol középfok"
+   },
+   {
+    "title": "Projektvezető (generálkivitelezés)",
+    "location": "Miskolc és környéke",
+    "level": "vezető",
+    "posted": "2026-11-26",
+    "url": "https://jobs.leadec-services.com/job/Miskolc-%C3%A9s-k%C3%B6rny%C3%A9ke-Projektvezet%C5%91-%28gener%C3%A1lkivitelez%C3%A9s%29/1378570055/",
+    "note": ""
+   },
+   {
+    "title": "Projektvezető (villamos kivitelezés)",
+    "location": "Debrecen",
+    "level": "vezető",
+    "posted": "2026-11-26",
+    "url": "https://jobs.leadec-services.com/job/Debrecen-Projektvezet%C5%91-%28villamos-kivitelez%C3%A9s%29/1378572455/",
+    "note": ""
+   },
+   {
+    "title": "Projektvezető (Komárom)",
+    "location": "Komárom",
+    "level": "vezető",
+    "posted": "",
+    "url": "https://jobs.leadec-services.com/job/Kom%C3%A1rom-Projektvezet%C5%91-%28Kom%C3%A1rom%29/1375107755/",
+    "note": "Árajánlatok, ütemtervek, alvállalkozók; angol középfok, egyetem"
+   },
+   {
+    "title": "FM mérnök (villamos)",
+    "location": "Debrecen, BMW",
+    "level": "szakértő",
+    "posted": "2026-11-13",
+    "url": "https://jobs.leadec-services.com/job/Debrecen-BMW-FM-m%C3%A9rn%C3%B6k-%28villamos%29/1363351955/",
+    "note": ""
+   },
+   {
+    "title": "Értékesítési specialista",
+    "location": "Győr",
+    "level": "szakértő",
+    "posted": "",
+    "url": "https://jobs.leadec-services.com/job/Gy%C5%91r-%C3%89rt%C3%A9kes%C3%ADt%C3%A9si-specialista/1346492355/",
+    "note": ""
+   },
+   {
+    "title": "Diszpécser",
+    "location": "Debrecen, BMW",
+    "level": "szakértő",
+    "posted": "",
+    "url": "https://jobs.leadec-services.com/job/Debrecen-BMW-Diszp%C3%A9cser/1373994155/",
+    "note": ""
+   }
+  ],
+  "otherSummary": "A többi hirdetés szakmunkás vagy betanított munka: villanyszerelő (Győr Audi, Kecskemét, Debrecen, Szentgotthárd), gépész, klímaszerelő, karbantartó, logisztikai munkatárs, targoncavezető, forgácsoló, takarító."
+ },
+ "news": [
+  {
+   "date": "2026-04-20",
+   "title": "A Leadec-csoport 1,35 Mrd EUR felett zárta a 2025-ös évet",
+   "src": "s12"
+  },
+  {
+   "date": "2026-03-18",
+   "title": "Bővülő műszaki szolgáltatások a BMW debreceni gyárában 2026 januárjától (+40 technikus)",
+   "src": "s19"
+  },
+  {
+   "date": "2026-03-10",
+   "title": "Új SSC-központ Győrben (2,9 M EUR, közel 100 fő)",
+   "src": "s11"
+  },
+  {
+   "date": "2026",
+   "title": "NIS2 kiberbiztonsági audit megfelelt; „AJÁNLOTT cég” cím a Győr-Moson-Sopron megyei kamarától",
+   "src": "s1"
+  },
+  {
+   "date": "2025-10-10",
+   "title": "FAZ: a Triton 2026-ban eladásra kínálhatja a Leadec-csoportot (UBS)",
+   "src": "s14"
+  },
+  {
+   "date": "2024-06-05",
+   "title": "30 éves a Leadec Kft.; több mint 900 munkatárs, 9 város",
+   "src": "s1"
+  },
+  {
+   "date": "2023-06-06",
+   "title": "A Leadec megvásárolta a debreceni FISS Automatikát",
+   "src": "s8"
+  }
+ ],
+ "myNotes": "Kapcsolódás: a Leadec 2023 óta a BMW debreceni gyárában dolgozik. A Dome BMW-projektje is ott futott, tehát helyi versenytárs, és közös ismerősök lehetnek. A csoport tulajdonosváltása 2026–27-ben a vezetői struktúrát is érintheti.",
+ "sources": {
+  "s1": {
+   "title": "Leadec in Hungary – cég honlapja",
+   "url": "https://hungary.leadec-services.com/about-leadec/leadec-in-hungary"
+  },
+  "s2": {
+   "title": "Világgazdaság: Ahol autógyár van, ott a Leadec helye (2024. 04.)",
+   "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2024/04/ahol-autogyar-van-ott-a-leadec-helye"
+  },
+  "s3": {
+   "title": "OPTEN webshop – Leadec Kft. (2025-ös nettó árbevétel)",
+   "url": "https://webshop.opten.hu/leadec-kft-e10748595.html"
+  },
+  "s4": {
+   "title": "CompanyWall – Leadec Kft. (2023–2025 pénzügyi összefoglaló)",
+   "url": "https://www.companywall.hu/v%C3%A1llalat/leadec-kft/MMHhDLsR"
+  },
+  "s5": {
+   "title": "Nemzeti Cégtár – Leadec Kft.",
+   "url": "https://www.nemzeticegtar.hu/leadec-kft-c0809004033.html"
+  },
+  "s6": {
+   "title": "Világgazdaság: Debreceni céget vett a BMW egyik beszállítója (2023. 06.)",
+   "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2023/06/debreceni-ceget-vett-a-bmw-egyik-beszallitoja"
+  },
+  "s7": {
+   "title": "Céginformáció.hu – Leadec Kft. rövid kivonat",
+   "url": "https://www.ceginformacio.hu/cr9310260687_EN"
+  },
+  "s8": {
+   "title": "Leadec: Leadec acquires FISS Automatika in Hungary (2023. 06. 06.)",
+   "url": "https://www.leadec-services.com/press/leadec-acquires-fiss-automatika-in-hungary"
+  },
+  "s9": {
+   "title": "OPTEN webshop – FISS AUTOMATIKA Kft. (megszűnt)",
+   "url": "https://webshop.opten.hu/fiss-automatika-kft-c0909019175.html"
+  },
+  "s10": {
+   "title": "Céginformáció.hu – FISS AUTOMATIKA Kft.",
+   "url": "https://www.ceginformacio.hu/cr9317854086_EN"
+  },
+  "s11": {
+   "title": "HIPA: Leadec strengthened its presence with a new SSC centre (2026. 03.)",
+   "url": "https://a00.hipa.hu/news/leadec-strengthened-its-presence-with-a-new-ssc-centre/"
+  },
+  "s12": {
+   "title": "Leadec: successfully closes fiscal year 2025 (2026. 04. 20.)",
+   "url": "https://www.leadec-services.com/news/press-and-media/detail/leadec-successfully-closes-fiscal-year-2025"
+  },
+  "s13": {
+   "title": "Triton – Leadec portfólióoldal",
+   "url": "https://www.triton-partners.com/portfolio/leadec"
+  },
+  "s14": {
+   "title": "NKP M&A Insights / FAZ: Triton prepares Leadec sale (2025. 10.)",
+   "url": "https://www.mainsights.io/ma-news/faz-confirms-earlier-coverage-of-nkp--mampa-insights-as-triton-prepares-a-new-attempt-to-market-german-industrial-services-firm-leadec-for-sale-in-2026-guided-by-ubs"
+  },
+  "s15": {
+   "title": "CreditOnline – Leadec Kft. (nettó árbevétel, létszám)",
+   "url": "https://www.creditonline.hu/hu/leadec-kft/08090040339"
+  },
+  "s16": {
+   "title": "EMIS – Leadec Kft. profil (2025-ös változások)",
+   "url": "https://www.emis.com/php/company-profile/HU/Leadec_Kft_hu_2416737.html"
+  },
+  "s17": {
+   "title": "SZE: Leadec Ltd. celebrates 30th anniversary",
+   "url": "https://admissions.sze.hu/leadec-ltd-celebrates-30th-anniversary-at-sze"
+  },
+  "s18": {
+   "title": "Leadec Hungary – telephelyek",
+   "url": "https://hungary.leadec-services.com/locations"
+  },
+  "s19": {
+   "title": "Leadec: additional technical services at BMW Debrecen (2026. 03. 18.)",
+   "url": "https://hungary.leadec-services.com/fileadmin/corporate/Documents/04_Press_Releases/2026/2026_03_18_Media_release_Leadec_takes_on_additional_technical_services_at_the_BMW_Group_plant_in_Debrecen.pdf"
+  },
+  "s20": {
+   "title": "Leadec karrierportál – Magyarország",
+   "url": "http://jobs.leadec-services.com/go/Jobs-Hungary/9063155/"
+  },
+  "s21": {
+   "title": "profession.hu – Leadec Kft. állások",
+   "url": "https://www.profession.hu/allasok/1,0,0,leadec%20kft"
+  },
+  "s22": {
+   "title": "Világgazdaság: Két számjegyű növekedést ért el a Leadec hazai leányvállalata (2020. 07.)",
+   "url": "https://www.vg.hu/cegvilag/2020/07/ket-szamjegyu-novekedest-ert-el-a-leadec-hazai-leanyvallalata"
+  },
+  "s23": {
+   "title": "Index: Felülvizsgálati hullámról döntött a Tisza-kormány (2026. 05. 19.)",
+   "url": "https://index.hu/belfold/2026/05/19/torveny-kormany-vizsgalat-magyar-kozlony-egeszsegugy-igazsagugy-mtva-beruhazas-paks-vendegmunkas/"
+  },
+  "s24": {
+   "title": "iCégtár – Leadec Kft. (2021-es adatközlés)",
+   "url": "https://icegtar.com/ceg/leadec-kft/"
+  },
+  "s25": {
+   "title": "MNB – Növekedési Kötvényprogram, kibocsátók listája",
+   "url": "https://www.mnb.hu/monetaris-politika/novekedesi-kotvenyprogram-nkp"
+  },
+  "s26": {
+   "title": "Leadec – BMW Debrecen sajtóközlemény (2026.03.18.)",
+   "url": "https://hungary.leadec-services.com/fileadmin/Hungary/Leadec-BMW-sajtokoezlemeny-2026_marcius_18.pdf"
+  },
+  "s27": {
+   "title": "produktion.de – Leadec erweitert TFM in Debrecen",
+   "url": "https://www.produktion.de/instandhaltung/leadec-erweitert-technisches-facility-management-in-debrecen/2632210"
+  }
+ },
+ "state": {
+  "summary": "Állami kitettsége alacsony: ügyfelei magáncégek, főleg autógyárak. Az elmúlt két évben nem nyert közbeszerzést és EU-pályázatot.",
+  "publicShare": {
+   "value": "Elhanyagolható. Közbeszerzési ajánlattevőként nem szerepel.",
+   "src": [
+    "s4",
+    "s5"
+   ],
+   "check": "ellenőrzött"
+  },
+  "procurements": [
+   {
+    "title": "Nyertes közbeszerzés (1 db, részletek nélkül)",
+    "client": "nem ismert",
+    "value": "nem ismert",
+    "period": "2021 előtt",
+    "status": "lezárt",
+    "src": "s24",
+    "check": "egy forrás"
+   }
+  ],
+  "subsidies": [
+   {
+    "title": "Munkahelyvédelmi támogatás (Covid-időszak)",
+    "amount": "45 M Ft",
+    "date": "2020",
+    "src": "s22",
+    "check": "egy forrás"
+   },
+   {
+    "title": "EU-pályázat (1 db, részletek nélkül)",
+    "amount": "nem ismert",
+    "date": "2021 előtt",
+    "src": "s24",
+    "check": "egy forrás"
+   },
+   {
+    "title": "Győri SSC: 2020-ban állami támogatást terveztek igényelni. A 2026-os bővítésnél (2,9 M EUR) támogatást nem említenek a források.",
+    "amount": "nem ismert",
+    "date": "2020–2026",
+    "src": [
+     "s22",
+     "s11"
+    ],
+    "check": "egy forrás"
+   }
+  ],
+  "financing": [
+   {
+    "title": "Nincs a Növekedési Kötvényprogram kibocsátói között. Más állami finanszírozásról (EXIM, MFB) nincs adat.",
+    "amount": "–",
+    "date": "2026-12-04",
+    "src": "s25",
+    "check": "egy forrás"
+   }
+  ]
+ },
+ "political": {
+  "summary": "Dokumentált politikai kapcsolat nem található. Külföldi, magántőke-alap (Triton) tulajdonában álló cég.",
+  "items": [
+   {
+    "fact": "A tulajdonosi láncban (Leadec Beteiligungen GmbH → Leadec-csoport → Triton) nincs magyar politikai szereplő. Vezetőiről nem található politikai kapcsolatra utaló forrás.",
+    "type": "tény",
+    "src": [
+     "s4",
+     "s13"
+    ],
+    "check": "ellenőrzött"
+   }
+  ],
+  "proceedings": [
+   {
+    "fact": "Hatályos, lezárt vagy egyszeri negatív információ nincs (utolsó 2 év).",
+    "src": "s5",
+    "check": "egy forrás"
+   }
+  ],
+  "policy": [
+   {
+    "fact": "A kormány 2026 májusában elrendelte a vendégmunkások és más foglalkoztatási célú bevándorlás teljes körű felülvizsgálatát. Ez a munkaerő-igényes ipari szolgáltatókat közvetve érintheti.",
+    "src": "s23",
+    "check": "egy forrás"
+   }
+  ]
+ },
+ "risk": {
+  "rating": {
+   "value": "A+ (companywall). Nemzeti Cégtár: üzletkötés javasolt.",
+   "src": [
+    "s4",
+    "s5"
+   ]
+  },
+  "scores": [
+   {
+    "dim": "Állami bevételfüggés",
+    "score": 1,
+    "why": "Nem ajánlattevő közbeszerzésben, ügyfelei magáncégek."
+   },
+   {
+    "dim": "Politikai kitettség",
+    "score": 1,
+    "why": "Dokumentált politikai kapcsolat nem található."
+   },
+   {
+    "dim": "Kormányzati intézkedések, szerződéses kockázat",
+    "score": 2,
+    "why": "Közvetett hatás: a vendégmunkás-szabályozás és az autóipari beruházás-ösztönzés változása."
+   },
+   {
+    "dim": "Pénzügyi stabilitás, likviditás",
+    "score": 2,
+    "why": "Növekvő árbevétel, A+ besorolás, de vékony, kb. 3,5%-os nettó marzs."
+   },
+   {
+    "dim": "Tulajdonosi stabilitás",
+    "score": 3,
+    "why": "A Triton 2026-ban eladásra kínálhatja a csoportot (sajtóértesülés)."
+   },
+   {
+    "dim": "Ügyfél- és ágazati koncentráció",
+    "score": 4,
+    "why": "Bevételének nagy része autógyáraktól jön (Audi, BMW, Mercedes, Opel)."
+   }
+  ],
+  "overall": "Alacsony politikai és állami kockázat, közepes üzleti kockázat (autóipari függés, várható tulajdonosváltás).",
+  "forJobSeeker": "Állami kitettség nem korlátozza. Tulajdonosváltásnál vezetői átszervezés várható, ez kockázat és lehetőség is. A BMW debreceni bővülés miatt ott épít szervezetet.",
+  "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+ },
+ "checks": [
+  {
+   "item": "2025-ös nettó árbevétel (25 223 M Ft)",
+   "result": "ellenőrzött",
+   "detail": "Az OPTEN és a Nemzeti Cégtár egyezik. Az EMIS +5,6%-os változása a 2024-es 23 881 M Ft-tal is egyezik."
+  },
+  {
+   "item": "2024-es nettó árbevétel (23 881 M Ft)",
+   "result": "ellenőrzött",
+   "detail": "CreditOnline-adat, az EMIS 2025-ös változásából visszaszámolva is egyezik."
+  },
+  {
+   "item": "2025-ös adózott eredmény (894 M Ft)",
+   "result": "ellenőrzött",
+   "detail": "A CompanyWall értéke beleesik a Nemzeti Cégtár 700 M–1 Mrd Ft-os sávjába."
+  },
+  {
+   "item": "Saját tőke 2024→2025 (1 156 → 2 050 M Ft)",
+   "result": "ellenőrzött",
+   "detail": "Az EMIS +77,3%-os változása egyezik."
+  },
+  {
+   "item": "2023-as árbevétel és eredmény",
+   "result": "ellentmondó",
+   "detail": "VG (cégközlés): 17,4 Mrd Ft és 397 M Ft. CompanyWall: 13,9 Mrd Ft és 62 M Ft. Ok lehet a FISS 2023. 12. 31-i beolvadása. Döntő forrás az e-beszámoló."
+  },
+  {
+   "item": "2021–2022-es árbevétel és eredmény",
+   "result": "egy forrás",
+   "detail": "Csak a Világgazdaság 2023-as cikke közli."
+  },
+  {
+   "item": "Létszám 2025 (995 fő)",
+   "result": "egy forrás",
+   "detail": "CompanyWall átlaglétszám. Az EMIS és a CreditOnline 1 081 főt ír (2026), a Nemzeti Cégtár sávja 1000–1999 fő. Eltérő időpontok, nem ellentmondás."
+  },
+  {
+   "item": "Vezetők (Dákai, Dr. Antreter, Major)",
+   "result": "ellenőrzött",
+   "detail": "Nemzeti Cégtár, CompanyWall és a Leadec sajtóközleménye egyezik."
+  },
+  {
+   "item": "FISS Automatika beolvadása",
+   "result": "ellenőrzött",
+   "detail": "OPTEN (jogutóddal megszűnt, 2023. 12. 31.) és Céginformáció.hu (törölt) egyezik."
+  },
+  {
+   "item": "Közbeszerzés az elmúlt 2 évben",
+   "result": "ellenőrzött",
+   "detail": "A Nemzeti Cégtár szerint nincs, a CompanyWall szerint nem ajánlattevő."
+  },
+  {
+   "item": "Mercedes és Opel referencia",
+   "result": "egy forrás",
+   "detail": "Telephelycímből és álláshirdetésekből következtetve, a cég nem közli."
+  },
+  {
+   "item": "Hivatkozott források elérhetősége",
+   "result": "ellenőrzött",
+   "detail": "Az összes hivatkozott oldal 2026. 12. 04-én megnyitva. Kivétel a CreditOnline, ott a keresőtalálat adata szerepel."
+  },
+  {
+   "item": "MNB NKP-részvétel",
+   "result": "ellenőrzött",
+   "detail": "Az MNB kibocsátói listáján nem szerepel (2026. 12. 04-i állapot)."
+  }
+ ],
+ "goodToKnow": [
+  {
+   "date": "2026-03-18",
+   "kind": "hír",
+   "text": "2026 januárjától a Leadec bővítette a TFM- és karbantartási megbízást a BMW debreceni gyárában: a 120 fős helyi csapat 40 technikussal nőtt. Ügyvezető: Dákai Ferenc.",
+   "check": "ellenőrzött",
+   "src": [
+    "s26",
+    "s27"
+   ]
+  },
+  {
+   "date": "2026-03-18",
+   "kind": "háttér",
+   "text": "A Leadec Magyarországon több mint 1000 főt foglalkoztat 12 városban (Győr, Kecskemét, Szentgotthárd, Cegléd, Szeged, Makó, Szombathely, Debrecen, Budapest, Hatvan, Miskolc, Maklár). A debreceni munka 24/7 műszakban fut.",
+   "check": "egy forrás",
+   "src": [
+    "s19"
+   ]
+  },
+  {
+   "date": "2026-03-10",
+   "kind": "hír",
+   "text": "Új SSC-központ Győrben.",
+   "check": "egy forrás",
+   "src": [
+    "s11"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,509 @@
+{
+ "id": "icon",
+ "name": "ICON Real Estate Management Kft.",
+ "updated": "2026-12-04",
+ "segment": "Property & facility management",
+ "status": "figyelés",
+ "priority": "magas",
+ "summary": "2018-ban alapított, magyar tulajdonú property- és facility management-cég. Tulajdonosai a „HO-ME 2000” Vagyonkezelő Kft. és a Cragmont Zrt. Bevétele 6,15 → 7,81 → 9,20 Mrd Ft (2023–2025), 2025-ös adózott eredménye 458 M Ft, létszáma 160 fő. 2025-ben átlépte az 1 M m² üzemeltetett területet, és megvette az Alba FM FM-üzletágát.",
+ "basics": {
+  "fullName": "Icon Real Estate Management Kft.",
+  "shortName": "ICON",
+  "regNo": "01-09-333886",
+  "taxNo": "26591492-2-41",
+  "seat": "1026 Budapest, Riadó utca 5. fszt.",
+  "activity": "Ingatlankezelés",
+  "founded": "2018. 11. 21.",
+  "capital": "nem ismert",
+  "formerNames": [],
+  "rating": "AA−− (CompanyWall, 2026)",
+  "src": [
+   "s1",
+   "s2",
+   "s8"
+  ]
+ },
+ "group": {
+  "ownerChain": [
+   {
+    "name": "„HO-ME 2000” Vagyonkezelő Kft.",
+    "role": "Tulajdonos. Tulajdonosa a Westbay Kft., ügyvezetője Ferjancsik Domonkos Kolos.",
+    "src": [
+     "s8",
+     "s8"
+    ]
+   },
+   {
+    "name": "Cragmont Zrt.",
+    "role": "Tulajdonos (holding). Igazgatóság: Kvancz Gábor, dr. Szűcs Ernő Péter, Csányi Attila.",
+    "src": [
+     "s8",
+     "s9"
+    ]
+   }
+  ],
+  "related": [
+   {
+    "name": "Alba FM Solution Kft. FM-üzletága (ex-VINCI Facilities Magyarország)",
+    "regNo": "",
+    "seat": "",
+    "status": "Felvásárolva 2025 májusában",
+    "detail": "Outlet center (ROS Ungarn) és egy budaörsi logisztikai ingatlan üzemeltetése.",
+    "src": "s3"
+   }
+  ],
+  "facts": [
+   {
+    "label": "Üzemeltetett terület",
+    "value": "több mint 1 millió m² (2025. 07.)",
+    "src": "s4"
+   }
+  ],
+  "note": "Az arányok nem ismertek. A Cragmont Zrt. 2025-ös adózott eredménye 5,9 Mrd Ft, a HO-ME 2000 Kft.-é 2024-ben 15,7 Mrd Ft volt: mindkettő jelentős holding."
+ },
+ "financials": {
+  "unit": "M Ft",
+  "years": [
+   {
+    "year": 2021,
+    "basis": "–",
+    "revenue": null,
+    "netProfit": null,
+    "ebitda": null,
+    "equity": null,
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": null
+   },
+   {
+    "year": 2022,
+    "basis": "–",
+    "revenue": null,
+    "netProfit": null,
+    "ebitda": null,
+    "equity": null,
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": null
+   },
+   {
+    "year": 2023,
+    "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+    "revenue": {
+     "v": 6152,
+     "src": "s8",
+     "check": "egy forrás"
+    },
+    "netProfit": {
+     "v": 367,
+     "src": "s8",
+     "check": "egy forrás"
+    },
+    "ebitda": null,
+    "equity": {
+     "v": 624,
+     "src": "s8",
+     "check": "egy forrás"
+    },
+    "totalAssets": null,
+    "fixedAssets": {
+     "v": 30,
+     "src": "s8",
+     "check": "egy forrás"
+    },
+    "headcount": {
+     "v": 118,
+     "src": "s8",
+     "check": "egy forrás"
+    }
+   },
+   {
+    "year": 2024,
+    "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+    "revenue": {
+     "v": 7806,
+     "src": "s8",
+     "check": "egy forrás"
+    },
+    "netProfit": {
+     "v": 542,
+     "src": "s8",
+     "check": "egy forrás"
+    },
+    "ebitda": null,
+    "equity": {
+     "v": 1301,
+     "src": "s8",
+     "check": "egy forrás"
+    },
+    "totalAssets": null,
+    "fixedAssets": {
+     "v": 46,
+     "src": "s8",
+     "check": "egy forrás"
+    },
+    "headcount": {
+     "v": 133,
+     "src": "s8",
+     "check": "egy forrás"
+    }
+   },
+   {
+    "year": 2025,
+    "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+    "revenue": {
+     "v": 9195,
+     "src": "s8",
+     "check": "egy forrás"
+    },
+    "netProfit": {
+     "v": 458,
+     "src": "s8",
+     "check": "egy forrás"
+    },
+    "ebitda": null,
+    "equity": {
+     "v": 859,
+     "src": "s8",
+     "check": "egy forrás"
+    },
+    "totalAssets": null,
+    "fixedAssets": {
+     "v": 71,
+     "src": "s8",
+     "check": "egy forrás"
+    },
+    "headcount": {
+     "v": 160,
+     "src": "s8",
+     "check": "egy forrás"
+    }
+   }
+  ],
+  "extra2025": [
+   {
+    "label": "Bevételnövekedés 2023–2025",
+    "value": "+49%",
+    "src": "s8",
+    "year": 2025
+   },
+   {
+    "label": "Saját tőke csökkenése",
+    "value": "1 301 → 859 M Ft (valószínű osztalékfizetés)",
+    "src": "s8",
+    "year": 2025
+   }
+  ],
+  "gaps": "Az adatok a CompanyWall pénzügyi összefoglalójából valók (teljes bevétel, nem csak nettó árbevétel). EBITDA és mérlegfőösszeg nincs benne, ezek az e-beszámolóból pótolhatók. A 2021–2022-es évek (JLL: 2021 és 2025) nincsenek lekérve."
+ },
+ "people": [
+  {
+   "name": "Nagy Gábor",
+   "role": "Ügyvezető igazgató (CEO)",
+   "note": "",
+   "src": [
+    "s3",
+    "s5"
+   ]
+  },
+  {
+   "name": "Flück Róbert",
+   "role": "Üzemeltetési igazgató",
+   "note": "",
+   "src": "s4"
+  },
+  {
+   "name": "Kákosy Zsolt",
+   "role": "Senior Director, Head of Property Management",
+   "note": "Az AmCham Workspace & FM Committee elnöke, RICS Magyarország elnökségi tag.",
+   "src": "s6"
+  }
+ ],
+ "contact": {
+  "phone": "nem ismert",
+  "email": "info@iconrem.hu",
+  "web": "https://iconrem.hu/",
+  "career": "https://iconrem.hu/",
+  "linkedin": "https://www.linkedin.com/search/results/companies/?keywords=ICON%20Real%20Estate%20Management",
+  "src": [
+   "s1",
+   "s7"
+  ]
+ },
+ "sites": [
+  {
+   "city": "Budapest",
+   "address": "Riadó utca 5."
+  }
+ ],
+ "sitesSrc": "s1",
+ "references": [
+  {
+   "client": "Corvin 1-2-3 irodaházak",
+   "scope": "Property management és 2025-től 80 000 m² FM",
+   "basis": "sajtó",
+   "src": "s4"
+  },
+  {
+   "client": "BSR Center, MoM Park, Roosevelt irodaház, Budapest Dock Freeport",
+   "scope": "Property és facility management",
+   "basis": "interjú",
+   "src": "s2"
+  },
+  {
+   "client": "ROS Ungarn (outlet), Nordic Light irodaházak",
+   "scope": "Üzemeltetés az Alba FM-akvizíció után",
+   "basis": "sajtó",
+   "src": "s3"
+  }
+ ],
+ "industries": "Irodaházak, kiskereskedelem (outlet, mall), logisztika",
+ "services": [
+  "Property management",
+  "Facility management",
+  "Projektmenedzsment",
+  "Pénzügyi szolgáltatás tulajdonosoknak"
+ ],
+ "certifications": [],
+ "jobs": {
+  "checked": "",
+  "totalPortal": 0,
+  "totalProfession": 0,
+  "src": [],
+  "items": [],
+  "otherSummary": "Az állások ennél a cégnél még nincsenek ellenőrizve. A következő frissítéskor pótolandó."
+ },
+ "news": [
+  {
+   "date": "2025-07-07",
+   "title": "Az ICON átvette a Corvin 1-2-3 irodaházak üzemeltetését, ezzel 1 millió m² fölé ért",
+   "src": "s4"
+  },
+  {
+   "date": "2025-05-15",
+   "title": "Az ICON megvette az Alba FM Solution (ex-VINCI Facilities) FM-üzletágát",
+   "src": "s3"
+  }
+ ],
+ "state": {
+  "summary": "Állami megbízás nem található, ügyfelei ingatlanalapok és bérlők.",
+  "publicShare": {
+   "value": "Nem ismert, valószínűleg kicsi.",
+   "src": "s2",
+   "check": "egy forrás"
+  },
+  "procurements": [],
+  "subsidies": [],
+  "financing": []
+ },
+ "political": {
+  "summary": "Igazolva: az ICON-tulajdonos Cragmont Zrt. igazgatósági tagja a Bonafarm-csoport vezérigazgatója, Csányi Attila. A Cragmont egy friss leánya is a Bonafarm-központban van bejegyezve. Az ICON így a Csányi-érdekkörhöz köthető. A Cragmont tulajdonosi arányai nem nyilvánosak. Közvetlen politikai szerepvállalásra utaló forrás nem található.",
+  "items": [
+   {
+    "type": "tény",
+    "check": "ellenőrzött",
+    "fact": "A Cragmont Zrt. (ICON-tulajdonos) igazgatósági tagja és a Bonafarm Zrt. igazgatósági tagja ugyanaz a Csányi Attila (azonos személyrekord a CompanyWallon).",
+    "src": [
+     "s13",
+     "s9"
+    ]
+   },
+   {
+    "type": "tény",
+    "check": "egy forrás",
+    "fact": "Csányi Attila a Bonafarm Zrt. vezérigazgatója; a Bonafarm-csoport Csányi Sándor tulajdona.",
+    "src": [
+     "s10",
+     "s11"
+    ]
+   },
+   {
+    "type": "tény",
+    "check": "egy forrás",
+    "fact": "2026. augusztus 24-től Csányi Attila tulajdonosa és ügyvezetője a Cragmont Vagyonkezelő Kft.-nek (Alkotás u. 53., a Bonafarm-központ címe).",
+    "src": [
+     "s13"
+    ]
+   }
+  ],
+  "proceedings": [],
+  "policy": []
+ },
+ "risk": {
+  "rating": {
+   "value": "Nem ismert.",
+   "src": []
+  },
+  "scores": [
+   {
+    "dim": "Állami bevételfüggés",
+    "score": 1,
+    "why": "Magán ingatlanalapok és bérlők."
+   },
+   {
+    "dim": "Politikai kitettség",
+    "score": 3,
+    "why": "Igazoltan a Csányi-érdekkörhöz köthető (Bonafarm-vezér a tulajdonos holding igazgatóságában). Ez a csoport minden kormánnyal együttműködött; közvetlen politikai szerep nincs."
+   },
+   {
+    "dim": "Kormányzati intézkedések, szerződéses kockázat",
+    "score": 1,
+    "why": "Közvetlenül nem érintett."
+   },
+   {
+    "dim": "Pénzügyi stabilitás, likviditás",
+    "score": 2,
+    "why": "Nyereséges, gyors növekedés, AA−− minősítés. Rövid lejáratú kötelezettség 2,0 Mrd Ft."
+   },
+   {
+    "dim": "Tulajdonosi stabilitás",
+    "score": 2,
+    "why": "Két tőkeerős magyar holding."
+   },
+   {
+    "dim": "Ügyfél- és ágazati koncentráció",
+    "score": 2,
+    "why": "Irodai túlsúly, de bővülő profil."
+   }
+  ],
+  "overall": "Közepes politikai kitettség az igazolt Csányi-kötődés miatt. Gyorsan növő, magánpiaci cég; tulajdonosi arányai nem nyilvánosak.",
+  "forJobSeeker": "Gyorsan növő magyar FM/PM-cég, mall- és irodaprofillal. Ez illik a KÖKI, Allee és Vértes Center tapasztalatodhoz. Az akvizíció után vezetői igény lehet.",
+  "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+ },
+ "checks": [
+  {
+   "item": "Méret (1 M m²)",
+   "result": "egy forrás",
+   "detail": "Economx, 2025. 07."
+  },
+  {
+   "item": "Tulajdonosok és pénzügyek",
+   "result": "egy forrás",
+   "detail": "CompanyWall, 2023–2025. A végső magánszemély-tulajdonosok nincsenek vizsgálva."
+  }
+ ],
+ "myNotes": "",
+ "sources": {
+  "s1": {
+   "title": "EMIS – Icon Real Estate Management Kft.",
+   "url": "https://www.emis.cn/php/company-profile/HU/Icon_Real_Estate_Management_Kft_en_13152294.html"
+  },
+  "s2": {
+   "title": "BBJ: Icon – people-centered approach",
+   "url": "https://bbj.hu/business/real-estate/office-market/icon-people-centered-approach-expertise-keys-to-success-in-property-management"
+  },
+  "s3": {
+   "title": "Economx: Új felvásárlással bővül az ICON (2025. 05.)",
+   "url": "https://www.economx.hu/ingatlan/2025/05/15/uj-felvasarlassal-bovul-a-magyar-ingatlanuzemeltetes-meghatarozo-szereploje-809243/"
+  },
+  "s4": {
+   "title": "Economx: Corvin 1-2-3 irodaházak – ICON (2025. 07.)",
+   "url": "https://www.economx.hu/ingatlan/2025/07/07/corvin-1-2-3-irodahazak-icon-812229/"
+  },
+  "s5": {
+   "title": "BBJ: Building a 5-star FM-PM concierge service",
+   "url": "https://BBJ.HU/business/people/interview/building-a-5-star-fm-pm-concierge-service"
+  },
+  "s6": {
+   "title": "Portfolio – Kákosy Zsolt előadói profil",
+   "url": "https://www.portfolio.hu/rendezvenyek/eloado/kakosy-zsolt/3831"
+  },
+  "s7": {
+   "title": "AmCham – ICON Real Estate Management",
+   "url": "https://www.amcham.hu/membership/membership-directory/icon-real-estate-management"
+  },
+  "s8": {
+   "title": "CompanyWall – „HO-ME 2000” Kft.",
+   "url": "https://www.companywall.hu/v%C3%A1llalat/ho-me-2000-kft/MMGUk3RD"
+  },
+  "s9": {
+   "title": "CompanyWall – Cragmont Zrt.",
+   "url": "https://www.companywall.hu/v%C3%A1llalat/cragmont-zrt/MMCG4e2C"
+  },
+  "s10": {
+   "title": "Bonafarm-csoport – Bonafarm Zrt. vezetése",
+   "url": "https://bonafarmcsoport.hu/en/group-member-companies/bonafarm-zrt/"
+  },
+  "s11": {
+   "title": "Trademagazin – Csányi Attila a Bonafarm fejlesztéseiről",
+   "url": "https://trademagazin.hu/en/csanyi-attila-nagy-fejleszteseket-hajt-vegre-a-bonafarm"
+  },
+  "s12": {
+   "title": "NKFIH – Csányi Attila, Innovációs Testület",
+   "url": "https://nkfih.gov.hu/english-2017/innovation-board/attila-csanyi"
+  },
+  "s13": {
+   "title": "CompanyWall – Csányi Attila személyi adatlap (Cragmont-kapcsolatok)",
+   "url": "https://www.companywall.hu/v%C3%A1llalat/cragmont-zrt/MMCG4e2C/szem%C3%A9lyek/PP1544562"
+  }
+ },
+ "goodToKnow": [
+  {
+   "date": "2026-12-04",
+   "kind": "háttér",
+   "check": "ellenőrzött",
+   "src": [
+    "s13",
+    "s9"
+   ],
+   "text": "Igazolva: a Cragmont Zrt. igazgatósági tagja ugyanaz a Csányi Attila, aki a Bonafarm Zrt. igazgatóságában ül. A CompanyWall egy személyként (azonos személyazonosító adattal) vezeti; nála 18 aktív cégkapcsolat van, köztük Pick Szeged Zrt. és SOLE-MiZo Zrt. (elnök), \"MCS\" Vágóhíd Zrt. (elnök), Bóly Zrt., Dalmand Zrt., Csányi Pincészet Zrt."
+  },
+  {
+   "date": "2026-08-24",
+   "kind": "hír",
+   "check": "egy forrás",
+   "src": [
+    "s13"
+   ],
+   "text": "2026. augusztus 24-én Csányi Attila tulajdonosként és ügyvezetőként új céget jegyeztetett: Cragmont Vagyonkezelő Kft., székhelye a Bonafarm-központ címe (Alkotás u. 53.). A Cragmont-szál tehát a Bonafarm-központhoz kötődik."
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "háttér",
+   "check": "egy forrás",
+   "src": [
+    "s9"
+   ],
+   "text": "Ami még nyitott: a Cragmont Zrt. négy tulajdonosának neve és aránya ingyenes forrásban nem látszik, így az nem igazolt, hogy a Csányi család tulajdonos-e (vagy csak vezető)."
+  },
+  {
+   "date": "2017-07-20",
+   "kind": "háttér",
+   "text": "Az ICON egyik tulajdonosa, a Cragmont Zrt. igazgatóságában 2017. július 20. óta ül Csányi Attila (Kvancz Gábor és dr. Szűcs Ernő Péter mellett). A Cragmont négy tulajdonosa név szerint nem látható ingyenes forrásban.",
+   "check": "egy forrás",
+   "src": [
+    "s9"
+   ]
+  },
+  {
+   "date": "2026",
+   "kind": "háttér",
+   "text": "Csányi Attila 2009 óta a Bonafarm Zrt. vezérigazgatója és a Csányi Alapítvány kuratóriumi tagja. A Bonafarm-csoport tulajdonosa a sajtó szerint Csányi Sándor, az OTP elnök-vezérigazgatója.",
+   "check": "egy forrás",
+   "src": [
+    "s10",
+    "s11",
+    "s12"
+   ]
+  },
+  {
+   "date": "2026",
+   "kind": "háttér",
+   "text": "A Bonafarm Zrt. és az új Cragmont Vagyonkezelő Kft. székhelye a MOM Parkban van, és a MOM Park ingatlankezelését az ICON végzi.",
+   "check": "egy forrás",
+   "src": [
+    "s10",
+    "s6"
+   ]
+  },
+  {
+   "date": "2026",
+   "kind": "háttér",
+   "text": "Kakosy Zsolt irányítja az ICON kb. 640 000 m²-es ingatlankezelési portfólióját (MOM Park, Corvin5).",
+   "check": "egy forrás",
+   "src": [
+    "s6"
+   ]
+  }
+ ]
+}

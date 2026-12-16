@@ -1,0 +1,510 @@
+{
+  "id": "szigma-coop",
+  "name": "Szigma-Coop Kft.",
+  "updated": "2026-12-04",
+  "segment": "Épületgépészeti kivitelező (építőipar) / üzemeltetés-karbantartás",
+  "status": "figyelés",
+  "priority": "közepes",
+  "summary": "Győri épületgépészeti vállalkozás, a weboldala szerint 1990 óta. Fő- és szakkivitelezés, mérnöki szolgáltatás és hosszú távú üzemeltetés-karbantartás: légtechnika, fűtés-hűtés, víz-csatorna, tűzvédelem, technológiai közegellátás. Ipari ügyfelek (Bosch Hatvan, Bridgestone, Lotte, Tetra Pak, Toray stb.). 2025: 5,17 Mrd Ft bevétel, 489 M Ft adózott eredmény, 26 fő. Magánszemély tulajdonosok.",
+  "basics": {
+    "fullName": "Szigma-Coop Korlátolt Felelősségű Társaság",
+    "shortName": "Szigma-Coop Kft.",
+    "regNo": "08-09-026312",
+    "taxNo": "24845173-2-08",
+    "seat": "9028 Győr, Serfőződombi dűlő 3.",
+    "activity": "4322 Víz-, gáz-, fűtés-, légkondicionáló-szerelés",
+    "founded": "2014. 02. 10. (a csoport 1990 óta működik)",
+    "capital": "",
+    "formerNames": [],
+    "rating": "CompanyWall 2026: AA+",
+    "src": [
+      "s1",
+      "s3"
+    ]
+  },
+  "group": {
+    "ownerChain": [
+      {
+        "name": "Horváth Zoltán, Fulmer Gábor, Grosz Alexandra",
+        "role": "Magánszemély tulajdonosok (arányok nem ismertek)",
+        "src": "s1"
+      }
+    ],
+    "related": [
+      {
+        "name": "Szigma-Coop Group Kft. (korábban HOPFERWIESER Kft.)",
+        "regNo": "08-09-035484",
+        "seat": "9028 Győr, Serfőződombi dűlő 3.",
+        "status": "Testvércég, tulajdonosok: Fulmer Gábor, Horváth Zoltán",
+        "detail": "1990-ben alapítva. 2025: 74 M Ft bevétel, 15 M Ft eredmény, 4 fő. A 2024-es 160 M Ft-os eredmény meghaladja a bevételt, valószínűleg osztalék vagy egyéb bevétel; ezért csoportösszeg nem készült (kettős számítás veszélye).",
+        "src": "s2"
+      }
+    ],
+    "facts": [],
+    "note": "A Group Kft. kicsi és holding-jellegű, a számok a működő Szigma-Coop Kft.-é."
+  },
+  "financials": {
+    "unit": "M Ft",
+    "years": [
+      {
+        "year": 2021,
+        "basis": "–",
+        "revenue": null,
+        "netProfit": null,
+        "ebitda": null,
+        "equity": null,
+        "totalAssets": null,
+        "fixedAssets": null,
+        "headcount": null
+      },
+      {
+        "year": 2022,
+        "basis": "–",
+        "revenue": null,
+        "netProfit": null,
+        "ebitda": null,
+        "equity": null,
+        "totalAssets": null,
+        "fixedAssets": null,
+        "headcount": null
+      },
+      {
+        "year": 2023,
+        "basis": "egyedi",
+        "revenue": {
+          "v": 3840,
+          "src": [
+            "s1"
+          ],
+          "check": "egy forrás",
+          "note": "CompanyWall: teljes bevétel"
+        },
+        "netProfit": {
+          "v": 261,
+          "src": [
+            "s1"
+          ],
+          "check": "egy forrás",
+          "note": "CompanyWall"
+        },
+        "ebitda": null,
+        "equity": {
+          "v": 1232,
+          "src": [
+            "s1"
+          ],
+          "check": "egy forrás",
+          "note": "CompanyWall"
+        },
+        "totalAssets": null,
+        "fixedAssets": {
+          "v": 140,
+          "src": [
+            "s1"
+          ],
+          "check": "egy forrás",
+          "note": "CompanyWall"
+        },
+        "headcount": {
+          "v": 24,
+          "src": [
+            "s1"
+          ],
+          "check": "egy forrás",
+          "note": "CompanyWall"
+        }
+      },
+      {
+        "year": 2024,
+        "basis": "egyedi",
+        "revenue": {
+          "v": 4850,
+          "src": [
+            "s1"
+          ],
+          "check": "egy forrás",
+          "note": "CompanyWall: teljes bevétel"
+        },
+        "netProfit": {
+          "v": 993,
+          "src": [
+            "s1"
+          ],
+          "check": "egy forrás",
+          "note": "CompanyWall"
+        },
+        "ebitda": null,
+        "equity": {
+          "v": 2075,
+          "src": [
+            "s1"
+          ],
+          "check": "egy forrás",
+          "note": "CompanyWall"
+        },
+        "totalAssets": null,
+        "fixedAssets": {
+          "v": 176,
+          "src": [
+            "s1"
+          ],
+          "check": "egy forrás",
+          "note": "CompanyWall"
+        },
+        "headcount": {
+          "v": 24,
+          "src": [
+            "s1"
+          ],
+          "check": "egy forrás",
+          "note": "CompanyWall"
+        }
+      },
+      {
+        "year": 2025,
+        "basis": "egyedi",
+        "revenue": {
+          "v": 5172,
+          "src": [
+            "s1"
+          ],
+          "check": "egy forrás",
+          "note": "CompanyWall: teljes bevétel"
+        },
+        "netProfit": {
+          "v": 489,
+          "src": [
+            "s1"
+          ],
+          "check": "egy forrás",
+          "note": "CompanyWall"
+        },
+        "ebitda": null,
+        "equity": {
+          "v": 2112,
+          "src": [
+            "s1"
+          ],
+          "check": "egy forrás",
+          "note": "CompanyWall"
+        },
+        "totalAssets": null,
+        "fixedAssets": {
+          "v": 156,
+          "src": [
+            "s1"
+          ],
+          "check": "egy forrás",
+          "note": "CompanyWall"
+        },
+        "headcount": {
+          "v": 26,
+          "src": [
+            "s1"
+          ],
+          "check": "egy forrás",
+          "note": "CompanyWall"
+        }
+      }
+    ],
+    "extra2025": [
+      {
+        "label": "Árbevétel / fő",
+        "value": "kb. 199 M Ft (alvállalkozói modellre utal)",
+        "src": "s1",
+        "year": 2025
+      },
+      {
+        "label": "Telephely",
+        "value": "Győr; EMIS szerint 2024-ben 24 fő, +27% árbevétel",
+        "src": "s6",
+        "year": 2024
+      }
+    ],
+    "gaps": "A bevétel a CompanyWall 'teljes bevétel' adata (nettó árbevétel külön nincs ellenőrizve). A 2021–2022-es adatok és az üzemeltetési bevétel aránya hiányzik."
+  },
+  "people": [
+    {
+      "name": "Horváth Zoltán",
+      "role": "ügyvezető, tulajdonos",
+      "note": "",
+      "src": [
+        "s1"
+      ]
+    },
+    {
+      "name": "Fulmer Gábor",
+      "role": "ügyvezető, tulajdonos",
+      "note": "",
+      "src": [
+        "s1"
+      ]
+    },
+    {
+      "name": "Grosz Alexandra",
+      "role": "tulajdonos",
+      "note": "",
+      "src": [
+        "s1"
+      ]
+    }
+  ],
+  "contact": {
+    "phone": "+36 96 999 291",
+    "email": "info@szigma-coop.hu",
+    "web": "https://www.szigma-coop.hu",
+    "career": "",
+    "linkedin": "",
+    "src": "s3"
+  },
+  "sites": [
+    {
+      "city": "Győr",
+      "address": "Serfőződombi dűlő 3."
+    }
+  ],
+  "sitesSrc": "s1",
+  "references": [
+    {
+      "client": "Bridgestone (Környe)",
+      "scope": "Épületgépészeti referencia (évszám és tartalom nincs megadva)",
+      "basis": "cég weboldala",
+      "src": "s4"
+    },
+    {
+      "client": "Becton Dickinson (Környe)",
+      "scope": "Épületgépészeti referencia (évszám és tartalom nincs megadva)",
+      "basis": "cég weboldala",
+      "src": "s4"
+    },
+    {
+      "client": "AGC (Környe)",
+      "scope": "Épületgépészeti referencia (évszám és tartalom nincs megadva)",
+      "basis": "cég weboldala",
+      "src": "s4"
+    },
+    {
+      "client": "Baolong (Szigetszentmiklós)",
+      "scope": "Épületgépészeti referencia (évszám és tartalom nincs megadva)",
+      "basis": "cég weboldala",
+      "src": "s4"
+    },
+    {
+      "client": "Coloplast (Környe)",
+      "scope": "Épületgépészeti referencia (évszám és tartalom nincs megadva)",
+      "basis": "cég weboldala",
+      "src": "s4"
+    },
+    {
+      "client": "Graphisoft Park (Budapest)",
+      "scope": "Épületgépészeti referencia (évszám és tartalom nincs megadva)",
+      "basis": "cég weboldala",
+      "src": "s4"
+    },
+    {
+      "client": "IC Hotel (Budapest)",
+      "scope": "Épületgépészeti referencia (évszám és tartalom nincs megadva)",
+      "basis": "cég weboldala",
+      "src": "s4"
+    },
+    {
+      "client": "Lotte (Környe)",
+      "scope": "Épületgépészeti referencia (évszám és tartalom nincs megadva)",
+      "basis": "cég weboldala",
+      "src": "s4"
+    },
+    {
+      "client": "Jégcsarnok (Budapest)",
+      "scope": "Épületgépészeti referencia (évszám és tartalom nincs megadva)",
+      "basis": "cég weboldala",
+      "src": "s4"
+    },
+    {
+      "client": "Nordiclight (Budapest)",
+      "scope": "Épületgépészeti referencia (évszám és tartalom nincs megadva)",
+      "basis": "cég weboldala",
+      "src": "s4"
+    },
+    {
+      "client": "Robert Bosch (Hatvan)",
+      "scope": "Épületgépészeti referencia (évszám és tartalom nincs megadva)",
+      "basis": "cég weboldala",
+      "src": "s4"
+    },
+    {
+      "client": "Tetra Pak (Budaörs)",
+      "scope": "Épületgépészeti referencia (évszám és tartalom nincs megadva)",
+      "basis": "cég weboldala",
+      "src": "s4"
+    },
+    {
+      "client": "Toray (Nyergesújfalu)",
+      "scope": "Épületgépészeti referencia (évszám és tartalom nincs megadva)",
+      "basis": "cég weboldala",
+      "src": "s4"
+    },
+    {
+      "client": "Wuppermann (Gönyű)",
+      "scope": "Épületgépészeti referencia (évszám és tartalom nincs megadva)",
+      "basis": "cég weboldala",
+      "src": "s4"
+    }
+  ],
+  "industries": "",
+  "services": [
+    "Fő- és szakkivitelezés (épületgépészet)",
+    "Mérnöki szolgáltatás, műszaki tanácsadás",
+    "Hosszú távú üzemeltetés és karbantartás",
+    "Légtechnika, fűtés-hűtés",
+    "Víz- és csatornarendszerek",
+    "Tűzvédelmi rendszerek",
+    "Technológiai közegellátás"
+  ],
+  "certifications": [],
+  "jobs": {
+    "checked": "",
+    "totalPortal": 0,
+    "totalProfession": 0,
+    "src": [],
+    "items": [],
+    "otherSummary": "Az állások ennél a cégnél még nincsenek ellenőrizve. A következő frissítéskor pótolandó."
+  },
+  "news": [],
+  "state": {
+    "summary": "A CompanyWall szerint ajánlattevőként részt vesz közbeszerzéseken; konkrét állami megbízás nem azonosított. A referencialista magánipari ügyfelekből áll.",
+    "publicShare": {
+      "value": "Nem ismert; a referenciák alapján valószínűleg kicsi.",
+      "src": "s1",
+      "check": "egy forrás"
+    },
+    "procurements": [],
+    "subsidies": [],
+    "financing": []
+  },
+  "political": {
+    "summary": "Magánszemély tulajdonosok. Politikai kapcsolatra utaló forrás nem található.",
+    "items": [],
+    "proceedings": [],
+    "policy": []
+  },
+  "risk": {
+    "rating": {
+      "value": "CompanyWall 2026: AA+",
+      "src": [
+        "s1"
+      ]
+    },
+    "scores": [
+      {
+        "dim": "Állami bevételfüggés",
+        "score": 2,
+        "why": "Közbeszerzéseken indul, de megnevezett állami megbízás nem azonosított."
+      },
+      {
+        "dim": "Politikai kitettség",
+        "score": 1,
+        "why": "Nincs utaló jel."
+      },
+      {
+        "dim": "Kormányzati intézkedések, szerződéses kockázat",
+        "score": 1,
+        "why": "Magánipari ügyfélkör."
+      },
+      {
+        "dim": "Pénzügyi stabilitás, likviditás",
+        "score": 1,
+        "why": "Nyereséges, erős saját tőke (2,1 Mrd Ft), AA+ minősítés."
+      },
+      {
+        "dim": "Tulajdonosi stabilitás",
+        "score": 2,
+        "why": "Családias, magánszemély tulajdonosi kör; utódlás nem ismert."
+      },
+      {
+        "dim": "Ügyfél- és ágazati koncentráció",
+        "score": 3,
+        "why": "Ipari beruházási ciklusnak kitett kivitelezés."
+      }
+    ],
+    "overall": "Alacsony kockázat. Kicsi, nagyon nyereséges épületgépész cég; az üzemeltetési üzletág súlya nem ismert.",
+    "forJobSeeker": "Neked releváns: ipari (gyári) épületgépészet és karbantartás Győr és Komárom-Esztergom környékén (Környe-i ipari park). 26 fővel kicsi szervezet; az üzemeltetés-karbantartás ág felépítése, bővítése lehet téma, ha a tulajdonosok erre nyitottak.",
+    "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+  },
+  "checks": [
+    {
+      "item": "Pénzügyek, tulajdonosok",
+      "result": "egy forrás",
+      "detail": "CompanyWall 2023–2025."
+    },
+    {
+      "item": "Profil, referenciák",
+      "result": "cég álláspontja",
+      "detail": "szigma-coop.hu"
+    }
+  ],
+  "myNotes": "",
+  "sources": {
+    "s1": {
+      "title": "CompanyWall – Szigma-Coop Kft.",
+      "url": "https://www.companywall.hu/v%C3%A1llalat/szigma-coop-kft/MM2BvaHC"
+    },
+    "s2": {
+      "title": "CompanyWall – Szigma-Coop Group Kft.",
+      "url": "https://www.companywall.hu/v%C3%A1llalat/szigma-coop-group-kft/MM2BvWRR"
+    },
+    "s3": {
+      "title": "Szigma-Coop – weboldal",
+      "url": "https://www.szigma-coop.hu/"
+    },
+    "s4": {
+      "title": "Szigma-Coop – Referenciák",
+      "url": "https://www.szigma-coop.hu/referenciak"
+    },
+    "s5": {
+      "title": "OPTEN – Szigma-Coop Group Kft.",
+      "url": "https://webshop.opten.hu/szigma-coop-group-kft-e10933976.html"
+    },
+    "s6": {
+      "title": "EMIS – Szigma-Coop Kft.",
+      "url": "https://www.emis.cn/php/company-profile/HU/Szigma-Coop_Kft_en_4100258.html"
+    }
+  },
+  "goodToKnow": [
+    {
+      "date": "2025",
+      "kind": "háttér",
+      "check": "egy forrás",
+      "src": [
+        "s1"
+      ],
+      "text": "Nagyon magas árbevétel/fő (kb. 200 M Ft) és 2024-ben 20% feletti nettó eredményhányad: a munka nagy részét valószínűleg alvállalkozók végzik (Claude értékelése)."
+    },
+    {
+      "date": "1990",
+      "kind": "háttér",
+      "check": "egy forrás",
+      "src": [
+        "s5"
+      ],
+      "text": "A Szigma-Coop Group Kft. korábbi neve HOPFERWIESER Kft.; 1990 óta működik."
+    },
+    {
+      "date": "2026",
+      "kind": "háttér",
+      "check": "cég álláspontja",
+      "src": [
+        "s3"
+      ],
+      "text": "ISO 9001 és ISO 14001 tanúsítás; egyes munkatársak LEED-akkreditált tervezők."
+    },
+    {
+      "date": "2026",
+      "kind": "háttér",
+      "check": "egy forrás",
+      "src": [
+        "s4"
+      ],
+      "text": "Referenciái között szerepel a Graphisoft Park is, amely szintén a Cégradarban van."
+    }
+  ]
+}

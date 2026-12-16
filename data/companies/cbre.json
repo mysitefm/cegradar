@@ -1,0 +1,430 @@
+{
+ "id": "cbre",
+ "name": "CBRE Magyarország (csoport)",
+ "updated": "2026-12-04",
+ "segment": "Ingatlantanácsadó / FM",
+ "status": "figyelés",
+ "priority": "közepes",
+ "summary": "A CBRE magyarországi csoportja. Csoportszinten – CBRE Kft. (tanácsadás), CBRE Global Workplace Solutions Kft. (FM), CBRE GIA Hungary Kft. együtt, nem konszolidált – a bevétel 27,1 → 21,4 → 21,2 Mrd Ft (2023–2025), az adózott eredmény 2025-ben 199 M Ft, a létszám 331 fő. A bevétel zömét és a csökkenést az FM-ág (GWS) adja: 22,3 → 15,6 Mrd Ft.",
+ "basics": {
+  "fullName": "CBRE Korlátolt Felelősségű Társaság",
+  "shortName": "CBRE Kft.",
+  "regNo": "01-09-362188",
+  "taxNo": "10940828-2-41",
+  "seat": "1055 Budapest, Bajcsy-Zsilinszky út 78.",
+  "activity": "6920 Számviteli, könyvvizsgálói, adószakértői tevékenység (Opten szerint)",
+  "founded": "1994",
+  "capital": "nem ismert",
+  "formerNames": [
+   "CB Richard Ellis Kft."
+  ],
+  "rating": "A+ (CompanyWall, 2026)",
+  "src": [
+   "s1",
+   "s2",
+   "s6"
+  ]
+ },
+ "group": {
+  "ownerChain": [
+   {
+    "name": "Relam Amsterdam Holdings B.V.",
+    "role": "Közvetlen tulajdonos (CBRE Kft. és CBRE GWS Kft.)",
+    "src": "s6"
+   },
+   {
+    "name": "CBRE Group, Inc. (NYSE: CBRE)",
+    "role": "Nemzetközi anyavállalat",
+    "src": "s5"
+   }
+  ],
+  "related": [
+   {
+    "name": "CBRE Global Workplace Solutions Kft. (FM-ág)",
+    "regNo": "01-09-952284",
+    "seat": "1097 Budapest, Gubacsi út 6/b",
+    "status": "Testvércég, tulajdonos: Relam Amsterdam Holdings B.V.",
+    "detail": "Bevétel 2023: 22,3 → 2024: 16,6 → 2025: 15,6 Mrd Ft. Adózott eredmény 2025: 172 M Ft. 213 fő. Ügyvezetők: Apjok Péter, Andrei Postelnicu, Mauro Rabolini.",
+    "src": "s6"
+   },
+   {
+    "name": "CBRE GIA Hungary Kft.",
+    "regNo": "01-09-206599",
+    "seat": "Bajcsy-Zs. út 78.",
+    "status": "Testvércég",
+    "detail": "2025: 155 M Ft bevétel, −29 M Ft eredmény, negatív saját tőke, 4 fő.",
+    "src": "s7"
+   }
+  ],
+  "facts": [
+   {
+    "label": "Csoport létszáma",
+    "value": "kb. 155 ezer fő (globálisan)",
+    "src": "s5"
+   }
+  ],
+  "note": "A CBRE GWS Kft. (FM-ág) pénzügyi adatait külön kell lekérni."
+ },
+ "financials": {
+  "unit": "M Ft",
+  "years": [
+   {
+    "year": 2021,
+    "basis": "–",
+    "revenue": null,
+    "netProfit": null,
+    "ebitda": null,
+    "equity": null,
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": null
+   },
+   {
+    "year": 2022,
+    "basis": "–",
+    "revenue": null,
+    "netProfit": null,
+    "ebitda": null,
+    "equity": null,
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": null
+   },
+   {
+    "year": 2023,
+    "basis": "csoport: magyar üzemeltető tagok egyszerű összege (nem konszolidált)",
+    "revenue": {
+     "v": 27140,
+     "src": [
+      "s1",
+      "s6",
+      "s7"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: CBRE Kft, 4,67 Mrd, CBRE Global Workplace Solutions Kft, 22,27 Mrd, CBRE GIA Hungary Kft, 0,20 Mrd"
+    },
+    "netProfit": {
+     "v": 219,
+     "src": [
+      "s1",
+      "s6",
+      "s7"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: CBRE Kft, 0,34 Mrd, CBRE Global Workplace Solutions Kft, -0,14 Mrd, CBRE GIA Hungary Kft, 0,02 Mrd"
+    },
+    "ebitda": null,
+    "equity": {
+     "v": 4669,
+     "src": [
+      "s1",
+      "s6",
+      "s7"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: CBRE Kft, 2,15 Mrd, CBRE Global Workplace Solutions Kft, 2,49 Mrd, CBRE GIA Hungary Kft, 0,03 Mrd"
+    },
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": {
+     "v": 355,
+     "src": [
+      "s1",
+      "s6",
+      "s7"
+     ],
+     "check": "egy forrás"
+    }
+   },
+   {
+    "year": 2024,
+    "basis": "csoport: magyar üzemeltető tagok egyszerű összege (nem konszolidált)",
+    "revenue": {
+     "v": 21358,
+     "src": [
+      "s1",
+      "s6",
+      "s7"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: CBRE Kft, 4,63 Mrd, CBRE Global Workplace Solutions Kft, 16,59 Mrd, CBRE GIA Hungary Kft, 0,13 Mrd"
+    },
+    "netProfit": {
+     "v": 239,
+     "src": [
+      "s1",
+      "s6",
+      "s7"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: CBRE Kft, 0,18 Mrd, CBRE Global Workplace Solutions Kft, 0,10 Mrd, CBRE GIA Hungary Kft, -0,04 Mrd"
+    },
+    "ebitda": null,
+    "equity": {
+     "v": 4908,
+     "src": [
+      "s1",
+      "s6",
+      "s7"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: CBRE Kft, 2,32 Mrd, CBRE Global Workplace Solutions Kft, 2,59 Mrd, CBRE GIA Hungary Kft, -0,01 Mrd"
+    },
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": {
+     "v": 338,
+     "src": [
+      "s1",
+      "s6",
+      "s7"
+     ],
+     "check": "egy forrás"
+    }
+   },
+   {
+    "year": 2025,
+    "basis": "csoport: magyar üzemeltető tagok egyszerű összege (nem konszolidált)",
+    "revenue": {
+     "v": 21230,
+     "src": [
+      "s1",
+      "s6",
+      "s7"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: CBRE Kft, 5,48 Mrd, CBRE Global Workplace Solutions Kft, 15,60 Mrd, CBRE GIA Hungary Kft, 0,15 Mrd"
+    },
+    "netProfit": {
+     "v": 199,
+     "src": [
+      "s1",
+      "s6",
+      "s7"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: CBRE Kft, 0,06 Mrd, CBRE Global Workplace Solutions Kft, 0,17 Mrd, CBRE GIA Hungary Kft, -0,03 Mrd"
+    },
+    "ebitda": null,
+    "equity": {
+     "v": 5115,
+     "src": [
+      "s1",
+      "s6",
+      "s7"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: CBRE Kft, 2,38 Mrd, CBRE Global Workplace Solutions Kft, 2,76 Mrd, CBRE GIA Hungary Kft, -0,03 Mrd"
+    },
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": {
+     "v": 331,
+     "src": [
+      "s1",
+      "s6",
+      "s7"
+     ],
+     "check": "egy forrás"
+    }
+   }
+  ],
+  "extra2025": [
+   {
+    "label": "CBRE GWS Kft. (FM) bevétele",
+    "value": "15 597 M Ft, 213 fő",
+    "src": "s6",
+    "year": 2025
+   },
+   {
+    "label": "CBRE GWS Kft. bevételének csökkenése 2023 óta",
+    "value": "−30% (22,3 → 15,6 Mrd Ft)",
+    "src": "s6",
+    "year": 2025
+   }
+  ],
+  "gaps": "A 2023–2025-ös sorok csoportszintűek: CBRE Kft., CBRE Global Workplace Solutions Kft., CBRE GIA Hungary Kft. egyszerű összege (CompanyWall teljes bevétel), nem konszolidált. A három cég külön tevékenységet végez (tanácsadás, FM, alapkezelési adminisztráció), csoporton belüli számlázás kevés lehet. Az egyes cégek számai a Cégcsoport részben."
+ },
+ "people": [
+  {
+   "name": "Kibédi-Makfalvi-Varga Lóránt Sándor",
+   "role": "Ügyvezető (CBRE Kft.)",
+   "note": "",
+   "src": "s6"
+  },
+  {
+   "name": "Marco Stephan Clemens Hekman",
+   "role": "Ügyvezető (CBRE Kft.)",
+   "note": "",
+   "src": "s6"
+  },
+  {
+   "name": "Daniel Bienias",
+   "role": "Ügyvezető (CBRE Kft.)",
+   "note": "",
+   "src": "s6"
+  },
+  {
+   "name": "Apjok Péter",
+   "role": "Ügyvezető, CBRE GWS Kft. (FM)",
+   "note": "Ő a releváns kapcsolat FM-szerephez.",
+   "src": "s6"
+  }
+ ],
+ "contact": {
+  "phone": "+36 1 374 3050",
+  "email": "office.hungary@cbre.com",
+  "web": "http://www.cbre.hu",
+  "career": "https://careers.cbre.com",
+  "linkedin": "https://www.linkedin.com/company/cbre",
+  "src": "s1"
+ },
+ "sites": [
+  {
+   "city": "Budapest",
+   "address": "Bajcsy-Zsilinszky út 78."
+  }
+ ],
+ "sitesSrc": "s1",
+ "references": [],
+ "industries": "Iroda, ipar-logisztika, kiskereskedelem, befektetők és nagyvállalati bérlők",
+ "services": [
+  "Bérbeadás, befektetési tanácsadás",
+  "Értékbecslés (RICS)",
+  "Property és facility management (GWS)",
+  "Számviteli szolgáltatás ingatlanalapoknak"
+ ],
+ "certifications": [],
+ "jobs": {
+  "checked": "",
+  "totalPortal": 0,
+  "totalProfession": 0,
+  "src": [],
+  "items": [],
+  "otherSummary": "Az állások ennél a cégnél még nincsenek ellenőrizve. A következő frissítéskor pótolandó."
+ },
+ "news": [],
+ "state": {
+  "summary": "Megnevezett állami megbízás nem található.",
+  "publicShare": {
+   "value": "Nem ismert, valószínűleg kicsi.",
+   "src": "s1",
+   "check": "egy forrás"
+  },
+  "procurements": [],
+  "subsidies": [],
+  "financing": []
+ },
+ "political": {
+  "summary": "Tőzsdei amerikai anyacég, politikai kapcsolat nem található.",
+  "items": [
+   {
+    "fact": "Végső tulajdonos a CBRE Group (tőzsdei).",
+    "type": "tény",
+    "src": "s5",
+    "check": "egy forrás"
+   }
+  ],
+  "proceedings": [],
+  "policy": []
+ },
+ "risk": {
+  "rating": {
+   "value": "A+ (CompanyWall, 2026), nincs adótartozás és végrehajtás.",
+   "src": [
+    "s1"
+   ]
+  },
+  "scores": [
+   {
+    "dim": "Állami bevételfüggés",
+    "score": 1,
+    "why": "Magánügyfelek."
+   },
+   {
+    "dim": "Politikai kitettség",
+    "score": 1,
+    "why": "Politikai kapcsolat nem található."
+   },
+   {
+    "dim": "Kormányzati intézkedések, szerződéses kockázat",
+    "score": 1,
+    "why": "Közvetlenül nem érintett."
+   },
+   {
+    "dim": "Pénzügyi stabilitás, likviditás",
+    "score": 1,
+    "why": "A+ minősítés, nyereséges, bár alacsony marzzsal."
+   },
+   {
+    "dim": "Tulajdonosi stabilitás",
+    "score": 2,
+    "why": "Stabil nemzetközi tulajdonos."
+   },
+   {
+    "dim": "Ügyfél- és ágazati koncentráció",
+    "score": 3,
+    "why": "A tranzakciós bevétel ciklikus."
+   }
+  ],
+  "overall": "Alacsony kockázat. Az FM-ág külön cégben (GWS) van.",
+  "forJobSeeker": "FM-vezetői szerep inkább a CBRE Global Workplace Solutions Kft.-nél lehet, ennek adatait érdemes külön felvenni.",
+  "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+ },
+ "checks": [
+  {
+   "item": "2025-ös árbevétel",
+   "result": "ellenőrzött",
+   "detail": "Az Opten (5 414 M Ft nettó) és a CompanyWall (5 478 M Ft összes bevétel) összhangban van."
+  },
+  {
+   "item": "Pénzügyek és vezetők",
+   "result": "egy forrás",
+   "detail": "CompanyWall. A 2025-ös árbevétel az Opten nettó számával (5 414 M Ft) összhangban van."
+  },
+  {
+   "item": "Csoportszintű számok",
+   "result": "egy forrás",
+   "detail": "Saját összeadás a CompanyWall cégenkénti adataiból (CBRE Kft., CBRE Global Workplace Solutions Kft., CBRE GIA Hungary Kft.). Nem konszolidált."
+  }
+ ],
+ "myNotes": "",
+ "sources": {
+  "s1": {
+   "title": "CompanyWall – CBRE Kft.",
+   "url": "https://www.companywall.hu/v%C3%A1llalat/cbre-kft/MMBwoCk0"
+  },
+  "s2": {
+   "title": "OPTEN webshop – CBRE Kft.",
+   "url": "https://webshop.opten.hu/cbre-kft-e10262974.html"
+  },
+  "s5": {
+   "title": "Google Finance – CBRE Group",
+   "url": "https://www.google.com/finance/quote/RF6:FRA?hl=hu"
+  },
+  "s6": {
+   "title": "CompanyWall – CBRE Global Workplace Solutions Kft.",
+   "url": "https://www.companywall.hu/v%C3%A1llalat/cbre-global-workplace-solutions-kft/MMBwo0yR"
+  },
+  "s7": {
+   "title": "CompanyWall – CBRE GIA Hungary Kft.",
+   "url": "https://www.companywall.hu/v%C3%A1llalat/cbre-gia-hungary-kft/MMBwnv3Y"
+  },
+  "s8": {
+   "title": "CBRE Careers – FM Operations Manager (270396)",
+   "url": "https://careers.cbre.com/en_US/careers/JobDetail/FM-Operations-Manager/270396"
+  }
+ },
+ "forJob": "FM-vezetői szerep a CBRE Global Workplace Solutions Kft.-nél lehet: 15,6 Mrd Ft, 213 fő, ügyvezető Apjok Péter. A bevétele 2023 óta 30%-kal csökkent, ez átszervezést vagy vezetőcserét is jelezhet.",
+ "goodToKnow": [
+  {
+   "date": "2026-04-15",
+   "kind": "állás",
+   "text": "CBRE GWS: FM Operations Manager, Budapest – 25 000 m², kb. 3000 fős ügyfél, hard és soft FM, 7+ év tapasztalat. Érdemes ellenőrizni, él-e még.",
+   "check": "egy forrás",
+   "src": [
+    "s8"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,288 @@
+{
+  "id": "ceefm",
+  "name": "CEEFM Ingatlanüzemeltető Kft.",
+  "updated": "2026-12-04",
+  "segment": "Takarítás, higiénia, ingatlanüzemeltetés",
+  "status": "figyelés",
+  "priority": "alacsony",
+  "summary": "2010-ben alapított kis ingatlanüzemeltető: takarítás, karbantartás, higiénia lakóparkoknak, hoteleknek, diákszállóknak; SolaCare márkával napelem-karbantartás. Fő referencia: Limehome apartmanhotelek. 2025-ös nettó árbevétele 100 M Ft, 5–9 fővel. Ügyvezető: Danmagaji Mainasara Victor.",
+  "basics": {
+    "fullName": "CEEFM Ingatlanüzemeltető Kft.",
+    "shortName": "CEEFM Kft.",
+    "regNo": "13-09-227045",
+    "taxNo": "22734015-2-13",
+    "seat": "2724 Újlengyel, Petőfi Sándor utca 48.",
+    "activity": "8110 Építményüzemeltetés",
+    "founded": "2010",
+    "capital": "3–5 M Ft",
+    "formerNames": [],
+    "rating": "BBB+ (CompanyWall, 2026)",
+    "src": [
+      "s1",
+      "s2",
+      "s3"
+    ]
+  },
+  "group": {
+    "ownerChain": [
+      {
+        "name": "Danmagaji Mainasara Victor",
+        "role": "Közvetlen tulajdonos (CompanyWall)",
+        "src": "s3"
+      }
+    ],
+    "related": [],
+    "facts": [],
+    "note": ""
+  },
+  "financials": {
+    "unit": "M Ft",
+    "years": [
+      {
+        "year": 2021,
+        "basis": "–",
+        "revenue": null,
+        "netProfit": null,
+        "ebitda": null,
+        "equity": null,
+        "totalAssets": null,
+        "fixedAssets": null,
+        "headcount": null
+      },
+      {
+        "year": 2022,
+        "basis": "–",
+        "revenue": null,
+        "netProfit": null,
+        "ebitda": null,
+        "equity": null,
+        "totalAssets": null,
+        "fixedAssets": null,
+        "headcount": null
+      },
+      {
+        "year": 2023,
+        "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+        "revenue": {
+          "v": 6,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "netProfit": {
+          "v": 4,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "ebitda": null,
+        "equity": {
+          "v": 9,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "totalAssets": null,
+        "fixedAssets": {
+          "v": 0,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "headcount": {
+          "v": 0,
+          "src": "s3",
+          "check": "egy forrás"
+        }
+      },
+      {
+        "year": 2024,
+        "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+        "revenue": {
+          "v": 53,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "netProfit": {
+          "v": 20,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "ebitda": null,
+        "equity": {
+          "v": 13,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "totalAssets": null,
+        "fixedAssets": {
+          "v": 0,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "headcount": {
+          "v": 7,
+          "src": "s3",
+          "check": "egy forrás"
+        }
+      },
+      {
+        "year": 2025,
+        "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+        "revenue": {
+          "v": 100,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "netProfit": {
+          "v": 16,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "ebitda": null,
+        "equity": {
+          "v": 5,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "totalAssets": null,
+        "fixedAssets": {
+          "v": 1,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "headcount": {
+          "v": 9,
+          "src": "s3",
+          "check": "egy forrás"
+        }
+      }
+    ],
+    "extra2025": [],
+    "gaps": "2023–2025: CompanyWall (teljes bevétel). EBITDA és mérlegfőösszeg nincs benne; ezek az e-beszámolóból pótolhatók."
+  },
+  "people": [
+    {
+      "name": "Danmagaji Mainasara Victor",
+      "role": "Ügyvezető",
+      "note": "",
+      "src": "s2"
+    }
+  ],
+  "contact": {
+    "phone": "+36 30 600 5400",
+    "email": "office@ceefm.eu",
+    "web": "https://ceefm.eu/hu/",
+    "career": "",
+    "linkedin": "",
+    "src": "s1"
+  },
+  "sites": [],
+  "sitesSrc": "s1",
+  "references": [
+    {
+      "client": "Limehome",
+      "scope": "Hivatalos FM- és higiéniai partner budapesti és vidéki apartmanhotelekben",
+      "basis": "cég honlapja",
+      "src": "s1"
+    }
+  ],
+  "industries": "",
+  "services": [
+    "Takarítás",
+    "Karbantartás",
+    "Higiéniai menedzsment",
+    "Napelem-karbantartás (SolaCare)"
+  ],
+  "certifications": [],
+  "jobs": {
+    "checked": "",
+    "totalPortal": 0,
+    "totalProfession": 0,
+    "src": [],
+    "items": [],
+    "otherSummary": "Az állások ennél a cégnél még nincsenek ellenőrizve. A következő frissítéskor pótolandó."
+  },
+  "news": [],
+  "state": {
+    "summary": "Nincs vizsgálva.",
+    "publicShare": {
+      "value": "Nem ismert.",
+      "src": "s1",
+      "check": "egy forrás"
+    },
+    "procurements": [],
+    "subsidies": [],
+    "financing": []
+  },
+  "political": {
+    "summary": "Nincs vizsgálva; dokumentált politikai kapcsolatra utaló jel nem látható.",
+    "items": [],
+    "proceedings": [],
+    "policy": []
+  },
+  "risk": {
+    "rating": {
+      "value": "Nem ismert.",
+      "src": []
+    },
+    "scores": [
+      {
+        "dim": "Állami bevételfüggés",
+        "score": 1,
+        "why": "Magánügyfelek."
+      },
+      {
+        "dim": "Politikai kitettség",
+        "score": 1,
+        "why": "Nincs utaló jel."
+      },
+      {
+        "dim": "Kormányzati intézkedések, szerződéses kockázat",
+        "score": 1,
+        "why": "Nincs adat."
+      },
+      {
+        "dim": "Pénzügyi stabilitás, likviditás",
+        "score": 2,
+        "why": "Kis, nyereséges cég."
+      },
+      {
+        "dim": "Tulajdonosi stabilitás",
+        "score": 3,
+        "why": "Tulajdonos nem ismert."
+      },
+      {
+        "dim": "Ügyfél- és ágazati koncentráció",
+        "score": 4,
+        "why": "Egy fő ügyfél (Limehome)."
+      }
+    ],
+    "overall": "Mikrovállalkozás, vezetői szerephez túl kicsi.",
+    "forJobSeeker": "5–9 fős cég: álláslehetőségként nem releváns, legfeljebb alvállalkozói/partneri kapcsolatként.",
+    "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+  },
+  "checks": [
+    {
+      "item": "Azonosítás és pénzügyek",
+      "result": "ellenőrzött",
+      "detail": "A honlap cégjegyzékszáma és adószáma egyezik a Nemzeti Cégtáréval."
+    },
+    {
+      "item": "Pénzügyek 2023–2025, tulajdonos, vezetők",
+      "result": "egy forrás",
+      "detail": "CompanyWall (bejelentkezett lekérés, 2026-12-04)."
+    }
+  ],
+  "myNotes": "",
+  "sources": {
+    "s1": {
+      "title": "CEEFM – honlap",
+      "url": "https://ceefm.eu/hu/"
+    },
+    "s2": {
+      "title": "Nemzeti Cégtár – CEEFM Kft.",
+      "url": "https://www.nemzeticegtar.hu/ceefm-kft-c1309227045.html"
+    },
+    "s3": {
+      "title": "CompanyWall – CEEFM Ingatlanüzemeltető Kft. (2023–2025)",
+      "url": "https://www.companywall.hu/v%C3%A1llalat/ceefm-kft/MMFc3hwC"
+    }
+  }
+}

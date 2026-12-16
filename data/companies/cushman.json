@@ -1,0 +1,472 @@
+{
+ "id": "cushman",
+ "name": "Cushman & Wakefield (csoport)",
+ "updated": "2026-12-04",
+ "segment": "Ingatlantanácsadó / FM",
+ "status": "figyelés",
+ "priority": "közepes",
+ "summary": "Az NYSE-n jegyzett Cushman & Wakefield magyar csoportja (1993). Csoportszinten – Cushman & Wakefield Kft. és Design & Build Hungary Kft. együtt, nem konszolidált – a bevétel 4,37 → 4,79 → 4,76 Mrd Ft (2023–2025), az adózott eredmény 2025-ben 325 M Ft, 79 fővel. A Design & Build bevétele nő (0,19 → 0,72 Mrd Ft), de veszteséges. Ügyvezetők: Pados Gergely, Jonathan Peter Hallett.",
+ "basics": {
+  "fullName": "Cushman & Wakefield Kft. (RICS-nyilvántartásban: Cushman & Wakefield Nemzetközi Ingatlan Tanácsadó Kft.)",
+  "shortName": "Cushman & Wakefield Kft.",
+  "regNo": "01-09-263277",
+  "taxNo": "10833375-2-41",
+  "seat": "1052 Budapest, Deák Ferenc utca 5.",
+  "activity": "Ingatlanügyletekkel kapcsolatos tevékenység",
+  "founded": "1993",
+  "capital": "nem ismert",
+  "formerNames": [],
+  "rating": "A+ (CompanyWall, 2026)",
+  "src": [
+   "s1",
+   "s6",
+   "s10"
+  ]
+ },
+ "group": {
+  "ownerChain": [
+   {
+    "name": "Cushman & Wakefield (EMEA) Limited és Cushman & Wakefield France SAS",
+    "role": "Közvetlen tulajdonosok",
+    "src": "s10"
+   },
+   {
+    "name": "Cushman & Wakefield plc (NYSE: CWK)",
+    "role": "Végső anyavállalat",
+    "src": "s4"
+   }
+  ],
+  "related": [
+   {
+    "name": "Cushman & Wakefield Portfolio Services Center",
+    "regNo": "",
+    "seat": "1093 Budapest, Czuczor u. 2–10.",
+    "status": "Budapesti szolgáltató központ",
+    "detail": "2014-ben nyílt. 2017-es bejelentés szerint 250 új munkahely.",
+    "src": [
+     "s5",
+     "s2"
+    ]
+   },
+   {
+    "name": "Cushman & Wakefield Design & Build Hungary Kft.",
+    "regNo": "01-09-328627",
+    "seat": "Deák F. u. 5.",
+    "status": "Leány",
+    "detail": "Bevétel 2023: 187 → 2025: 717 M Ft, eredmény 2025: −47 M Ft, negatív saját tőke. Nincs saját alkalmazottja.",
+    "src": "s10"
+   }
+  ],
+  "facts": [
+   {
+    "label": "Magyar tranzakciók 30 év alatt",
+    "value": "5 500 tranzakció, 3,9 M m² bérbeadás (2023-as közlés)",
+    "src": "s4"
+   }
+  ],
+  "note": "A magyar cégjegyzékadatokat (cégjegyzékszám, tulajdonos) a CompanyWall korlátozása miatt nem voltak lekérhetők."
+ },
+ "financials": {
+  "unit": "M Ft",
+  "years": [
+   {
+    "year": 2021,
+    "basis": "–",
+    "revenue": null,
+    "netProfit": null,
+    "ebitda": null,
+    "equity": null,
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": null
+   },
+   {
+    "year": 2022,
+    "basis": "egyedi (HU GAAP)",
+    "revenue": null,
+    "netProfit": null,
+    "ebitda": null,
+    "equity": null,
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": {
+     "v": 93,
+     "src": "s1",
+     "check": "egy forrás",
+     "note": "EMIS: 93 fő (2022)"
+    }
+   },
+   {
+    "year": 2023,
+    "basis": "csoport: magyar üzemeltető tagok egyszerű összege (nem konszolidált)",
+    "revenue": {
+     "v": 4367,
+     "src": [
+      "s1",
+      "s10"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: Cushman & Wakefield Kft, 4,18 Mrd, Cushman & Wakefield Design & Build Hungary Kft, 0,19 Mrd"
+    },
+    "netProfit": {
+     "v": 665,
+     "src": [
+      "s1",
+      "s10"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: Cushman & Wakefield Kft, 0,68 Mrd, Cushman & Wakefield Design & Build Hungary Kft, -0,01 Mrd"
+    },
+    "ebitda": null,
+    "equity": {
+     "v": 4010,
+     "src": [
+      "s1",
+      "s10"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: Cushman & Wakefield Kft, 3,99 Mrd, Cushman & Wakefield Design & Build Hungary Kft, 0,02 Mrd"
+    },
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": {
+     "v": 75,
+     "src": [
+      "s1",
+      "s10"
+     ],
+     "check": "egy forrás"
+    }
+   },
+   {
+    "year": 2024,
+    "basis": "csoport: magyar üzemeltető tagok egyszerű összege (nem konszolidált)",
+    "revenue": {
+     "v": 4786,
+     "src": [
+      "s1",
+      "s10"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: Cushman & Wakefield Kft, 4,42 Mrd, Cushman & Wakefield Design & Build Hungary Kft, 0,37 Mrd"
+    },
+    "netProfit": {
+     "v": 722,
+     "src": [
+      "s1",
+      "s10"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: Cushman & Wakefield Kft, 0,73 Mrd, Cushman & Wakefield Design & Build Hungary Kft, -0,01 Mrd"
+    },
+    "ebitda": null,
+    "equity": {
+     "v": 4732,
+     "src": [
+      "s1",
+      "s10"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: Cushman & Wakefield Kft, 4,72 Mrd, Cushman & Wakefield Design & Build Hungary Kft, 0,01 Mrd"
+    },
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": {
+     "v": 72,
+     "src": [
+      "s1",
+      "s10"
+     ],
+     "check": "egy forrás"
+    }
+   },
+   {
+    "year": 2025,
+    "basis": "csoport: magyar üzemeltető tagok egyszerű összege (nem konszolidált)",
+    "revenue": {
+     "v": 4758,
+     "src": [
+      "s1",
+      "s10"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: Cushman & Wakefield Kft, 4,04 Mrd, Cushman & Wakefield Design & Build Hungary Kft, 0,72 Mrd"
+    },
+    "netProfit": {
+     "v": 325,
+     "src": [
+      "s1",
+      "s10"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: Cushman & Wakefield Kft, 0,37 Mrd, Cushman & Wakefield Design & Build Hungary Kft, -0,05 Mrd"
+    },
+    "ebitda": null,
+    "equity": {
+     "v": 5057,
+     "src": [
+      "s1",
+      "s10"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: Cushman & Wakefield Kft, 5,10 Mrd, Cushman & Wakefield Design & Build Hungary Kft, -0,04 Mrd"
+    },
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": {
+     "v": 79,
+     "src": [
+      "s1",
+      "s10"
+     ],
+     "check": "egy forrás"
+    }
+   }
+  ],
+  "extra2025": [
+   {
+    "label": "Követelések",
+    "value": "6 460 M Ft (az éves bevétel 1,6-szorosa, valószínűleg csoporton belüli)",
+    "src": "s10",
+    "year": 2025
+   }
+  ],
+  "gaps": "A 2023–2025-ös sorok csoportszintűek: Cushman & Wakefield Kft., Cushman & Wakefield Design & Build Hungary Kft. egyszerű összege (CompanyWall teljes bevétel), nem konszolidált. A Design & Build-nek nincs saját alkalmazottja, munkáját valószínűleg az anyacég munkatársai végzik. Az egyes cégek számai a Cégcsoport részben."
+ },
+ "people": [
+  {
+   "name": "Pados Gergely",
+   "role": "Managing Director / Head of Hungary",
+   "note": "2004 óta a cégnél, 2010 óta partner.",
+   "src": [
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "name": "Jonathan Peter Hallett",
+   "role": "Ügyvezető (cégjegyzék)",
+   "note": "",
+   "src": "s10"
+  },
+  {
+   "name": "Halász-Csatári Gábor",
+   "role": "Head of Industrial Agency & Logistics Hungary, partner",
+   "note": "",
+   "src": "s2"
+  },
+  {
+   "name": "Mike Edwards",
+   "role": "Head of Capital Markets Hungary",
+   "note": "",
+   "src": "s7"
+  },
+  {
+   "name": "Limp Adrián",
+   "role": "Head of Valuation Hungary",
+   "note": "",
+   "src": "s7"
+  },
+  {
+   "name": "Rézsó István",
+   "role": "Head of Asset Services",
+   "note": "",
+   "src": "s8"
+  },
+  {
+   "name": "Csikós Ádám",
+   "role": "Head of Project Management Hungary",
+   "note": "",
+   "src": "s7"
+  }
+ ],
+ "contact": {
+  "phone": "+36 1 268 1288",
+  "email": "nem ismert",
+  "web": "https://www.cushmanwakefield.com/hu-hu/hungary",
+  "career": "https://www.cushmanwakefield.com/en/hungary",
+  "linkedin": "https://www.linkedin.com/company/cushman-&-wakefield",
+  "src": "s2"
+ },
+ "sites": [
+  {
+   "city": "Budapest",
+   "address": "Deák Ferenc utca 5. (iroda)"
+  },
+  {
+   "city": "Budapest",
+   "address": "Czuczor utca 2–10., Studium irodaház (PSC)"
+  }
+ ],
+ "sitesSrc": "s2",
+ "references": [
+  {
+   "client": "NIPÜF (bérbeadó), Kühne + Nagel",
+   "scope": "23 000 m²-es logisztikai központ, Páty",
+   "basis": "cég közlése",
+   "src": "s9"
+  }
+ ],
+ "industries": "Iroda, logisztika, kiskereskedelem, befektetők és bérlők",
+ "services": [
+  "Bérbeadás és bérlői képviselet",
+  "Befektetési tanácsadás",
+  "Értékbecslés",
+  "Projektmenedzsment, design & build",
+  "Asset services",
+  "Integrált FM (GOS)"
+ ],
+ "certifications": [],
+ "jobs": {
+  "checked": "",
+  "totalPortal": 0,
+  "totalProfession": 0,
+  "src": [],
+  "items": [],
+  "otherSummary": "Az állások ennél a cégnél még nincsenek ellenőrizve. A következő frissítéskor pótolandó."
+ },
+ "news": [],
+ "state": {
+  "summary": "Állami kitettsége alacsony. A cég szerint ügynöki szolgáltatást a közszférának is nyújt, megnevezett állami megbízás nem található.",
+  "publicShare": {
+   "value": "Nem ismert, valószínűleg kicsi. A cég a közszférát is ügyfélkörként említi.",
+   "src": "s2",
+   "check": "egy forrás"
+  },
+  "procurements": [],
+  "subsidies": [
+   {
+    "title": "A 2017-es PSC-bejelentés a HIPA honlapján, a külügyminiszter jelenlétében. Állami támogatás összegét nem közlik.",
+    "amount": "",
+    "date": "2017-10-31",
+    "src": "s5",
+    "check": "egy forrás"
+   }
+  ],
+  "financing": []
+ },
+ "political": {
+  "summary": "Nyilvános, tőzsdei amerikai anyacég. Politikai kapcsolatra utaló forrás nem található.",
+  "items": [
+   {
+    "fact": "Végső tulajdonos a tőzsdén jegyzett Cushman & Wakefield (NYSE: CWK).",
+    "type": "tény",
+    "src": "s4",
+    "check": "egy forrás"
+   }
+  ],
+  "proceedings": [],
+  "policy": []
+ },
+ "risk": {
+  "rating": {
+   "value": "Helyi minősítés nem található.",
+   "src": []
+  },
+  "scores": [
+   {
+    "dim": "Állami bevételfüggés",
+    "score": 1,
+    "why": "Fő ügyfelei magánbefektetők és bérlők."
+   },
+   {
+    "dim": "Politikai kitettség",
+    "score": 1,
+    "why": "Politikai kapcsolat nem található."
+   },
+   {
+    "dim": "Kormányzati intézkedések, szerződéses kockázat",
+    "score": 1,
+    "why": "Közvetlenül nem érintik a 2026-os felülvizsgálatok."
+   },
+   {
+    "dim": "Pénzügyi stabilitás, likviditás",
+    "score": 2,
+    "why": "Globális tőzsdei csoport. A helyi eredményesség ingyen nem ismert."
+   },
+   {
+    "dim": "Tulajdonosi stabilitás",
+    "score": 2,
+    "why": "Stabil nemzetközi tulajdonos."
+   },
+   {
+    "dim": "Ügyfél- és ágazati koncentráció",
+    "score": 3,
+    "why": "A tranzakciós piac ciklikus, ez a bevételt erősen befolyásolja."
+   }
+  ],
+  "overall": "Alacsony politikai és állami kockázat, közepes piaci (ciklikus) kockázat.",
+  "forJobSeeker": "Főleg tanácsadói és ügynöki szervezet. FM-vezetői szerep az asset services és a GOS (nagyvállalati FM) területén lehet.",
+  "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+ },
+ "checks": [
+  {
+   "item": "Pénzügyek és tulajdonos",
+   "result": "egy forrás",
+   "detail": "CompanyWall. A 2024-es +5,8%-os bevételváltozás eltér az EMIS +18,1%-ától. Az EMIS nettó árbevételt mér, a CompanyWall teljes bevételt."
+  },
+  {
+   "item": "Csoportszintű számok",
+   "result": "egy forrás",
+   "detail": "Saját összeadás a CompanyWall cégenkénti adataiból (Cushman & Wakefield Kft., Cushman & Wakefield Design & Build Hungary Kft.). Nem konszolidált."
+  }
+ ],
+ "myNotes": "",
+ "sources": {
+  "s1": {
+   "title": "EMIS – Cushman & Wakefield Kft. profil",
+   "url": "https://www.emis.cn/php/company-profile/HU/Cushman___Wakefield_Kft_en_2415344.html"
+  },
+  "s2": {
+   "title": "Cushman & Wakefield Hungary – szolgáltatások és irodák",
+   "url": "https://cw-gbl-gws-prod.azureedge.net/en/hungary/services"
+  },
+  "s3": {
+   "title": "Cushman & Wakefield – Pados Gergely",
+   "url": "https://www.cushmanwakefield.com/en/hungary/people/gergely-pados"
+  },
+  "s4": {
+   "title": "Cushman & Wakefield Hungary 30 éves (2023)",
+   "url": "https://www.cushmanwakefield.com/hu-hu/hungary/news/2023/09/30-years-of-success"
+  },
+  "s5": {
+   "title": "HIPA: Cushman & Wakefield has chosen Budapest (2017)",
+   "url": "https://hipa.hu/news/cushman-wakefield-has-chosen-budapest/"
+  },
+  "s6": {
+   "title": "RICS – Cushman & Wakefield Nemzetközi Ingatlan Tanácsadó Kft.",
+   "url": "https://www.ricsfirms.com/office/539314/Cushman-and-Wakefield-Nemzetkzi-Ingatlan-Tancsad-Kft"
+  },
+  "s7": {
+   "title": "Cushman & Wakefield Hungary – munkatársak",
+   "url": "https://www.cushmanwakefield.com/en/hungary/people/dvid-csap"
+  },
+  "s8": {
+   "title": "Cushman & Wakefield Hungary – munkatársak (asset services)",
+   "url": "https://www.cushmanwakefield.com/en/hungary/people/viktor-oswald"
+  },
+  "s9": {
+   "title": "Cushman & Wakefield – Halász-Csatári Gábor",
+   "url": "https://www.cushmanwakefield.com/en/hungary/people/gabor-halasz-csatari"
+  },
+  "s10": {
+   "title": "CompanyWall – Cushman & Wakefield Design & Build Hungary Kft.",
+   "url": "https://www.companywall.hu/v%C3%A1llalat/cushman--wakefield-design--build-hungary-kft/MMC7ArzC"
+  },
+  "s11": {
+   "title": "Cushman & Wakefield – 30 years of success",
+   "url": "https://www.cushmanwakefield.com/en/hungary/news/2023/09/30-years-of-success"
+  }
+ },
+ "goodToKnow": [
+  {
+   "date": "2023-09",
+   "kind": "háttér",
+   "text": "Pados Gergely 2013 óta vezeti; a cég a DTZ-vel egyesült, 9 üzletág, 90+ szakértő.",
+   "check": "egy forrás",
+   "src": [
+    "s11"
+   ]
+  }
+ ]
+}

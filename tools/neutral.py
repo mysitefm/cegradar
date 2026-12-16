@@ -1,0 +1,65 @@
+"""Első személyű mondatok semlegesre cserélése minden adatfájlban."""
+import json,glob,re
+M = {
+"Az állásokat ennél a cégnél még nem ellenőriztem.":"Az állások ennél a cégnél még nincsenek ellenőrizve.",
+"Nem vizsgáltam; dokumentált politikai kapcsolatra utaló jelet nem láttam.":"Nincs vizsgálva; dokumentált politikai kapcsolatra utaló jel nem látható.",
+"Nem vizsgáltam, a tulajdonos nincs azonosítva.":"Nincs vizsgálva, a tulajdonos nincs azonosítva.",
+"Nem vizsgáltam.":"Nincs vizsgálva.",
+"A VIDEOTON-csoport tulajdonosi körét nem vizsgáltam.":"A VIDEOTON-csoport tulajdonosi köre nincs vizsgálva.",
+"Megnevezett magyar állami megbízást nem találtam.":"Megnevezett magyar állami megbízás nem található.",
+"Megnevezett állami megbízást nem találtam.":"Megnevezett állami megbízás nem található.",
+"megnevezett állami megbízást nem találtam.":"megnevezett állami megbízás nem található.",
+"Tőzsdei amerikai anyacég, politikai kapcsolatot nem találtam.":"Tőzsdei amerikai anyacég, politikai kapcsolat nem található.",
+"Helyi minősítést nem találtam.":"Helyi minősítés nem található.",
+"Nem találtam politikai kapcsolatot.":"Politikai kapcsolat nem található.",
+"Jelenlegi állami megrendelőt nem azonosítottam.":"Jelenlegi állami megrendelő nem azonosítható.",
+"Politikai kapcsolatra utaló forrást nem találtam.":"Politikai kapcsolatra utaló forrás nem található.",
+"A tulajdonosokat nem tudtam azonosítani, ezért ez a rész hiányos.":"A tulajdonosok nem azonosíthatók a meglévő eszközökkel, ezért ez a rész hiányos.",
+"Nem találtam kapcsolatot, de a tulajdonos nincs azonosítva.":"Kapcsolat nem található, de a tulajdonos nincs azonosítva.",
+"Közvetlen szerződéses kitettséget nem találtam.":"Közvetlen szerződéses kitettség nem található.",
+"Más magyar Atalian-cégeket nem azonosítottam;":"Más magyar Atalian-cég nem azonosítható;",
+"csoportszintre összesítem.":"csoportszintre összesítendő.",
+"Állami megrendelőt nem azonosítottam;":"Állami megrendelő nem azonosítható;",
+"politikai kapcsolatra utaló jelet nem találtam.":"politikai kapcsolatra utaló jel nem található.",
+"Dokumentált politikai kapcsolatot nem találtam.":"Dokumentált politikai kapcsolat nem található.",
+"ezeket még nem azonosítottam.":"ezek még nincsenek azonosítva.",
+"a CompanyWall korlátozása miatt nem tudtam lekérni.":"a CompanyWall korlátozása miatt nem voltak lekérhetők.",
+"Az AKKO Invest tulajdonosi körét nem vizsgáltam.":"Az AKKO Invest tulajdonosi köre nincs vizsgálva.",
+"Közvetlen politikai kapcsolatot nem találtam.":"Közvetlen politikai kapcsolat nem található.",
+"Az anyavállalat (AKKO) tulajdonosi körét nem vizsgáltam.":"Az anyavállalat (AKKO) tulajdonosi köre nincs vizsgálva.",
+"Nem találtam közvetlen kapcsolatot, az AKKO háttere nincs vizsgálva.":"Közvetlen kapcsolat nem található, az AKKO háttere nincs vizsgálva.",
+"Felsővezetői hirdetést nem találtam.":"Felsővezetői hirdetés nem található.",
+"Közvetlen állami vagy EU-támogatásról nem találtam adatot.":"Közvetlen állami vagy EU-támogatásról nincs adat.",
+"A határozat számát még nem rögzítettem.":"A határozat száma még nincs rögzítve.",
+"A magyar jogi személyt (Kft.) nem azonosítottam.":"A magyar jogi személy (Kft.) nincs azonosítva.",
+"ezért 100%-ban számoltam.":"ezért 100%-kal szerepel.",
+"ezt itt nem ellenőriztem":"ez itt nincs ellenőrizve",
+"A csoport cégeit a CompanyWall-belépés után összesítem.":"A csoport cégei a CompanyWall-belépés után összesítendők.",
+"Az arányokat nem láttam.":"Az arányok nem ismertek.",
+"Állami megbízást nem találtam, ügyfelei":"Állami megbízás nem található, ügyfelei",
+"Közvetlen politikai szerepvállalásra utaló forrást nem találtam.":"Közvetlen politikai szerepvállalásra utaló forrás nem található.",
+"A végső magánszemély-tulajdonosokat nem vizsgáltam.":"A végső magánszemély-tulajdonosok nincsenek vizsgálva.",
+"Állami megbízást nem találtam.":"Állami megbízás nem található.",
+"Osztrák hátterű cég, politikai kapcsolatot nem találtam.":"Osztrák hátterű cég, politikai kapcsolat nem található.",
+"Nem találtam kapcsolatot.":"Kapcsolat nem található.",
+"Politikai kockázatot nem találtam,":"Politikai kockázat nem található,",
+"nem találtam más magyar leány- vagy társcéget.":"nem található más magyar leány- vagy társcég.",
+"Más állami finanszírozásról (EXIM, MFB) nem találtam adatot.":"Más állami finanszírozásról (EXIM, MFB) nincs adat.",
+"Vezetőiről nem találtam politikai kapcsolatra utaló forrást.":"Vezetőiről nem található politikai kapcsolatra utaló forrás.",
+"Nem találtam dokumentált politikai kapcsolatot.":"Dokumentált politikai kapcsolat nem található.",
+"Politikai kapcsolatot nem találtam.":"Politikai kapcsolat nem található.",
+"Nem találtam állami megbízást.":"Állami megbízás nem található.",
+"Építőipari cégek pénzügyeit nem gyűjtöttem, mert":"Építőipari cégek pénzügyei nincsenek gyűjtve, mert",
+"ezt üzemeltetési szempontból nem vizsgáltam.":"ez üzemeltetési szempontból nincs vizsgálva.",
+"A tulajdonosokat nem tudtam lekérni.":"A tulajdonosok nem voltak lekérhetők.",
+"Csak egy forrásban találtam meg.":"Csak egy forrásban szerepel.",
+"megnyitottam.":"megnyitva.",
+}
+pat=re.compile(r"\w*(találtam|vizsgáltam|ellenőriztem|láttam|azonosítottam|tudtam|összesítem|számoltam|rögzítettem|megnyitottam|gyűjtöttem|következtetek)\b")
+left=[]
+for f in glob.glob('data/companies/*.json')+['data/schema-mi-erdekel.json','data/companies.json']:
+    txt=open(f,encoding='utf-8').read(); o=txt
+    for k in sorted(M,key=len,reverse=True): txt=txt.replace(k,M[k])
+    if txt!=o: json.loads(txt); open(f,'w',encoding='utf-8').write(txt)
+    for m in re.finditer(r'"[^"]*'+pat.pattern+r'[^"]*"',txt): left.append((f,m.group(0)[:200]))
+print(*left,sep='\n')

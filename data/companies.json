@@ -1,0 +1,313 @@
+{
+  "updated": "2026-12-04",
+  "companies": [
+    {
+      "id": "bn-liwo",
+      "name": "LIWO FM Zrt. (B+N)",
+      "segment": "Létesítményüzemeltetés / FM",
+      "city": "Budapest",
+      "status": "kizárt munkáltatóként, figyelés",
+      "priority": "közepes",
+      "file": "data/companies/bn-liwo.json",
+      "revenue": 368507,
+      "revenueYear": 2025
+    },
+    {
+      "id": "neo",
+      "name": "NEO Property Services Zrt.",
+      "segment": "Property & facility services, generálkivitelezés",
+      "city": "Budapest",
+      "status": "figyelés",
+      "priority": "magas",
+      "file": "data/companies/neo.json",
+      "revenue": 46997,
+      "revenueYear": 2025
+    },
+    {
+      "id": "prizma",
+      "name": "Prizma Csoport (PRIZMA FM Zrt.)",
+      "segment": "FM, takarítás, közétkeztetés",
+      "city": "Budapest",
+      "status": "figyelés",
+      "priority": "közepes",
+      "file": "data/companies/prizma.json",
+      "revenue": 28185,
+      "revenueYear": 2025
+    },
+    {
+      "id": "leadec",
+      "name": "Leadec Kft.",
+      "segment": "Ipari szolgáltatás / FM",
+      "city": "Győr",
+      "status": "figyelés",
+      "priority": "magas",
+      "file": "data/companies/leadec.json",
+      "revenue": 25223,
+      "revenueYear": 2025
+    },
+    {
+      "id": "cbre",
+      "name": "CBRE Magyarország (csoport)",
+      "segment": "Ingatlantanácsadó / FM",
+      "city": "Budapest",
+      "status": "figyelés",
+      "priority": "közepes",
+      "file": "data/companies/cbre.json",
+      "revenue": 21230,
+      "revenueYear": 2025
+    },
+    {
+      "id": "future-fm",
+      "name": "Future FM Zrt. (csoport)",
+      "segment": "FM, takarítás, vagyonvédelem",
+      "city": "Budapest",
+      "status": "figyelés",
+      "priority": "magas",
+      "file": "data/companies/future-fm.json",
+      "revenue": 16755,
+      "revenueYear": 2025
+    },
+    {
+      "id": "bif",
+      "name": "Budapesti Ingatlan Nyrt. (BIF)",
+      "segment": "Ingatlanbefektetés (SZIT)",
+      "city": "Budapest",
+      "status": "figyelés",
+      "priority": "közepes",
+      "file": "data/companies/bif.json",
+      "revenue": 14902,
+      "revenueYear": 2025
+    },
+    {
+      "id": "dome",
+      "name": "Dome Facility Services Group (csoport)",
+      "segment": "Integrált FM",
+      "city": "Budapest",
+      "status": "jelenlegi munkáltató (felmentés alatt, 2027. május)",
+      "priority": "közepes",
+      "file": "data/companies/dome.json",
+      "revenue": 14534,
+      "revenueYear": 2025
+    },
+    {
+      "id": "apleona",
+      "name": "Apleona Magyarország Kft.",
+      "segment": "FM-szolgáltató",
+      "city": "Budapest",
+      "status": "figyelés",
+      "priority": "közepes",
+      "file": "data/companies/apleona.json",
+      "revenue": 11800,
+      "revenueYear": 2025
+    },
+    {
+      "id": "icon",
+      "name": "ICON Real Estate Management Kft.",
+      "segment": "Property & facility management",
+      "city": "Budapest",
+      "status": "figyelés",
+      "priority": "magas",
+      "file": "data/companies/icon.json",
+      "revenue": 9195,
+      "revenueYear": 2025
+    },
+    {
+      "id": "first-facility",
+      "name": "First Facility Kft.",
+      "segment": "FM-szolgáltató",
+      "city": "Budapest",
+      "status": "figyelés",
+      "priority": "magas",
+      "file": "data/companies/first-facility.json",
+      "revenue": 6540,
+      "revenueYear": 2025
+    },
+    {
+      "id": "pg-holding",
+      "name": "PG-HOLDING Zrt.",
+      "segment": "Takarítás, zöldterület, műszaki üzemeltetés",
+      "city": "Budapest",
+      "status": "figyelés",
+      "priority": "magas",
+      "file": "data/companies/pg-holding.json",
+      "revenue": 6247,
+      "revenueYear": 2025
+    },
+    {
+      "id": "colliers",
+      "name": "Colliers Magyarország (csoport)",
+      "segment": "Ingatlantanácsadó / PM-FM",
+      "city": "Budapest",
+      "status": "figyelés",
+      "priority": "közepes",
+      "file": "data/companies/colliers.json",
+      "revenue": 5685,
+      "revenueYear": 2025
+    },
+    {
+      "id": "szigma-coop",
+      "name": "Szigma-Coop Kft.",
+      "segment": "Épületgépészeti kivitelező (építőipar) / üzemeltetés-karbantartás",
+      "city": "Budapest",
+      "status": "figyelés",
+      "priority": "közepes",
+      "file": "data/companies/szigma-coop.json",
+      "revenue": 5172,
+      "revenueYear": 2025
+    },
+    {
+      "id": "jll",
+      "name": "Jones Lang LaSalle Kft. (JLL)",
+      "segment": "Ingatlantanácsadó / FM",
+      "city": "Budapest",
+      "status": "figyelés",
+      "priority": "közepes",
+      "file": "data/companies/jll.json",
+      "revenue": 5008,
+      "revenueYear": 2024
+    },
+    {
+      "id": "atalian",
+      "name": "ATALIAN Global Services Hungary Zrt.",
+      "segment": "Integrált FM",
+      "city": "Budapest",
+      "status": "figyelés",
+      "priority": "közepes",
+      "file": "data/companies/atalian.json",
+      "revenue": 4917,
+      "revenueYear": 2025
+    },
+    {
+      "id": "cushman",
+      "name": "Cushman & Wakefield (csoport)",
+      "segment": "Ingatlantanácsadó / FM",
+      "city": "Budapest",
+      "status": "figyelés",
+      "priority": "közepes",
+      "file": "data/companies/cushman.json",
+      "revenue": 4758,
+      "revenueYear": 2025
+    },
+    {
+      "id": "graphisoft-park",
+      "name": "Graphisoft Park Services Kft.",
+      "segment": "Ingatlanüzemeltetés – csak üzemeltetés érdekes",
+      "city": "Budapest",
+      "status": "figyelés",
+      "priority": "közepes",
+      "file": "data/companies/graphisoft-park.json",
+      "revenue": 3200,
+      "revenueYear": 2025
+    },
+    {
+      "id": "millenia",
+      "name": "Millenia Létesítmény-üzemeltető Zrt.",
+      "segment": "Létesítményüzemeltetés",
+      "city": "Budapest",
+      "status": "figyelés",
+      "priority": "magas",
+      "file": "data/companies/millenia.json",
+      "revenue": 2306,
+      "revenueYear": 2025
+    },
+    {
+      "id": "vectigal",
+      "name": "VECTIGAL Service Kft.",
+      "segment": "Ipari karbantartás",
+      "city": "Budapest",
+      "status": "figyelés",
+      "priority": "közepes",
+      "file": "data/companies/vectigal.json",
+      "revenue": 2233,
+      "revenueYear": 2025
+    },
+    {
+      "id": "ses",
+      "name": "SES Spar European Shopping Centers (Magyarország)",
+      "segment": "Bevásárlóközpont-üzemeltetés – csak üzemeltetés érdekes",
+      "city": "Budapest",
+      "status": "figyelés",
+      "priority": "közepes",
+      "file": "data/companies/ses.json",
+      "revenue": 1666,
+      "revenueYear": 2025
+    },
+    {
+      "id": "pgn",
+      "name": "PGN Kft. (PGN Cégcsoport)",
+      "segment": "FM és generálkivitelezés",
+      "city": "Budapest",
+      "status": "figyelés",
+      "priority": "magas",
+      "file": "data/companies/pgn.json",
+      "revenue": 1154,
+      "revenueYear": 2025
+    },
+    {
+      "id": "pannon-facility",
+      "name": "Pannonfacility Kft. (VIDEOTON-csoport)",
+      "segment": "Ingatlanüzemeltetés, IFM",
+      "city": "Budapest",
+      "status": "figyelés",
+      "priority": "közepes",
+      "file": "data/companies/pannon-facility.json",
+      "revenue": 683,
+      "revenueYear": 2025
+    },
+    {
+      "id": "factory-fm",
+      "name": "Factory Facility Management Kft.",
+      "segment": "FM / építés",
+      "city": "Budapest",
+      "status": "figyelés",
+      "priority": "közepes",
+      "file": "data/companies/factory-fm.json",
+      "revenue": 528,
+      "revenueYear": 2025
+    },
+    {
+      "id": "ceefm",
+      "name": "CEEFM Ingatlanüzemeltető Kft.",
+      "segment": "Takarítás, higiénia, ingatlanüzemeltetés",
+      "city": "Budapest",
+      "status": "figyelés",
+      "priority": "alacsony",
+      "file": "data/companies/ceefm.json",
+      "revenue": 100,
+      "revenueYear": 2025
+    },
+    {
+      "id": "nnzzs",
+      "name": "N.N.Z.Zs. Kft. (NNZZS)",
+      "segment": "FM és projektmenedzsment",
+      "city": "Budapest",
+      "status": "figyelés",
+      "priority": "alacsony",
+      "file": "data/companies/nnzzs.json",
+      "revenue": 95,
+      "revenueYear": 2025
+    },
+    {
+      "id": "deko",
+      "name": "DEKO Group",
+      "segment": "Ipari szolgáltatások (benne létesítményüzemeltetés)",
+      "city": "Budapest",
+      "status": "figyelés",
+      "priority": "alacsony",
+      "file": "data/companies/deko.json",
+      "revenue": 41,
+      "revenueYear": 2025
+    },
+    {
+      "id": "strabag",
+      "name": "STRABAG (Magyarország)",
+      "segment": "Építőipar – csak üzemeltetés érdekes",
+      "city": "Budapest",
+      "status": "figyelés",
+      "priority": "alacsony",
+      "file": "data/companies/strabag.json",
+      "revenue": null,
+      "revenueYear": null
+    }
+  ]
+}

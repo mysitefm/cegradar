@@ -1,0 +1,292 @@
+{
+  "id": "nnzzs",
+  "name": "N.N.Z.Zs. Kft. (NNZZS)",
+  "updated": "2026-12-04",
+  "segment": "FM és projektmenedzsment",
+  "status": "figyelés",
+  "priority": "alacsony",
+  "summary": "2023-ban alapított tatabányai cég: létesítménygazdálkodás (SLA-alapú üzemeltetés, szivattyú- és HVAC-karbantartás, zöldterület, robotfűnyírók), felújítás és projektmenedzsment (Terc-költségtervezés). A honlap szerint a vezetés 15–20 év vezetői tapasztalattal bír. 2025-ös nettó árbevétele 95 M Ft, adózott eredménye 10–20 M Ft, 3–4 fővel. Tulajdonos és ügyvezető: Pápai Norbert.",
+  "basics": {
+    "fullName": "N.N.Z.Zs. Kft.",
+    "shortName": "NNZZS Kft.",
+    "regNo": "11-09-030534",
+    "taxNo": "32352904-2-11",
+    "seat": "2800 Tatabánya, Fő tér 20.",
+    "activity": "6812 Ingatlanfejlesztés",
+    "founded": "2023. 08. 14.",
+    "capital": "3–5 M Ft",
+    "formerNames": [],
+    "rating": "AA (CompanyWall, 2026)",
+    "src": [
+      "s1",
+      "s2",
+      "s3"
+    ]
+  },
+  "group": {
+    "ownerChain": [
+      {
+        "name": "Pápai Norbert",
+        "role": "Közvetlen tulajdonos (CompanyWall)",
+        "src": "s3"
+      },
+      {
+        "name": "Pápai Norbert",
+        "role": "Tulajdonos",
+        "src": "s3"
+      }
+    ],
+    "related": [],
+    "facts": [],
+    "note": ""
+  },
+  "financials": {
+    "unit": "M Ft",
+    "years": [
+      {
+        "year": 2021,
+        "basis": "–",
+        "revenue": null,
+        "netProfit": null,
+        "ebitda": null,
+        "equity": null,
+        "totalAssets": null,
+        "fixedAssets": null,
+        "headcount": null
+      },
+      {
+        "year": 2022,
+        "basis": "–",
+        "revenue": null,
+        "netProfit": null,
+        "ebitda": null,
+        "equity": null,
+        "totalAssets": null,
+        "fixedAssets": null,
+        "headcount": null
+      },
+      {
+        "year": 2023,
+        "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+        "revenue": {
+          "v": 6,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "netProfit": {
+          "v": 5,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "ebitda": null,
+        "equity": {
+          "v": 8,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "totalAssets": null,
+        "fixedAssets": {
+          "v": 0,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "headcount": {
+          "v": 0,
+          "src": "s3",
+          "check": "egy forrás"
+        }
+      },
+      {
+        "year": 2024,
+        "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+        "revenue": {
+          "v": 60,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "netProfit": {
+          "v": 14,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "ebitda": null,
+        "equity": {
+          "v": 21,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "totalAssets": null,
+        "fixedAssets": {
+          "v": 2,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "headcount": {
+          "v": 2,
+          "src": "s3",
+          "check": "egy forrás"
+        }
+      },
+      {
+        "year": 2025,
+        "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+        "revenue": {
+          "v": 95,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "netProfit": {
+          "v": 14,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "ebitda": null,
+        "equity": {
+          "v": 33,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "totalAssets": null,
+        "fixedAssets": {
+          "v": 12,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "headcount": {
+          "v": 3,
+          "src": "s3",
+          "check": "egy forrás"
+        }
+      }
+    ],
+    "extra2025": [],
+    "gaps": "2023–2025: CompanyWall (teljes bevétel). EBITDA és mérlegfőösszeg nincs benne; ezek az e-beszámolóból pótolhatók."
+  },
+  "people": [
+    {
+      "name": "Pápai Norbert",
+      "role": "Tulajdonos, ügyvezető",
+      "note": "",
+      "src": [
+        "s2",
+        "s3"
+      ]
+    }
+  ],
+  "contact": {
+    "phone": "+36 30 494 4288",
+    "email": "info@nnzzs.hu",
+    "web": "https://nnzzs.hu/",
+    "career": "",
+    "linkedin": "",
+    "src": "s1"
+  },
+  "sites": [],
+  "sitesSrc": "s1",
+  "references": [],
+  "industries": "",
+  "services": [
+    "SLA-alapú épületüzemeltetés",
+    "Szivattyú- és HVAC-karbantartás",
+    "Zöldterület, robotfűnyírók",
+    "Felújítás, épületgépészet",
+    "Projektmenedzsment (Terc)"
+  ],
+  "certifications": [],
+  "jobs": {
+    "checked": "",
+    "totalPortal": 0,
+    "totalProfession": 0,
+    "src": [],
+    "items": [],
+    "otherSummary": "Az állások ennél a cégnél még nincsenek ellenőrizve. A következő frissítéskor pótolandó."
+  },
+  "news": [],
+  "state": {
+    "summary": "Nincs vizsgálva.",
+    "publicShare": {
+      "value": "Nem ismert.",
+      "src": "s1",
+      "check": "egy forrás"
+    },
+    "procurements": [],
+    "subsidies": [],
+    "financing": []
+  },
+  "political": {
+    "summary": "Nincs vizsgálva; dokumentált politikai kapcsolatra utaló jel nem látható.",
+    "items": [],
+    "proceedings": [],
+    "policy": []
+  },
+  "risk": {
+    "rating": {
+      "value": "AA+ (CompanyWall, 2026)",
+      "src": [
+        "s3"
+      ]
+    },
+    "scores": [
+      {
+        "dim": "Állami bevételfüggés",
+        "score": 1,
+        "why": "Nincs adat."
+      },
+      {
+        "dim": "Politikai kitettség",
+        "score": 1,
+        "why": "Nincs utaló jel."
+      },
+      {
+        "dim": "Kormányzati intézkedések, szerződéses kockázat",
+        "score": 1,
+        "why": "Nincs adat."
+      },
+      {
+        "dim": "Pénzügyi stabilitás, likviditás",
+        "score": 2,
+        "why": "Kis, nyereséges cég."
+      },
+      {
+        "dim": "Tulajdonosi stabilitás",
+        "score": 2,
+        "why": "Egyszemélyes tulajdon."
+      },
+      {
+        "dim": "Ügyfél- és ágazati koncentráció",
+        "score": 4,
+        "why": "Kevés ügyfél valószínű."
+      }
+    ],
+    "overall": "Mikrovállalkozás; vezetői szerephez túl kicsi.",
+    "forJobSeeker": "3 fős cég: álláslehetőségként nem releváns, inkább partneri/alvállalkozói kapcsolat vagy közös projekt.",
+    "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+  },
+  "checks": [
+    {
+      "item": "Azonosítás",
+      "result": "ellenőrzött",
+      "detail": "A honlap (NNZZS Kft., 2023) és a cégtár (N.N.Z.Zs. Kft., 2023, Tatabánya) egyezik; a CompanyWall és a Nemzeti Cégtár 2025-ös árbevétele is egyezik (95 M Ft)."
+    },
+    {
+      "item": "Pénzügyek 2023–2025, tulajdonos, vezetők",
+      "result": "egy forrás",
+      "detail": "CompanyWall (bejelentkezett lekérés, 2026-12-04)."
+    }
+  ],
+  "myNotes": "",
+  "sources": {
+    "s1": {
+      "title": "NNZZS – honlap",
+      "url": "https://nnzzs.hu/"
+    },
+    "s2": {
+      "title": "Nemzeti Cégtár – N.N.Z.Zs. Kft.",
+      "url": "https://www.nemzeticegtar.hu/nnzzs-kft-c1109030534.html"
+    },
+    "s3": {
+      "title": "CompanyWall – N.N.Z.Zs. Kft. (NNZZS) (2023–2025)",
+      "url": "https://www.companywall.hu/v%C3%A1llalat/nnzzs-kft/MMIknxSY"
+    }
+  }
+}

@@ -1,0 +1,316 @@
+{
+  "id": "jll",
+  "name": "Jones Lang LaSalle Kft. (JLL)",
+  "updated": "2026-12-04",
+  "segment": "Ingatlantanácsadó / FM",
+  "status": "figyelés",
+  "priority": "közepes",
+  "summary": "A JLL magyar cége (TEÁOR 8110, építményüzemeltetés). Bevétele 2022 óta csökken: 5,94 → 5,64 → 5,01 Mrd Ft. 2024-ben 54 M Ft veszteséget írt, 77 fővel. Ügyvezetők: Szögi Edit, Baranyi Richárd, Kiss Arthur. A 2025-ös beszámoló még nem érhető el a CompanyWallon.",
+  "basics": {
+    "fullName": "Jones Lang LaSalle Kft.",
+    "shortName": "JLL Kft.",
+    "regNo": "01-09-261026",
+    "taxNo": "10810491-2-42",
+    "seat": "1075 Budapest, Madách Imre út 14. A. ép. 9. em. (korábban Szabadság tér 14.)",
+    "activity": "Egyéb üzleti szolgáltatás, ingatlanügyletek",
+    "founded": "1992",
+    "capital": "nem ismert",
+    "formerNames": [],
+    "rating": "A−− (CompanyWall, 2026)",
+    "src": [
+      "s1",
+      "s2",
+      "s4"
+    ]
+  },
+  "group": {
+    "ownerChain": [
+      {
+        "name": "Jones Lang LaSalle European Holdings Ltd.",
+        "role": "Közvetlen tulajdonos",
+        "src": "s4"
+      },
+      {
+        "name": "Jones Lang LaSalle Inc. (NYSE: JLL)",
+        "role": "Nemzetközi anyavállalat",
+        "src": "s3"
+      }
+    ],
+    "related": [],
+    "facts": [
+      {
+        "label": "Csoport árbevétele 2025",
+        "value": "26,1 Mrd USD (+11,5%)",
+        "src": "s3"
+      }
+    ],
+    "note": ""
+  },
+  "financials": {
+    "unit": "M Ft",
+    "years": [
+      {
+        "year": 2021,
+        "basis": "–",
+        "revenue": null,
+        "netProfit": null,
+        "ebitda": null,
+        "equity": null,
+        "totalAssets": null,
+        "fixedAssets": null,
+        "headcount": null
+      },
+      {
+        "year": 2022,
+        "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+        "revenue": {
+          "v": 5942,
+          "src": "s4",
+          "check": "egy forrás"
+        },
+        "netProfit": {
+          "v": 580,
+          "src": "s4",
+          "check": "egy forrás"
+        },
+        "ebitda": null,
+        "equity": {
+          "v": 2335,
+          "src": "s4",
+          "check": "egy forrás"
+        },
+        "totalAssets": null,
+        "fixedAssets": {
+          "v": 118,
+          "src": "s4",
+          "check": "egy forrás"
+        },
+        "headcount": {
+          "v": 90,
+          "src": "s4",
+          "check": "egy forrás"
+        }
+      },
+      {
+        "year": 2023,
+        "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+        "revenue": {
+          "v": 5641,
+          "src": "s4",
+          "check": "egy forrás"
+        },
+        "netProfit": {
+          "v": 147,
+          "src": "s4",
+          "check": "egy forrás"
+        },
+        "ebitda": null,
+        "equity": {
+          "v": 2482,
+          "src": "s4",
+          "check": "egy forrás"
+        },
+        "totalAssets": null,
+        "fixedAssets": {
+          "v": 44,
+          "src": "s4",
+          "check": "egy forrás"
+        },
+        "headcount": {
+          "v": 62,
+          "src": "s4",
+          "check": "egy forrás"
+        }
+      },
+      {
+        "year": 2024,
+        "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+        "revenue": {
+          "v": 5008,
+          "src": "s4",
+          "check": "egy forrás"
+        },
+        "netProfit": {
+          "v": -54,
+          "src": "s4",
+          "check": "egy forrás"
+        },
+        "ebitda": null,
+        "equity": {
+          "v": 2427,
+          "src": "s4",
+          "check": "egy forrás"
+        },
+        "totalAssets": null,
+        "fixedAssets": {
+          "v": 31,
+          "src": "s4",
+          "check": "egy forrás"
+        },
+        "headcount": {
+          "v": 77,
+          "src": "s4",
+          "check": "egy forrás"
+        }
+      },
+      {
+        "year": 2025,
+        "basis": "–",
+        "revenue": null,
+        "netProfit": null,
+        "ebitda": null,
+        "equity": null,
+        "totalAssets": null,
+        "fixedAssets": null,
+        "headcount": null
+      }
+    ],
+    "extra2025": [],
+    "gaps": "Az adatok a CompanyWall pénzügyi összefoglalójából valók (teljes bevétel, nem csak nettó árbevétel). EBITDA és mérlegfőösszeg nincs benne, ezek az e-beszámolóból pótolhatók. A 2021–2022-es évek (JLL: 2021 és 2025) nincsenek lekérve."
+  },
+  "people": [
+    {
+      "name": "Szögi Edit",
+      "role": "Ügyvezető",
+      "note": "",
+      "src": "s4"
+    },
+    {
+      "name": "Baranyi Richárd",
+      "role": "Ügyvezető",
+      "note": "",
+      "src": "s4"
+    },
+    {
+      "name": "Kiss Arthur",
+      "role": "Ügyvezető",
+      "note": "",
+      "src": "s4"
+    }
+  ],
+  "contact": {
+    "phone": "nem ismert",
+    "email": "nem ismert",
+    "web": "https://www.jll.hu",
+    "career": "https://careers.jll.com",
+    "linkedin": "https://www.linkedin.com/company/jll",
+    "src": "s1"
+  },
+  "sites": [
+    {
+      "city": "Budapest",
+      "address": "Madách Imre út 14."
+    }
+  ],
+  "sitesSrc": "s1",
+  "references": [],
+  "industries": "",
+  "services": [
+    "Bérbeadás, befektetési tanácsadás",
+    "Értékbecslés",
+    "Projekt- és fejlesztésmenedzsment",
+    "Integrált FM, workplace"
+  ],
+  "certifications": [],
+  "jobs": {
+    "checked": "",
+    "totalPortal": 0,
+    "totalProfession": 0,
+    "src": [],
+    "items": [],
+    "otherSummary": "Az állások ennél a cégnél még nincsenek ellenőrizve. A következő frissítéskor pótolandó."
+  },
+  "news": [],
+  "state": {
+    "summary": "Megnevezett állami megbízás nem található.",
+    "publicShare": {
+      "value": "Nem ismert.",
+      "src": "s1",
+      "check": "egy forrás"
+    },
+    "procurements": [],
+    "subsidies": [],
+    "financing": []
+  },
+  "political": {
+    "summary": "Tőzsdei amerikai anyacég, politikai kapcsolat nem található.",
+    "items": [
+      {
+        "fact": "Végső tulajdonos a Jones Lang LaSalle Inc. (tőzsdei).",
+        "type": "tény",
+        "src": "s3",
+        "check": "egy forrás"
+      }
+    ],
+    "proceedings": [],
+    "policy": []
+  },
+  "risk": {
+    "rating": {
+      "value": "Helyi minősítés nem található.",
+      "src": []
+    },
+    "scores": [
+      {
+        "dim": "Állami bevételfüggés",
+        "score": 1,
+        "why": "Magánügyfelek."
+      },
+      {
+        "dim": "Politikai kitettség",
+        "score": 1,
+        "why": "Politikai kapcsolat nem található."
+      },
+      {
+        "dim": "Kormányzati intézkedések, szerződéses kockázat",
+        "score": 1,
+        "why": "Közvetlenül nem érintett."
+      },
+      {
+        "dim": "Pénzügyi stabilitás, likviditás",
+        "score": 3,
+        "why": "Három éve csökkenő bevétel, 2024-ben veszteség. A tőke viszont stabil (2,4 Mrd Ft)."
+      },
+      {
+        "dim": "Tulajdonosi stabilitás",
+        "score": 2,
+        "why": "Stabil nemzetközi tulajdonos."
+      },
+      {
+        "dim": "Ügyfél- és ágazati koncentráció",
+        "score": 3,
+        "why": "A tranzakciós bevétel ciklikus."
+      }
+    ],
+    "overall": "Alacsony politikai kockázat. A helyi létszám csökken.",
+    "forJobSeeker": "Kis magyar létszám. Nagyvállalati FM-szerződés (IFM) esetén lehet vezetői igény, ezt az álláshirdetések mutatják meg.",
+    "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+  },
+  "checks": [
+    {
+      "item": "Pénzügyek és vezetők",
+      "result": "egy forrás",
+      "detail": "CompanyWall, 2022–2024."
+    }
+  ],
+  "myNotes": "",
+  "sources": {
+    "s1": {
+      "title": "EMIS – Jones Lang LaSalle Kft. (2026)",
+      "url": "https://www.emis.cn/php/company-profile/HU/Jones_Lang_LaSalle_Kft_en_2415252.html"
+    },
+    "s2": {
+      "title": "EMIS – Jones Lang Lasalle Kft. (korábbi profil)",
+      "url": "https://www.emis.cn/php/company-profile/HU/Jones_Lang_Lasalle_Kft_en_2415252.html"
+    },
+    "s3": {
+      "title": "Macrotrends – JLL árbevétel",
+      "url": "https://www.macrotrends.net/stocks/charts/JLL/jones-lang-lasalle/revenue"
+    },
+    "s4": {
+      "title": "CompanyWall – Jones Lang LaSalle Kft. (JLL) (2023–2025 pénzügyi összefoglaló)",
+      "url": "https://www.companywall.hu/v%C3%A1llalat/jones-lang-lasalle-kft/MMGgGCf0"
+    }
+  },
+  "overall": "Alacsony politikai kockázat, gyengülő helyi üzlet."
+}

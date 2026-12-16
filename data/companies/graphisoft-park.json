@@ -1,0 +1,326 @@
+{
+ "id": "graphisoft-park",
+ "name": "Graphisoft Park Services Kft.",
+ "updated": "2026-12-04",
+ "segment": "Ingatlanüzemeltetés – csak üzemeltetés érdekes",
+ "status": "figyelés",
+ "priority": "közepes",
+ "summary": "A Graphisoft Park SE 100%-os üzemeltető leánya (2008). Bevétel 2,91 → 3,06 → 3,20 Mrd Ft (2023–2025), zömmel továbbszámlázott üzemeltetési költség; eredmény nulla körüli (2025: 16 M Ft), 13 fő. Ügyvezetők: Bognár Tünde, Gilincsek Péter.",
+ "basics": {
+  "fullName": "Graphisoft Park Services Ingatlanüzemeltető és Szolgáltató Kft.",
+  "shortName": "Graphisoft Park Services Kft.",
+  "regNo": "01-09-907477",
+  "taxNo": "14518517-2-41",
+  "seat": "1031 Budapest, Záhony utca 7.",
+  "activity": "6820 Saját tulajdonú, bérelt ingatlan bérbeadása, üzemeltetése",
+  "founded": "2008",
+  "capital": "10–20 M Ft",
+  "formerNames": [],
+  "rating": "A (CompanyWall, 2026)",
+  "src": [
+   "s1",
+   "s3"
+  ]
+ },
+ "group": {
+  "ownerChain": [
+   {
+    "name": "Graphisoft Park SE Ingatlanfejlesztő Európai Részvénytársaság",
+    "role": "Közvetlen tulajdonos (CompanyWall)",
+    "src": "s3"
+   }
+  ],
+  "related": [],
+  "facts": [],
+  "note": ""
+ },
+ "financials": {
+  "unit": "M Ft",
+  "years": [
+   {
+    "year": 2021,
+    "basis": "–",
+    "revenue": null,
+    "netProfit": null,
+    "ebitda": null,
+    "equity": null,
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": null
+   },
+   {
+    "year": 2022,
+    "basis": "–",
+    "revenue": null,
+    "netProfit": null,
+    "ebitda": null,
+    "equity": null,
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": null
+   },
+   {
+    "year": 2023,
+    "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+    "revenue": {
+     "v": 2906,
+     "src": "s3",
+     "check": "egy forrás"
+    },
+    "netProfit": {
+     "v": 32,
+     "src": "s3",
+     "check": "egy forrás"
+    },
+    "ebitda": null,
+    "equity": {
+     "v": 100,
+     "src": "s3",
+     "check": "egy forrás"
+    },
+    "totalAssets": null,
+    "fixedAssets": {
+     "v": 46,
+     "src": "s3",
+     "check": "egy forrás"
+    },
+    "headcount": {
+     "v": 13,
+     "src": "s3",
+     "check": "egy forrás"
+    }
+   },
+   {
+    "year": 2024,
+    "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+    "revenue": {
+     "v": 3057,
+     "src": "s3",
+     "check": "egy forrás"
+    },
+    "netProfit": {
+     "v": -4,
+     "src": "s3",
+     "check": "egy forrás"
+    },
+    "ebitda": null,
+    "equity": {
+     "v": 96,
+     "src": "s3",
+     "check": "egy forrás"
+    },
+    "totalAssets": null,
+    "fixedAssets": {
+     "v": 57,
+     "src": "s3",
+     "check": "egy forrás"
+    },
+    "headcount": {
+     "v": 12,
+     "src": "s3",
+     "check": "egy forrás"
+    }
+   },
+   {
+    "year": 2025,
+    "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+    "revenue": {
+     "v": 3200,
+     "src": "s3",
+     "check": "egy forrás"
+    },
+    "netProfit": {
+     "v": 16,
+     "src": "s3",
+     "check": "egy forrás"
+    },
+    "ebitda": null,
+    "equity": {
+     "v": 112,
+     "src": "s3",
+     "check": "egy forrás"
+    },
+    "totalAssets": null,
+    "fixedAssets": {
+     "v": 39,
+     "src": "s3",
+     "check": "egy forrás"
+    },
+    "headcount": {
+     "v": 13,
+     "src": "s3",
+     "check": "egy forrás"
+    }
+   }
+  ],
+  "extra2025": [],
+  "gaps": "2023–2025: CompanyWall (teljes bevétel). EBITDA és mérlegfőösszeg nincs benne; ezek az e-beszámolóból pótolhatók."
+ },
+ "people": [
+  {
+   "name": "Bognár Tünde",
+   "role": "Ügyvezető",
+   "note": "",
+   "src": "s1"
+  },
+  {
+   "name": "Gilincsek Péter",
+   "role": "Ügyvezető",
+   "note": "",
+   "src": "s1"
+  }
+ ],
+ "contact": {
+  "phone": "",
+  "email": "",
+  "web": "https://www.graphisoftpark.hu",
+  "career": "",
+  "linkedin": "",
+  "src": "s1"
+ },
+ "sites": [],
+ "sitesSrc": "s1",
+ "references": [],
+ "industries": "",
+ "services": [],
+ "certifications": [],
+ "jobs": {
+  "checked": "",
+  "totalPortal": 0,
+  "totalProfession": 0,
+  "src": [],
+  "items": [],
+  "otherSummary": "Az állások ennél a cégnél még nincsenek ellenőrizve. A következő frissítéskor pótolandó."
+ },
+ "news": [],
+ "state": {
+  "summary": "Nincs vizsgálva.",
+  "publicShare": {
+   "value": "Nem ismert.",
+   "src": "s1",
+   "check": "egy forrás"
+  },
+  "procurements": [],
+  "subsidies": [],
+  "financing": []
+ },
+ "political": {
+  "summary": "Nincs vizsgálva.",
+  "items": [],
+  "proceedings": [],
+  "policy": []
+ },
+ "risk": {
+  "rating": {
+   "value": "Nem ismert.",
+   "src": []
+  },
+  "scores": [
+   {
+    "dim": "Állami bevételfüggés",
+    "score": 1,
+    "why": "Magánbérlők (tech-cégek, egyetem)."
+   },
+   {
+    "dim": "Politikai kitettség",
+    "score": 1,
+    "why": "Nincs utaló jel."
+   },
+   {
+    "dim": "Kormányzati intézkedések, szerződéses kockázat",
+    "score": 1,
+    "why": "Nincs adat."
+   },
+   {
+    "dim": "Pénzügyi stabilitás, likviditás",
+    "score": 1,
+    "why": "Tőzsdei anyavállalat."
+   },
+   {
+    "dim": "Tulajdonosi stabilitás",
+    "score": 1,
+    "why": "Tőzsdei anyavállalat."
+   },
+   {
+    "dim": "Ügyfél- és ágazati koncentráció",
+    "score": 3,
+    "why": "Egyetlen park."
+   }
+  ],
+  "overall": "Alacsony kockázat; kis, tulajdonosi oldali üzemeltető szervezet.",
+  "forJobSeeker": "Tulajdonosi oldali üzemeltetésvezető vagy park-üzemeltetési igazgató szerep lehet. Kis csapat, de nagy, egyedi ingatlanegyüttes.",
+  "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+ },
+ "checks": [
+  {
+   "item": "Pénzügyek 2023–2025, tulajdonos, vezetők",
+   "result": "egy forrás",
+   "detail": "CompanyWall (bejelentkezett lekérés, 2026-12-04)."
+  }
+ ],
+ "myNotes": "",
+ "sources": {
+  "s1": {
+   "title": "Nemzeti Cégtár – Graphisoft Park Services Kft.",
+   "url": "https://www.nemzeticegtar.hu/graphisoft-park-services-kft-e10405674.html"
+  },
+  "s3": {
+   "title": "CompanyWall – Graphisoft Park Services Kft. (2023–2025)",
+   "url": "https://www.companywall.hu/v%C3%A1llalat/graphisoft-park-services-kft/MMG0BlLY"
+  },
+  "s4": {
+   "title": "Graphisoft Park – Board/Management Information",
+   "url": "https://financialreports.eu/filings/graphisoft-park-se-real-estate-development/boardmanagement-information/2026/19460210/"
+  },
+  "s5": {
+   "title": "Economx – Graphisoft Park féléves jelentés",
+   "url": "https://www.economx.hu/vallalatok/graphisoft-park-feleves-jelentes-netto-eredmeny/"
+  },
+  "s6": {
+   "title": "Xpatloop – Graphisoft Park earnings",
+   "url": "https://xpatloop.com/channels/2026/02/graphisoft-park-mega-earnings-boosted-by-property-sale-in-north-budapest.html"
+  },
+  "s7": {
+   "title": "D&T Europe – Graphisoft Park dividend",
+   "url": "https://dteurope.com/?p=79371"
+  }
+ },
+ "goodToKnow": [
+  {
+   "date": "2026-02-13",
+   "kind": "hír",
+   "text": "2026. február 23-tól új műszaki igazgatói pozíció jött létre, Gilincsek Péter töltötte be. Az üzemeltetés tehát belső irányítás alatt van.",
+   "check": "egy forrás",
+   "src": [
+    "s4"
+   ]
+  },
+  {
+   "date": "2026-08-12",
+   "kind": "hír",
+   "text": "Kihasználtság 94% (2026. I. félév), a budapesti átlag 88%.",
+   "check": "egy forrás",
+   "src": [
+    "s5"
+   ]
+  },
+  {
+   "date": "2026-02-24",
+   "kind": "hír",
+   "text": "2025: bérleti bevétel 17,51 M EUR; egy fejlesztési telek eladásán kb. 11,1 M EUR nyereség; 2026-os nettó eredmény-előrejelzés 8,1 M EUR.",
+   "check": "egy forrás",
+   "src": [
+    "s6"
+   ]
+  },
+  {
+   "date": "2026-04-30",
+   "kind": "hír",
+   "text": "Az osztalékfizetés miatt 11,6 M EUR hitelt refinanszíroztak a UniCreditnél, ez évi kb. 0,5 M EUR többlet kamatköltség.",
+   "check": "egy forrás",
+   "src": [
+    "s7"
+   ]
+  }
+ ]
+}

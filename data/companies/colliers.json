@@ -1,0 +1,501 @@
+{
+  "id": "colliers",
+  "name": "Colliers Magyarország (csoport)",
+  "updated": "2026-12-04",
+  "segment": "Ingatlantanácsadó / PM-FM",
+  "status": "figyelés",
+  "priority": "közepes",
+  "summary": "A tőzsdei Colliers (NASDAQ/TSX: CIGI) magyar csoportja, 1992 óta. Három magyar cég: Colliers Magyarország Kft. (tanácsadás, bérbeadás, befektetés), Colliers Asset Services Kft. (ingatlan- és létesítménykezelés, a REMS-ág) és Colliers Design & Build Kft. (irodakialakítás, projekt). A csoport 2025-ös bevétele kb. 5,7 Mrd Ft (nem konszolidált összeg). Az üzemeltetési ág kicsi: 0,97 Mrd Ft, 20–49 fő. Vezérigazgató és mindhárom cég ügyvezetője: Mazsaroff Kata.",
+  "basics": {
+    "fullName": "Colliers Magyarország Nemzetközi Ingatlanközvetítő Kft. (csoport anyacége)",
+    "shortName": "Colliers Magyarország Kft.",
+    "regNo": "01-09-166209",
+    "taxNo": "10754559-2-41",
+    "seat": "1027 Budapest, Bem József utca 1/B",
+    "activity": "6831 Ingatlanügyletek közvetítése",
+    "founded": "1992. 07. 27.",
+    "capital": "10–20 M Ft",
+    "formerNames": [],
+    "rating": "",
+    "src": [
+      "s1",
+      "s4"
+    ]
+  },
+  "group": {
+    "ownerChain": [
+      {
+        "name": "Colliers International EMEA Holdings Limited",
+        "role": "Tulajdonos (Colliers Magyarország Kft.)",
+        "src": "s1"
+      },
+      {
+        "name": "Mazsaroff Kata, Ecsődi Miklós Gábor, Beck Tamás",
+        "role": "Magánszemély tulajdonosok (partneri modell; arányok nem ismertek)",
+        "src": "s1"
+      },
+      {
+        "name": "Colliers (NASDAQ, TSX: CIGI)",
+        "role": "Nemzetközi anyavállalat",
+        "src": "s7"
+      }
+    ],
+    "related": [
+      {
+        "name": "Colliers Asset Services Kft. (PM/FM-ág, korábban Colliers Nemzetközi Ingatlanüzemeltető és Kezelő Kft.)",
+        "regNo": "01-09-191300",
+        "seat": "1027 Budapest, Bem József utca 1/B",
+        "status": "Leányvállalat, tulajdonos: Colliers Magyarország Kft.",
+        "detail": "Bevétel 2022: 0,51 → 2023: 0,76 → 2024: 0,88 → 2025: 0,97 Mrd Ft. Adózott eredmény 2024: 59 M Ft, 2025: 100–200 M Ft sáv. Létszám 2024: 25 fő. Ügyvezető: Mazsaroff Kata. TEÁOR 6820.",
+        "src": "s2"
+      },
+      {
+        "name": "Colliers Design & Build Kft.",
+        "regNo": "01-09-729420",
+        "seat": "Budapest",
+        "status": "Leányvállalat, tulajdonos: Colliers Magyarország Kft.",
+        "detail": "Bevétel 2023: 0,14 → 2024: 1,47 → 2025: 2,87 Mrd Ft. Adózott eredmény 2025: −120 M Ft, saját tőke 2025: −116 M Ft (negatív). 14 fő.",
+        "src": "s3"
+      }
+    ],
+    "facts": [
+      {
+        "label": "Nemzetközi csoport",
+        "value": "kb. 5,7 Mrd USD éves bevétel, 27 000 szakember (a cég LinkedIn-oldala szerint)",
+        "src": "s7"
+      }
+    ],
+    "note": "A csoportösszeg egyszerű összeadás, nem konszolidált. A 2025-ös Design & Build adat 'teljes bevétel', a másik kettő nettó árbevétel."
+  },
+  "financials": {
+    "unit": "M Ft",
+    "years": [
+      {
+        "year": 2021,
+        "basis": "–",
+        "revenue": null,
+        "netProfit": null,
+        "ebitda": null,
+        "equity": null,
+        "totalAssets": null,
+        "fixedAssets": null,
+        "headcount": null
+      },
+      {
+        "year": 2022,
+        "basis": "–",
+        "revenue": null,
+        "netProfit": null,
+        "ebitda": null,
+        "equity": null,
+        "totalAssets": null,
+        "fixedAssets": null,
+        "headcount": null
+      },
+      {
+        "year": 2023,
+        "basis": "csoport: magyar tagok egyszerű összege (nem konszolidált)",
+        "revenue": {
+          "v": 2700,
+          "src": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "check": "egy forrás",
+          "note": "Összeg: Colliers Mo. 1,79 + Asset Services 0,76 + Design & Build 0,14 Mrd"
+        },
+        "netProfit": {
+          "v": -108,
+          "src": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "check": "egy forrás",
+          "note": "Összeg: −80,5 + 11,6 − 39,2 M Ft"
+        },
+        "ebitda": null,
+        "equity": {
+          "v": 963,
+          "src": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "check": "egy forrás",
+          "note": "Összeg: 922 + 74 − 33 M Ft"
+        },
+        "totalAssets": null,
+        "fixedAssets": null,
+        "headcount": {
+          "v": 45,
+          "src": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "check": "egy forrás",
+          "note": "21 + 21 + 3 fő"
+        }
+      },
+      {
+        "year": 2024,
+        "basis": "csoport: magyar tagok egyszerű összege (nem konszolidált)",
+        "revenue": {
+          "v": 4872,
+          "src": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "check": "egy forrás",
+          "note": "Összeg: Colliers Mo. 2,52 + Asset Services 0,88 + Design & Build 1,47 Mrd"
+        },
+        "netProfit": {
+          "v": 130,
+          "src": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "check": "egy forrás",
+          "note": "Összeg: 35,3 + 58,5 + 36,2 M Ft"
+        },
+        "ebitda": null,
+        "equity": {
+          "v": 1094,
+          "src": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "check": "egy forrás",
+          "note": "Összeg: 958 + 132 + 4 M Ft"
+        },
+        "totalAssets": null,
+        "fixedAssets": null,
+        "headcount": {
+          "v": 62,
+          "src": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "check": "egy forrás",
+          "note": "25 + 25 + 12 fő"
+        }
+      },
+      {
+        "year": 2025,
+        "basis": "csoport: magyar tagok egyszerű összege (nem konszolidált)",
+        "revenue": {
+          "v": 5685,
+          "src": [
+            "s4",
+            "s5",
+            "s3"
+          ],
+          "check": "egy forrás",
+          "note": "Összeg: Colliers Mo. 1,85 (nettó) + Asset Services 0,97 (nettó) + Design & Build 2,87 Mrd (teljes bevétel)"
+        },
+        "netProfit": null,
+        "ebitda": null,
+        "equity": null,
+        "totalAssets": null,
+        "fixedAssets": null,
+        "headcount": null
+      }
+    ],
+    "extra2025": [
+      {
+        "label": "Üzemeltetési ág (Colliers Asset Services) nettó árbevétele",
+        "value": "967 M Ft",
+        "src": "s5",
+        "year": 2025
+      },
+      {
+        "label": "Üzemeltetési ág adózott eredménye",
+        "value": "100–200 M Ft (sáv)",
+        "src": "s5",
+        "year": 2025
+      },
+      {
+        "label": "Colliers Magyarország Kft. adózott eredménye",
+        "value": "−100 – −200 M Ft (sáv)",
+        "src": "s4",
+        "year": 2025
+      },
+      {
+        "label": "Design & Build adózott eredménye",
+        "value": "−120 M Ft",
+        "src": "s3",
+        "year": 2025
+      },
+      {
+        "label": "Létszám (Colliers Mo. / Asset Services)",
+        "value": "20–49 fő / 20–49 fő (sáv)",
+        "src": "s4",
+        "year": 2025
+      },
+      {
+        "label": "Üzemeltetési ág létszáma",
+        "value": "28 fő",
+        "src": "s6",
+        "year": 2026
+      }
+    ],
+    "gaps": "A 2025-ös csoportszintű eredmény csak sávokból áll össze (kb. −100 és −250 M Ft között). A 2021–2022-es csoportadat hiányos (a Design & Build 2022-es adata nem látszik)."
+  },
+  "people": [
+    {
+      "name": "Mazsaroff Kata",
+      "role": "CEO / Managing Partner, mindhárom magyar cég ügyvezetője, résztulajdonos",
+      "note": "",
+      "src": [
+        "s1",
+        "s2",
+        "s3",
+        "s8"
+      ]
+    },
+    {
+      "name": "Ecsődi Miklós Gábor",
+      "role": "Director, Head of Occupier Services; résztulajdonos",
+      "note": "",
+      "src": [
+        "s1",
+        "s9"
+      ]
+    },
+    {
+      "name": "Beck Tamás",
+      "role": "Director, Head of Industrial; résztulajdonos",
+      "note": "",
+      "src": [
+        "s1",
+        "s9"
+      ]
+    },
+    {
+      "name": "Zelles-Görgey Balázs",
+      "role": "Director, Head of Capital Markets (2025. augusztustól)",
+      "note": "",
+      "src": [
+        "s10"
+      ]
+    },
+    {
+      "name": "Csörgő Anita",
+      "role": "Director, Head of Retail",
+      "note": "",
+      "src": [
+        "s9"
+      ]
+    },
+    {
+      "name": "Tóth Kristóf",
+      "role": "Associate Director, Head of Research",
+      "note": "",
+      "src": [
+        "s9"
+      ]
+    }
+  ],
+  "contact": {
+    "phone": "+36 1 336 4200",
+    "email": "budapest@colliers.com",
+    "web": "https://www.colliers.com/hu-hu",
+    "career": "https://www.colliers.com/hu-hu",
+    "linkedin": "https://linkedin.com/company/colliers",
+    "src": "s2"
+  },
+  "sites": [
+    {
+      "city": "Budapest",
+      "address": "Bem József utca 1/B (központ)"
+    }
+  ],
+  "sitesSrc": "s4",
+  "references": [],
+  "industries": "",
+  "services": [
+    "Ingatlankezelés (property management, REMS)",
+    "Létesítménykezelés (facility management)",
+    "Bérbeadás és bérlői képviselet",
+    "Befektetési tanácsadás",
+    "Értékbecslés",
+    "Irodakialakítás (Design & Build)",
+    "Kutatás"
+  ],
+  "certifications": [],
+  "jobs": {
+    "checked": "",
+    "totalPortal": 0,
+    "totalProfession": 0,
+    "src": [],
+    "items": [],
+    "otherSummary": "Az állások ennél a cégnél még nincsenek ellenőrizve. A következő frissítéskor pótolandó."
+  },
+  "news": [
+    {
+      "date": "2026-08-14",
+      "title": "Colliers: a magyar kereskedelmi ingatlanpiacra 610 M EUR befektetés érkezett 2026 első félévében (+26,7%)",
+      "src": "s11"
+    },
+    {
+      "date": "2025-08-01",
+      "title": "Zelles-Görgey Balázs a befektetési üzletág új vezetője",
+      "src": "s10"
+    }
+  ],
+  "state": {
+    "summary": "A CompanyWall szerint egyik magyar Colliers-cég sem indul ajánlattevőként közbeszerzésen. Megnevezett állami megbízás nem található.",
+    "publicShare": {
+      "value": "Valószínűleg elhanyagolható: közbeszerzési ajánlattevőként nem szerepel.",
+      "src": "s2",
+      "check": "egy forrás"
+    },
+    "procurements": [],
+    "subsidies": [],
+    "financing": []
+  },
+  "political": {
+    "summary": "Tőzsdei kanadai–amerikai anyacég, helyi partneri tulajdonosokkal. Politikai kapcsolatra utaló forrás nem található.",
+    "items": [],
+    "proceedings": [],
+    "policy": []
+  },
+  "risk": {
+    "rating": {
+      "value": "Nincs ellenőrizve.",
+      "src": []
+    },
+    "scores": [
+      {
+        "dim": "Állami bevételfüggés",
+        "score": 1,
+        "why": "Közbeszerzésen nem indul."
+      },
+      {
+        "dim": "Politikai kitettség",
+        "score": 1,
+        "why": "Nincs utaló jel."
+      },
+      {
+        "dim": "Kormányzati intézkedések, szerződéses kockázat",
+        "score": 1,
+        "why": "Magánpiaci befektetői és bérlői ügyfélkör."
+      },
+      {
+        "dim": "Pénzügyi stabilitás, likviditás",
+        "score": 3,
+        "why": "A tanácsadó anyacég és a Design & Build 2025-ben veszteséges; a D&B saját tőkéje negatív. Az üzemeltetési ág nyereséges."
+      },
+      {
+        "dim": "Tulajdonosi stabilitás",
+        "score": 1,
+        "why": "Tőzsdei nemzetközi csoport, helyi partnerekkel."
+      },
+      {
+        "dim": "Ügyfél- és ágazati koncentráció",
+        "score": 3,
+        "why": "Ingatlanpiaci ciklusnak kitett (tranzakciós bevételek); az üzemeltetési ág kicsi."
+      }
+    ],
+    "overall": "Alacsony politikai kockázat. A magyar FM/PM-ág kicsi (kb. 1 Mrd Ft, 20–49 fő), a csoport súlypontja a tanácsadás.",
+    "forJobSeeker": "FM-vezetői szempontból szűk mozgástér: az üzemeltetési ág kb. 1 Mrd Ft, 25 fő körül, főleg property management. Egy PM/FM-ág felépítése, bővítése lehet a téma; a Colliers 2020-ban is ezzel a céllal vett fel PM/FM-vezetőt.",
+    "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+  },
+  "checks": [
+    {
+      "item": "Pénzügyek, tulajdonosok, vezetők",
+      "result": "egy forrás",
+      "detail": "CompanyWall (2022–2025, tulajdonosok), Nemzeti Cégtár (2025-ös nettó árbevétel és sávok)."
+    }
+  ],
+  "myNotes": "",
+  "sources": {
+    "s1": {
+      "title": "CompanyWall – Colliers Magyarország Kft.",
+      "url": "https://www.companywall.hu/v%C3%A1llalat/colliers-magyarorszag-kft/MMBk2xq0"
+    },
+    "s2": {
+      "title": "CompanyWall – Colliers Asset Services Kft.",
+      "url": "https://www.companywall.hu/v%C3%A1llalat/colliers-asset-services-kft/MMBk27iq"
+    },
+    "s3": {
+      "title": "CompanyWall – Colliers Design & Build Kft.",
+      "url": "https://www.companywall.hu/v%C3%A1llalat/colliers-design--build-kft/MMBkLvwC"
+    },
+    "s4": {
+      "title": "Nemzeti Cégtár – Colliers Magyarország Kft.",
+      "url": "https://www.nemzeticegtar.hu/colliers-magyarorszag-kft-c0109166209.html"
+    },
+    "s5": {
+      "title": "Nemzeti Cégtár – Colliers Asset Services Kft.",
+      "url": "https://www.nemzeticegtar.hu/colliers-asset-services-kft-c0109191300.html"
+    },
+    "s6": {
+      "title": "EMIS – Colliers Asset Services Kft.",
+      "url": "https://www.emis.cn/php/company-profile/HU/Colliers_Asset_Services_Kft_en_4345766.html"
+    },
+    "s7": {
+      "title": "Colliers – LinkedIn céges oldal",
+      "url": "https://linkedin.com/company/colliers"
+    },
+    "s8": {
+      "title": "Property Forum – Colliers relaunches retail service line in Hungary",
+      "url": "https://www.property-forum.eu/news/colliers-relaunches-retail-service-line-in-hungary/17891"
+    },
+    "s9": {
+      "title": "Daily News Hungary – Colliers sajtótájékoztató 2026",
+      "url": "https://dailynewshungary.com/cn/2026-%e5%b9%b4%e5%8c%88%e7%89%99%e5%88%a9%e6%88%bf%e5%9c%b0%e4%ba%a7%e5%b8%82%e5%9c%ba%e5%b0%86%e5%a6%82%e4%bd%95%e5%8f%91%e5%b1%95%ef%bc%9f/"
+    },
+    "s10": {
+      "title": "Property Forum – Colliers Hungary names new Head of Capital Markets",
+      "url": "https://www.property-forum.eu/news/colliers-hungary-names-new-head-of-capital-markets/20286"
+    },
+    "s11": {
+      "title": "bne IntelliNews – Hungary’s commercial property market draws €610mn",
+      "url": "https://www.intellinews.com/hungary-s-commercial-property-market-draws-610mn-investment-in-h1-461394/"
+    },
+    "s12": {
+      "title": "Colliers – Katalin Honi kinevezése (2020)",
+      "url": "https://sandbox-cmsimport.colliers.com/en-hu/news/20200923_katalin_honi"
+    },
+    "s13": {
+      "title": "Privátbankár – Új üzemeltetőre talált a budapesti pláza",
+      "url": "https://privatbankar.hu/cikkek/ingatlan/uj-uzemeltetore-talalt-a-budapesti-plaza-304198.html"
+    }
+  },
+  "goodToKnow": [
+    {
+      "date": "2020-09-23",
+      "kind": "háttér",
+      "check": "egy forrás",
+      "src": [
+        "s12"
+      ],
+      "text": "2020 szeptemberében Honi Katalin lett a magyar PM- és FM-üzletág vezetője, azzal a céllal, hogy növelje a PM- és FM-üzletet. Érdemes ellenőrizni, ki vezeti most az ágat."
+    },
+    {
+      "date": "régebbi",
+      "kind": "háttér",
+      "check": "egy forrás",
+      "src": [
+        "s13"
+      ],
+      "text": "Egy Privátbankár-cikk szerint a Colliers REMS végezte a KÖKI Terminál üzemeltetési feladatait (a cikk dátuma az oldalon nem egyértelmű, ezért korábbi állapotként kezelendő)."
+    },
+    {
+      "date": "2026",
+      "kind": "háttér",
+      "check": "egy forrás",
+      "src": [
+        "s1"
+      ],
+      "text": "Partneri tulajdonosi modell: a Colliers Magyarország Kft.-ben a nemzetközi holding mellett Mazsaroff Kata, Ecsődi Miklós és Beck Tamás is tulajdonos."
+    }
+  ]
+}

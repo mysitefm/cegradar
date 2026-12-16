@@ -1,0 +1,244 @@
+{
+ "id": "strabag",
+ "name": "STRABAG (Magyarország)",
+ "updated": "2026-12-04",
+ "segment": "Építőipar – csak üzemeltetés érdekes",
+ "status": "figyelés",
+ "priority": "alacsony",
+ "summary": "A STRABAG Magyarországon építőipari cégekkel van jelen (STRABAG Általános Építő Kft., STRABAG Építőipari Zrt. stb.). FM-ága, a STRABAG Property and Facility Services Zrt. 2019-ben a WING-hez került, ma NEO Property Services Zrt. A STRABAG PFS 2026-ban Németországban, Ausztriában, Csehországban, Szlovákiában, Lengyelországban és Romániában működik, Magyarországon nem.",
+ "basics": {
+  "fullName": "STRABAG-csoport magyar cégei",
+  "shortName": "STRABAG",
+  "regNo": "több cég",
+  "taxNo": "",
+  "seat": "1117 Budapest, Gábor Dénes u. (csoportközpont)",
+  "activity": "Építőipar",
+  "founded": "",
+  "capital": "",
+  "formerNames": [],
+  "rating": "",
+  "src": [
+   "s1"
+  ]
+ },
+ "group": {
+  "ownerChain": [
+   {
+    "name": "STRABAG SE (Ausztria)",
+    "role": "Anyavállalat",
+    "src": "s2"
+   }
+  ],
+  "related": [
+   {
+    "name": "NEO Property Services Zrt.",
+    "regNo": "01-10-045154",
+    "seat": "",
+    "status": "Volt STRABAG PFS Zrt., 2019-ben eladva",
+    "detail": "Lásd a NEO adatlapját.",
+    "src": "s3"
+   }
+  ],
+  "facts": [
+   {
+    "label": "STRABAG PFS országai (2026)",
+    "value": "DE, AT, CZ, SK, PL (+ RO akvizíció 2026)",
+    "src": [
+     "s2",
+     "s4"
+    ]
+   }
+  ],
+  "note": "Ha a STRABAG saját magyar ingatlanjainak üzemeltetése érdekel, azt a NEO vagy belső szervezet végezheti, ez nincs ellenőrizve."
+ },
+ "financials": {
+  "unit": "M Ft",
+  "years": [
+   {
+    "year": 2021,
+    "basis": "–",
+    "revenue": null,
+    "netProfit": null,
+    "ebitda": null,
+    "equity": null,
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": null
+   },
+   {
+    "year": 2022,
+    "basis": "–",
+    "revenue": null,
+    "netProfit": null,
+    "ebitda": null,
+    "equity": null,
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": null
+   },
+   {
+    "year": 2023,
+    "basis": "–",
+    "revenue": null,
+    "netProfit": null,
+    "ebitda": null,
+    "equity": null,
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": null
+   },
+   {
+    "year": 2024,
+    "basis": "–",
+    "revenue": null,
+    "netProfit": null,
+    "ebitda": null,
+    "equity": null,
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": null
+   },
+   {
+    "year": 2025,
+    "basis": "–",
+    "revenue": null,
+    "netProfit": null,
+    "ebitda": null,
+    "equity": null,
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": null
+   }
+  ],
+  "extra2025": [],
+  "gaps": "Építőipari cégek pénzügyei nincsenek gyűjtve, mert csak az üzemeltetés érdekes."
+ },
+ "people": [],
+ "contact": {
+  "phone": "",
+  "email": "",
+  "web": "https://www.strabag.hu",
+  "career": "https://www.strabag.hu",
+  "linkedin": "",
+  "src": "s1"
+ },
+ "sites": [],
+ "sitesSrc": "s1",
+ "references": [],
+ "industries": "",
+ "services": [],
+ "certifications": [],
+ "jobs": {
+  "checked": "",
+  "totalPortal": 0,
+  "totalProfession": 0,
+  "src": [],
+  "items": [],
+  "otherSummary": "Az állások ennél a cégnél még nincsenek ellenőrizve. A következő frissítéskor pótolandó."
+ },
+ "news": [],
+ "state": {
+  "summary": "Az építőipari cégek jelentős állami megrendelő-állománnyal dolgoznak, ez üzemeltetési szempontból nincs vizsgálva.",
+  "publicShare": {
+   "value": "Nem vizsgált.",
+   "src": "s1",
+   "check": "egy forrás"
+  },
+  "procurements": [],
+  "subsidies": [],
+  "financing": []
+ },
+ "political": {
+  "summary": "Nincs vizsgálva.",
+  "items": [],
+  "proceedings": [],
+  "policy": []
+ },
+ "risk": {
+  "rating": {
+   "value": "",
+   "src": []
+  },
+  "scores": [
+   {
+    "dim": "Állami bevételfüggés",
+    "score": 3,
+    "why": "Építőiparban magas állami arány (nem vizsgált)."
+   },
+   {
+    "dim": "Politikai kitettség",
+    "score": 2,
+    "why": "Nem vizsgált."
+   },
+   {
+    "dim": "Kormányzati intézkedések, szerződéses kockázat",
+    "score": 3,
+    "why": "Állami beruházások felülvizsgálata érintheti."
+   },
+   {
+    "dim": "Pénzügyi stabilitás, likviditás",
+    "score": 1,
+    "why": "Nagy nemzetközi csoport."
+   },
+   {
+    "dim": "Tulajdonosi stabilitás",
+    "score": 1,
+    "why": "Tőzsdei anyacég."
+   },
+   {
+    "dim": "Ügyfél- és ágazati koncentráció",
+    "score": 3,
+    "why": "Építőipari ciklus."
+   }
+  ],
+  "overall": "FM-szempontból Magyarországon a NEO az utódcég.",
+  "forJobSeeker": "FM-szerep a STRABAG-nál Magyarországon jelenleg nincs; a NEO a releváns cég. Ha a STRABAG PFS visszalépne a magyar piacra (régiós terjeszkedés: RO 2026), az lehetőség lehet.",
+  "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+ },
+ "checks": [
+  {
+   "item": "STRABAG PFS magyar jelenléte",
+   "result": "ellenőrzött",
+   "detail": "A STRABAG PFS csoportoldala nem listáz magyar céget, a NEO elődje a STRABAG PFS Zrt. volt."
+  }
+ ],
+ "myNotes": "",
+ "sources": {
+  "s1": {
+   "title": "OPTEN – STRABAG cégek keresése",
+   "url": "https://webshop.opten.hu/strabag-altalanos-epito-kft-e10424557.html"
+  },
+  "s2": {
+   "title": "STRABAG PFS – Our group of companies",
+   "url": "https://www.strabag-pfs.com/en/about-us/our-group-of-companies"
+  },
+  "s3": {
+   "title": "Property Forum: Wing buys property management company (2019)",
+   "url": "https://www.property-forum.eu/news/wing-buys-property-management-company/3935"
+  },
+  "s4": {
+   "title": "Property Forum: STRABAG PFS acquires Brenneka to enter Romania (2026)",
+   "url": "https://www.property-forum.eu/news/tag/building-services"
+  }
+ },
+ "goodToKnow": [
+  {
+   "date": "2026-08-20",
+   "kind": "hír",
+   "text": "A STRABAG PFS-csoport Romániába lépett (Brenneka felvásárlás).",
+   "check": "egy forrás",
+   "src": [
+    "s4"
+   ]
+  },
+  {
+   "date": "2026",
+   "kind": "háttér",
+   "text": "A STRABAG PFS csoportoldala a nemzeti cégek között Németországot, Ausztriát, Lengyelországot, Szlovákiát és Csehországot sorolja, Magyarországot nem. A magyar cég helyét a csoportban érdemes tisztázni.",
+   "check": "egy forrás",
+   "src": [
+    "s2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,466 @@
+{
+ "id": "bif",
+ "name": "Budapesti Ingatlan Nyrt. (BIF)",
+ "updated": "2026-12-04",
+ "segment": "Ingatlanbefektetés (SZIT)",
+ "status": "figyelés",
+ "priority": "közepes",
+ "summary": "Tőzsdén jegyzett szabályozott ingatlanbefektetési társaság (SZIT). Budapesti irodákat, garázsokat, szállodát és lakásokat birtokol és üzemeltet, a Harsánylejtőn telkeket fejleszt. 2025-ös konszolidált árbevétele 14,9 Mrd Ft, adózott eredménye 10,8 Mrd Ft. Többségi tulajdonosa a Schmidt Mária-család cége.",
+ "basics": {
+  "fullName": "Budapesti Ingatlan Hasznosítási és Fejlesztési Nyrt.",
+  "shortName": "BIF",
+  "regNo": "01-10-042813",
+  "taxNo": "12041781-2-42",
+  "seat": "1065 Budapest, Bajcsy-Zsilinszky út 57.",
+  "activity": "Ingatlan-bérbeadás és -fejlesztés (SZIT 2018. 12. 31-től)",
+  "founded": "1994 (alapító: Állami Vagyonügynökség)",
+  "capital": "275 245 801 részvény",
+  "formerNames": [],
+  "rating": "AA−− (CompanyWall, 2026)",
+  "src": [
+   "s1",
+   "s2",
+   "s3",
+   "s11"
+  ]
+ },
+ "group": {
+  "ownerChain": [
+   {
+    "name": "PIÓ-21 Kft.",
+    "role": "Többségi tulajdonos",
+    "src": [
+     "s4",
+     "s5"
+    ]
+   },
+   {
+    "name": "Schmidt Mária és két gyermeke (Ungár Anna, Ungár Péter)",
+    "role": "Közvetett tulajdonosok, egy korábbi BÉT-tájékoztatás szerint 64,4%-ban",
+    "src": "s5"
+   }
+  ],
+  "related": [],
+  "facts": [
+   {
+    "label": "Portfólió",
+    "value": "10 irodaház (6 B, 4 A kategóriás), 2 garázs, szálloda (Madách tér), hostel, lakóépületek, kb. 39 ha telek a Harsánylejtőn",
+    "src": "s2"
+   },
+   {
+    "label": "Létszám",
+    "value": "66 fő",
+    "src": "s6"
+   }
+  ],
+  "note": ""
+ },
+ "financials": {
+  "unit": "M Ft",
+  "years": [
+   {
+    "year": 2021,
+    "basis": "–",
+    "revenue": null,
+    "netProfit": null,
+    "ebitda": null,
+    "equity": null,
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": null
+   },
+   {
+    "year": 2022,
+    "basis": "–",
+    "revenue": null,
+    "netProfit": null,
+    "ebitda": null,
+    "equity": null,
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": null
+   },
+   {
+    "year": 2023,
+    "basis": "–",
+    "revenue": null,
+    "netProfit": null,
+    "ebitda": null,
+    "equity": null,
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": null
+   },
+   {
+    "year": 2024,
+    "basis": "konszolidált (IFRS)",
+    "revenue": {
+     "v": 13388,
+     "src": "s2",
+     "check": "ellenőrzött",
+     "note": "A Stockanalysis is 13,39 Mrd Ft-ot közöl."
+    },
+    "netProfit": {
+     "v": 10802,
+     "src": "s2",
+     "check": "egy forrás"
+    },
+    "ebitda": {
+     "v": 10827,
+     "src": "s2",
+     "check": "egy forrás"
+    },
+    "equity": {
+     "v": 78077,
+     "src": "s2",
+     "check": "egy forrás"
+    },
+    "totalAssets": {
+     "v": 103929,
+     "src": "s2",
+     "check": "egy forrás"
+    },
+    "fixedAssets": null,
+    "headcount": null
+   },
+   {
+    "year": 2025,
+    "basis": "konszolidált (IFRS)",
+    "revenue": {
+     "v": 14902,
+     "src": "s2",
+     "check": "egy forrás"
+    },
+    "netProfit": {
+     "v": 10817,
+     "src": "s2",
+     "check": "egy forrás"
+    },
+    "ebitda": {
+     "v": 10676,
+     "src": "s2",
+     "check": "egy forrás"
+    },
+    "equity": {
+     "v": 86141,
+     "src": "s2",
+     "check": "egy forrás"
+    },
+    "totalAssets": {
+     "v": 110682,
+     "src": "s2",
+     "check": "egy forrás"
+    },
+    "fixedAssets": null,
+    "headcount": {
+     "v": 66,
+     "src": "s6",
+     "check": "egy forrás",
+     "note": "Stockanalysis, időpont nem ismert"
+    }
+   }
+  ],
+  "extra2025": [
+   {
+    "label": "Befektetési célú ingatlanok",
+    "value": "88 929 M Ft (2024: 84 301 M Ft)",
+    "src": "s2"
+   },
+   {
+    "label": "Javasolt osztalék 2025 után",
+    "value": "5 176 M Ft",
+    "src": "s2"
+   },
+   {
+    "label": "Árbevétel-növekedés 2024",
+    "value": "+63,5%",
+    "src": "s6"
+   },
+   {
+    "label": "Egyedi beszámoló (CompanyWall): bevétel / adózott eredmény",
+    "value": "16 014 / 10 492 M Ft, 69 fő",
+    "src": "s11",
+    "year": 2025
+   }
+  ],
+  "gaps": "2021–2023 a korábbi éves jelentésekből (BÉT) pótolható."
+ },
+ "people": [
+  {
+   "name": "Dr. Ungár Anna",
+   "role": "Az igazgatóság elnöke, vezérigazgató",
+   "note": "",
+   "src": [
+    "s2",
+    "s7"
+   ]
+  },
+  {
+   "name": "Berecz Kristóf",
+   "role": "Az igazgatóság alelnöke",
+   "note": "",
+   "src": "s2"
+  },
+  {
+   "name": "Dr. Hárshegyi Frigyes, Julian Tzvetkov, Vaszily Miklós",
+   "role": "Igazgatósági tagok (2027. 04. 30-ig)",
+   "note": "",
+   "src": "s2"
+  },
+  {
+   "name": "Zdeborsky György Vilmos",
+   "role": "Igazgatótanácsi tag (cégjegyzék)",
+   "note": "",
+   "src": "s11"
+  }
+ ],
+ "contact": {
+  "phone": "+36 1 457 3860",
+  "email": "nem ismert",
+  "web": "https://www.bif.hu",
+  "career": "https://www.bif.hu",
+  "linkedin": "https://www.linkedin.com/search/results/companies/?keywords=Budapesti%20Ingatlan",
+  "src": "s1"
+ },
+ "sites": [
+  {
+   "city": "Budapest",
+   "address": "Bajcsy-Zsilinszky út 57. (székhely)"
+  },
+  {
+   "city": "Budapest",
+   "address": "BIF Tower, Üllői út 114–116."
+  },
+  {
+   "city": "Budapest",
+   "address": "Major Udvar, Városmajor u. 12."
+  },
+  {
+   "city": "Budapest",
+   "address": "Flórián Udvar"
+  }
+ ],
+ "sitesSrc": "s2",
+ "references": [
+  {
+   "client": "Magyar Posta (bérlő)",
+   "scope": "Budai Központi Kézbesítő Posta a megvásárolt irodaházban",
+   "basis": "sajtó (régebbi)",
+   "src": "s5"
+  },
+  {
+   "client": "BIF Tower",
+   "scope": "Egyetlen bérlő székháza",
+   "basis": "éves jelentés",
+   "src": "s2"
+  }
+ ],
+ "industries": "Budapesti iroda, parkolás, szálloda, lakás",
+ "services": [
+  "Bérbeadás",
+  "Saját ingatlanok üzemeltetése",
+  "Fejlesztés"
+ ],
+ "certifications": [],
+ "jobs": {
+  "checked": "",
+  "totalPortal": 0,
+  "totalProfession": 0,
+  "src": [],
+  "items": [],
+  "otherSummary": "Az állások ennél a cégnél még nincsenek ellenőrizve. A következő frissítéskor pótolandó."
+ },
+ "news": [
+  {
+   "date": "2026-04-30",
+   "title": "Éves rendes közgyűlés, 2025-ös éves jelentés",
+   "src": "s3"
+  },
+  {
+   "date": "2026-09-15",
+   "title": "Tarr Zoltán miniszter felmentette Schmidt Máriát a Terror Háza főigazgatói posztjáról",
+   "src": "s8"
+  }
+ ],
+ "state": {
+  "summary": "Alacsony közvetlen állami kitettség. Állami alapítású (1994), bérlői között állami cég is van (Magyar Posta).",
+  "publicShare": {
+   "value": "Nem ismert. Az éves jelentés megnevezett közszférás bérlőt nem említ.",
+   "src": [
+    "s2",
+    "s5"
+   ],
+   "check": "egy forrás"
+  },
+  "procurements": [],
+  "subsidies": [],
+  "financing": []
+ },
+ "political": {
+  "summary": "A többségi tulajdonos család politikailag ismert. Az alábbiak forrással dokumentált tények és megnevezett szereplők állításai.",
+  "items": [
+   {
+    "fact": "A BIF-et egy korábbi BÉT-tájékoztatás szerint közvetve 64,4%-ban Schmidt Mária és két gyermeke birtokolja. A cikk idején Ungár Péter LMP-s országgyűlési képviselő volt.",
+    "type": "tény",
+    "src": "s5",
+    "check": "egy forrás"
+   },
+   {
+    "fact": "Schmidt Mária 2002–2026 között a Terror Háza főigazgatója volt. 2026. 09. 15-én Tarr Zoltán miniszter felmentette.",
+    "type": "tény",
+    "src": [
+     "s8",
+     "s9"
+    ],
+    "check": "ellenőrzött"
+   },
+   {
+    "fact": "Schmidt Mária saját közlése szerint ismert ellenzéki politikai szimpátiája miatt lépnek fel a múzeum ellen.",
+    "type": "állítás",
+    "src": "s10",
+    "check": "egy forrás"
+   },
+   {
+    "fact": "2017-ben a Magyar Nemzet egy svájci BIF-részvényest Mészáros Lőrinchez kötött.",
+    "type": "állítás",
+    "src": "s4",
+    "check": "egy forrás"
+   }
+  ],
+  "proceedings": [
+   {
+    "fact": "2017-ben az MNB felfüggesztette a BIF-részvények kereskedését a késve közzétett éves jelentés miatt.",
+    "src": "s4",
+    "check": "egy forrás"
+   }
+  ],
+  "policy": []
+ },
+ "risk": {
+  "rating": {
+   "value": "Tőzsdei SZIT. Erős tőkehelyzet: saját tőke 86,1 Mrd Ft, mérlegfőösszeg 110,7 Mrd Ft (2025).",
+   "src": [
+    "s2"
+   ]
+  },
+  "scores": [
+   {
+    "dim": "Állami bevételfüggés",
+    "score": 2,
+    "why": "Állami alapítás, állami bérlő is van, de a bevétel főleg piaci bérleti díj."
+   },
+   {
+    "dim": "Politikai kitettség",
+    "score": 4,
+    "why": "A tulajdonos család politikailag ismert, a 2026-os kormányváltás után ellenzéki szerepben."
+   },
+   {
+    "dim": "Kormányzati intézkedések, szerződéses kockázat",
+    "score": 2,
+    "why": "Közvetlen szerződéses kitettség nem található."
+   },
+   {
+    "dim": "Pénzügyi stabilitás, likviditás",
+    "score": 1,
+    "why": "Nagyon erős tőkehelyzet, magas EBITDA-marzs."
+   },
+   {
+    "dim": "Tulajdonosi stabilitás",
+    "score": 2,
+    "why": "Stabil családi többségi tulajdon."
+   },
+   {
+    "dim": "Ügyfél- és ágazati koncentráció",
+    "score": 3,
+    "why": "Budapesti irodapiaci koncentráció."
+   }
+  ],
+  "overall": "Pénzügyileg erős, politikailag exponált tulajdonosú ingatlancég. Az üzleti kockázat alacsony, a megítélési kockázat közepes.",
+  "forJobSeeker": "Kis létszámú (66 fő) ingatlantulajdonos, saját üzemeltetéssel. Üzemeltetési vagy asset-vezetői szerep lehet, de a szervezet kicsi.",
+  "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+ },
+ "checks": [
+  {
+   "item": "2024–2025-ös konszolidált számok",
+   "result": "ellenőrzött",
+   "detail": "Az igazgatósági jelentés (BÉT) és a Stockanalysis 2024-es árbevétele egyezik."
+  },
+  {
+   "item": "Tulajdonosi arány (64,4%)",
+   "result": "egy forrás",
+   "detail": "Régebbi Privátbankár-cikk BÉT-tájékoztatásra hivatkozva. A friss arányt a BÉT részvényesi oldalán kell ellenőrizni."
+  },
+  {
+   "item": "Schmidt Mária felmentése",
+   "result": "ellenőrzött",
+   "detail": "Az Economx, a 444 és az Origo egyezik."
+  },
+  {
+   "item": "Egyedi és konszolidált számok",
+   "result": "ellenőrzött",
+   "detail": "A CompanyWall egyedi adatai (2025: 10,49 Mrd Ft adózott eredmény) nagyságrendben egyeznek a konszolidált IFRS-számokkal (10,82 Mrd Ft)."
+  }
+ ],
+ "myNotes": "",
+ "sources": {
+  "s1": {
+   "title": "BÉT – Budapesti Ingatlan Nyrt. cégprofil",
+   "url": "https://bse.hu/pages/company_profile/$security/BIF"
+  },
+  "s2": {
+   "title": "BIF igazgatósági jelentés 2025 (BÉT)",
+   "url": "https://beta3.bet.hu/newkibdata/129439682/Annex%201%20BIF%20Report%20of%20the%20Board%20of%20Directors%202025.pdf"
+  },
+  "s3": {
+   "title": "BÉT: BIF Annual Report 2025",
+   "url": "https://bet.hu/site/newkib/en/2026.04./BIF_Annual_Report_2025_129453455"
+  },
+  "s4": {
+   "title": "Privátbankár: Újabb csavar Schmidt Máriáék cégénél (2017)",
+   "url": "https://privatbankar.hu/cikkek/reszveny/ujabb-csavar-schmidt-mariaek-cegenel-vege-a-felfuggesztesnek-307500.html"
+  },
+  "s5": {
+   "title": "Privátbankár: Az egykori posta-központtal gazdagodhat Schmidt Mária cége",
+   "url": "https://privatbankar.hu/cikkek/reszveny/az-egykori-posta-kozponttal-gazdagodhat-schmidt-maria-cege-330332.html"
+  },
+  "s6": {
+   "title": "Stockanalysis – BIF árbevétel",
+   "url": "https://stockanalysis.com/quote/bud/BIF/revenue/"
+  },
+  "s7": {
+   "title": "Portfolio: Profit és szenvedély – BIF (2024)",
+   "url": "https://www.portfolio.hu/premium/20240415/profit-es-szenvedely-mi-mozgatja-a-budapesti-irodafejleszteseket-680167"
+  },
+  "s8": {
+   "title": "Economx: Menesztették Schmidt Máriát (2026. 09. 15.)",
+   "url": "https://www.economx.hu/belfold/tarr-zoltan-schmidt-maria-felmetes-terror-haza-bezaras/"
+  },
+  "s9": {
+   "title": "444: Schmidt Mária az SZDSZ-t sejti a leváltása mögött (2026. 09.)",
+   "url": "https://444.hu/2026/09/15/schmidt-maria-az-szdsz-t-sejti-a-levaltasa-mogott"
+  },
+  "s10": {
+   "title": "Economx: Schmidt Mária a Terror Háza bezárásáról",
+   "url": "https://www.economx.hu/belfold/schmidt-maria-terror-haza-bezaras-es-atvilagitas-tarr-zoltan/"
+  },
+  "s11": {
+   "title": "CompanyWall – Budapesti Ingatlan Nyrt.",
+   "url": "https://www.companywall.hu/v%C3%A1llalat/budapesti-ingatlan-nyrt/MMBh2l3R"
+  },
+  "s12": {
+   "title": "Economx – Zdeborsky György a BIF-ben",
+   "url": "https://www.economx.hu/vallalatok/bif-zdeborsky-gyorgy-schmidt-maria/"
+  }
+ },
+ "goodToKnow": [
+  {
+   "date": "2026-07-13",
+   "kind": "hír",
+   "text": "Rendkívüli közgyűlés: Zdeborsky György exbankár az igazgatóság és az audit bizottság tagja lett (2027 április végéig). A BIF többségi tulajdonosa Schmidt Mária családi vállalkozása.",
+   "check": "egy forrás",
+   "src": [
+    "s12"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,552 @@
+{
+ "id": "dome",
+ "name": "Dome Facility Services Group (csoport)",
+ "updated": "2026-12-04",
+ "segment": "Integrált FM",
+ "status": "jelenlegi munkáltató (felmentés alatt, 2027. május)",
+ "priority": "közepes",
+ "summary": "Magyar integrált FM-csoport (2003). Csoportszinten – Dome Facility Services Kft., Pentolt Kft., Dome Energy Kft. együtt, nem konszolidált – a bevétel 11,13 → 12,27 → 14,53 Mrd Ft (2023–2025), az adózott eredmény 54 → 473 → 342 M Ft, a létszám 632 → 531 → 554 fő. Ügyvezetés: Décsi Gábor (managing partner), Molnár István András, Orova László, Németh Zoltán; Pentolt: Szirovatka Károly József. A csoport tőkéjében 2021 óta az MFB-csoporthoz tartozó Hiventures is részt vesz passzív befektetőként.",
+ "basics": {
+  "fullName": "Dome Facility Services Kft.",
+  "shortName": "Dome FSG",
+  "regNo": "01-09-712535",
+  "taxNo": "12970247-2-41",
+  "seat": "1023 Budapest, Lajos utca 28–32. I. em.",
+  "activity": "8110 Építményüzemeltetés",
+  "founded": "2003. 02. 13.",
+  "capital": "nem ismert",
+  "formerNames": [],
+  "rating": "A (CompanyWall, 2026)",
+  "src": [
+   "s1"
+  ]
+ },
+ "group": {
+  "ownerChain": [
+   {
+    "name": "Dome Group Hungary Zrt.",
+    "role": "Közvetlen tulajdonos; vezérigazgató: Décsi Gábor. Részvényesei nyilvánosan nem láthatók.",
+    "src": [
+     "s1",
+     "s3"
+    ]
+   },
+   {
+    "name": "Dome Group Holding Kft. (01-09-881105)",
+    "role": "Csoportholding. Tulajdonosai: B-SEVEN Befektető Kft. (a Biggeorge Holding Kft. tulajdona; ügyvezetők Nagygyörgy Tamás László, Nagygyörgy Tibor János) és Drexler & Co. Holding Kft. (Décsi Gábor, dr. Szentandrási Dóra).",
+    "src": [
+     "s4",
+     "s5",
+     "s6"
+    ]
+   },
+   {
+    "name": "Hiventures (MFB-csoport)",
+    "role": "Passzív pénzügyi befektető a Dome Group Hungary Zrt.-ben 2021 óta",
+    "src": "s7"
+   }
+  ],
+  "related": [
+   {
+    "name": "Pentolt Kft.",
+    "regNo": "01-09-725194",
+    "seat": "1037 Budapest, Kunigunda útja 58.",
+    "status": "Tulajdonos: Dome Group Hungary Zrt.",
+    "detail": "Alapítva 1996; TEÁOR 7112 (mérnöki tevékenység). Bevétel 1,36 → 1,77 → 2,26 Mrd Ft (2023–2025), adózott eredmény 2025: 181 M Ft, 46 fő. Ügyvezetők: Décsi Gábor, Szirovatka Károly József.",
+    "src": "s13"
+   },
+   {
+    "name": "Dome Energy Kft.",
+    "regNo": "01-09-964909",
+    "seat": "1023 Budapest, Lajos u. 28–32.",
+    "status": "Tulajdonos: Dome Group Hungary Zrt.",
+    "detail": "Energetikai mérnöki szolgáltatás. Bevétel 2025: 370 M Ft, eredmény −11 M Ft, saját tőke kb. 0, 16 fő.",
+    "src": "s2"
+   },
+   {
+    "name": "Dome Capital Kft.",
+    "regNo": "01-09-408370",
+    "seat": "1023 Budapest, Lajos u. 28–32.",
+    "status": "Tulajdonosok: Dome Group Holding Kft. és MFB Vállalati Beruházási és Tranzakciós Magántőkealap",
+    "detail": "Holding (TEÁOR 6422), 2022-ben alapítva; 699 M Ft befektetett eszköz, 2025-ös eredmény 65 M Ft.",
+    "src": "s8"
+   }
+  ],
+  "facts": [
+   {
+    "label": "2023-as akvizíció",
+    "value": "Tűzvédelmi rendszerekkel foglalkozó szakcég felvásárlása, Hiventures-tőkével kiegészítve",
+    "src": "s7"
+   },
+   {
+    "label": "CAFM",
+    "value": "SINGU CAFM-platform bevezetése az egész csoportban",
+    "src": "s9"
+   }
+  ],
+  "note": "A Dome Group Hungary Zrt. pénzügyi adatai a CompanyWallon nem jelennek meg."
+ },
+ "financials": {
+  "unit": "M Ft",
+  "years": [
+   {
+    "year": 2021,
+    "basis": "–",
+    "revenue": null,
+    "netProfit": null,
+    "ebitda": null,
+    "equity": null,
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": null
+   },
+   {
+    "year": 2022,
+    "basis": "–",
+    "revenue": null,
+    "netProfit": null,
+    "ebitda": null,
+    "equity": null,
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": null
+   },
+   {
+    "year": 2023,
+    "basis": "csoport: magyar üzemeltető tagok egyszerű összege (nem konszolidált)",
+    "revenue": {
+     "v": 11132,
+     "src": [
+      "s1",
+      "s13",
+      "s2"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: Dome Facility Services Kft, 9,49 Mrd, Pentolt Kft, 1,36 Mrd, Dome Energy Kft, 0,29 Mrd"
+    },
+    "netProfit": {
+     "v": 54,
+     "src": [
+      "s1",
+      "s13",
+      "s2"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: Dome Facility Services Kft, -0,08 Mrd, Pentolt Kft, 0,10 Mrd, Dome Energy Kft, 0,03 Mrd"
+    },
+    "ebitda": null,
+    "equity": {
+     "v": 629,
+     "src": [
+      "s1",
+      "s13",
+      "s2"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: Dome Facility Services Kft, 0,16 Mrd, Pentolt Kft, 0,43 Mrd, Dome Energy Kft, 0,04 Mrd"
+    },
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": {
+     "v": 632,
+     "src": [
+      "s1",
+      "s13",
+      "s2"
+     ],
+     "check": "egy forrás"
+    }
+   },
+   {
+    "year": 2024,
+    "basis": "csoport: magyar üzemeltető tagok egyszerű összege (nem konszolidált)",
+    "revenue": {
+     "v": 12266,
+     "src": [
+      "s1",
+      "s13",
+      "s2"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: Dome Facility Services Kft, 10,13 Mrd, Pentolt Kft, 1,77 Mrd, Dome Energy Kft, 0,36 Mrd"
+    },
+    "netProfit": {
+     "v": 473,
+     "src": [
+      "s1",
+      "s13",
+      "s2"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: Dome Facility Services Kft, 0,29 Mrd, Pentolt Kft, 0,16 Mrd, Dome Energy Kft, 0,02 Mrd"
+    },
+    "ebitda": null,
+    "equity": {
+     "v": 956,
+     "src": [
+      "s1",
+      "s13",
+      "s2"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: Dome Facility Services Kft, 0,43 Mrd, Pentolt Kft, 0,51 Mrd, Dome Energy Kft, 0,02 Mrd"
+    },
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": {
+     "v": 531,
+     "src": [
+      "s1",
+      "s13",
+      "s2"
+     ],
+     "check": "egy forrás"
+    }
+   },
+   {
+    "year": 2025,
+    "basis": "csoport: magyar üzemeltető tagok egyszerű összege (nem konszolidált)",
+    "revenue": {
+     "v": 14534,
+     "src": [
+      "s1",
+      "s13",
+      "s2"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: Dome Facility Services Kft, 11,90 Mrd, Pentolt Kft, 2,26 Mrd, Dome Energy Kft, 0,37 Mrd"
+    },
+    "netProfit": {
+     "v": 342,
+     "src": [
+      "s1",
+      "s13",
+      "s2"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: Dome Facility Services Kft, 0,17 Mrd, Pentolt Kft, 0,18 Mrd, Dome Energy Kft, -0,01 Mrd"
+    },
+    "ebitda": null,
+    "equity": {
+     "v": 723,
+     "src": [
+      "s1",
+      "s13",
+      "s2"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: Dome Facility Services Kft, 0,31 Mrd, Pentolt Kft, 0,41 Mrd, Dome Energy Kft, 0,00 Mrd"
+    },
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": {
+     "v": 554,
+     "src": [
+      "s1",
+      "s13",
+      "s2"
+     ],
+     "check": "egy forrás"
+    }
+   }
+  ],
+  "extra2025": [
+   {
+    "label": "Pentolt Kft. bevétele / eredménye",
+    "value": "2 261 / 181 M Ft, 46 fő",
+    "src": "s13",
+    "year": 2025
+   },
+   {
+    "label": "Dome Energy Kft. bevétele",
+    "value": "370 M Ft, 16 fő",
+    "src": "s2",
+    "year": 2025
+   },
+   {
+    "label": "Nettó eredményhányad",
+    "value": "1,4% (2024: 2,9%)",
+    "src": "s1",
+    "year": 2025
+   }
+  ],
+  "gaps": "A 2023–2025-ös sorok csoportszintűek: Dome Facility Services Kft., Pentolt Kft., Dome Energy Kft. egyszerű összege (CompanyWall teljes bevétel), nem konszolidált. A csoporton belüli számlázás (pl. a Pentolt vagy a Dome Energy a DFS-nek dolgozik) kétszer számolódhat. Az egyes cégek számai a Cégcsoport részben."
+ },
+ "people": [
+  {
+   "name": "Décsi Gábor",
+   "role": "Managing partner; ügyvezető (DFS, Dome Energy), vezérigazgató (Dome Group Hungary Zrt.)",
+   "note": "Résztulajdonos a Drexler & Co. Holdingon keresztül.",
+   "src": [
+    "s1",
+    "s3",
+    "s6"
+   ]
+  },
+  {
+   "name": "Molnár István András",
+   "role": "Ügyvezető",
+   "note": "",
+   "src": "s1"
+  },
+  {
+   "name": "Orova László",
+   "role": "Ügyvezető",
+   "note": "",
+   "src": "s1"
+  },
+  {
+   "name": "Németh Zoltán",
+   "role": "Ügyvezető",
+   "note": "",
+   "src": "s1"
+  },
+  {
+   "name": "Fischer Róbert",
+   "role": "Kereskedelmi igazgató (2018-tól)",
+   "note": "",
+   "src": "s10"
+  },
+  {
+   "name": "Dúcz Pál",
+   "role": "HR-igazgató",
+   "note": "",
+   "src": "s11"
+  },
+  {
+   "name": "Tóth Krisztián",
+   "role": "Director of Competence Center and Engineering",
+   "note": "",
+   "src": "s9"
+  },
+  {
+   "name": "Szirovatka Károly József",
+   "role": "Ügyvezető, Pentolt Kft.",
+   "note": "",
+   "src": "s13"
+  }
+ ],
+ "contact": {
+  "phone": "",
+  "email": "",
+  "web": "http://www.domefsg.com",
+  "career": "http://www.domefsg.com",
+  "linkedin": "",
+  "src": "s1"
+ },
+ "sites": [
+  {
+   "city": "Budapest",
+   "address": "Lajos utca 28–32. (központ)"
+  }
+ ],
+ "sitesSrc": "s1",
+ "references": [
+  {
+   "client": "Shopper Park Plus Nyrt. (14 Tesco-horgonyú bevásárlópark)",
+   "scope": "Műszaki üzemeltetés 2022 közepétől; 2025-ben a szerződés feltételei az SPP költségcsökkentési céljai miatt módosultak",
+   "basis": "sajtó (2025. 08.)",
+   "src": "s12"
+  }
+ ],
+ "industries": "",
+ "services": [
+  "Integrált FM",
+  "Műszaki üzemeltetés",
+  "Energetika (Dome Energy)",
+  "Fit-out",
+  "FM-tanácsadás"
+ ],
+ "certifications": [],
+ "jobs": {
+  "checked": "",
+  "totalPortal": 0,
+  "totalProfession": 0,
+  "src": [],
+  "items": [],
+  "otherSummary": "Az állások ennél a cégnél még nincsenek ellenőrizve. A következő frissítéskor pótolandó."
+ },
+ "news": [],
+ "state": {
+  "summary": "Állami tőkekapcsolat: az MFB-csoporthoz tartozó Hiventures 2021 óta passzív befektető, és a Dome Capital Kft.-ben egy MFB-magántőkealap résztulajdonos.",
+  "publicShare": {
+   "value": "Nem ismert.",
+   "src": "s1",
+   "check": "egy forrás"
+  },
+  "procurements": [],
+  "subsidies": [],
+  "financing": [
+   {
+    "title": "Hiventures (MFB-csoport) tőkebefektetés a Dome Group Hungary Zrt.-be, 2021 óta; 2023-ban akvizíció finanszírozása",
+    "amount": "nem közölt",
+    "date": "2021, 2023",
+    "src": "s7",
+    "check": "egy forrás"
+   },
+   {
+    "title": "MFB Vállalati Beruházási és Tranzakciós Magántőkealap résztulajdon a Dome Capital Kft.-ben",
+    "amount": "nem közölt",
+    "date": "",
+    "src": "s8",
+    "check": "egy forrás"
+   }
+  ]
+ },
+ "political": {
+  "summary": "Dokumentált politikai kapcsolat nem található. Az állami (MFB-csoport) tőkebevonás üzleti tény.",
+  "items": [
+   {
+    "fact": "A csoportholding résztulajdonosa a Biggeorge Holding-hoz tartozó B-SEVEN Befektető Kft.",
+    "type": "tény",
+    "src": [
+     "s4",
+     "s5"
+    ],
+    "check": "egy forrás"
+   }
+  ],
+  "proceedings": [],
+  "policy": []
+ },
+ "risk": {
+  "rating": {
+   "value": "A (CompanyWall, 2026)",
+   "src": [
+    "s1"
+   ]
+  },
+  "scores": [
+   {
+    "dim": "Állami bevételfüggés",
+    "score": 2,
+    "why": "Főleg magánügyfelek, állami megrendelő nem azonosított."
+   },
+   {
+    "dim": "Politikai kitettség",
+    "score": 2,
+    "why": "Állami (MFB) tőkekapcsolat, politikai kapcsolat nem dokumentált."
+   },
+   {
+    "dim": "Kormányzati intézkedések, szerződéses kockázat",
+    "score": 2,
+    "why": "Az állami magántőkealapokat érintő esetleges változások közvetve érinthetik; közvetlen érintettség nem ismert."
+   },
+   {
+    "dim": "Pénzügyi stabilitás, likviditás",
+    "score": 3,
+    "why": "Alacsony marzs (1–3%), vékony saját tőke (311 M Ft), 2023-ban veszteség."
+   },
+   {
+    "dim": "Tulajdonosi stabilitás",
+    "score": 2,
+    "why": "Alapító-vezetés és Biggeorge-háttér, MFB passzív befektető."
+   },
+   {
+    "dim": "Ügyfél- és ágazati koncentráció",
+    "score": 3,
+    "why": "Nagy ügyfelek (pl. SPP) feltételváltozásai érzékenyen érintik."
+   }
+  ],
+  "overall": "Közepes kockázat: növekvő bevétel, de vékony marzs és tőke; állami tőkekapcsolat.",
+  "forJobSeeker": "Jelenlegi (formális) munkáltatód. Az adatlap piaci összevetéshez hasznos.",
+  "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+ },
+ "checks": [
+  {
+   "item": "Pénzügyek, tulajdonosi lánc, vezetők",
+   "result": "egy forrás",
+   "detail": "CompanyWall (DFS, Dome Energy, Dome Group Holding, Dome Capital, B-SEVEN, Drexler & Co.)."
+  },
+  {
+   "item": "Hiventures-befektetés",
+   "result": "egy forrás",
+   "detail": "Világgazdaság, 2023. 04."
+  },
+  {
+   "item": "Pentolt csoporttagság",
+   "result": "ellenőrzött",
+   "detail": "A felhasználó jelezte, a CompanyWall szerint a tulajdonos a Dome Group Hungary Zrt."
+  },
+  {
+   "item": "Csoportszintű számok",
+   "result": "egy forrás",
+   "detail": "Saját összeadás a CompanyWall cégenkénti adataiból (Dome Facility Services Kft., Pentolt Kft., Dome Energy Kft.). Nem konszolidált."
+  }
+ ],
+ "myNotes": "",
+ "sources": {
+  "s1": {
+   "title": "CompanyWall – Dome Facility Services Kft.",
+   "url": "https://www.companywall.hu/v%C3%A1llalat/dome-facility-services-kft/MMCbcUFY"
+  },
+  "s2": {
+   "title": "CompanyWall – Dome Energy Kft.",
+   "url": "https://www.companywall.hu/v%C3%A1llalat/dome-energy-kft/MMCbcPOD"
+  },
+  "s3": {
+   "title": "CompanyWall – Dome Group Hungary Zrt.",
+   "url": "https://www.companywall.hu/keres%C3%A9s?n=Dome+Group+Hungary"
+  },
+  "s4": {
+   "title": "CompanyWall – Dome Group Holding Kft.",
+   "url": "https://www.companywall.hu/v%C3%A1llalat/dome-group-holding-kft/MMCbcJ5R"
+  },
+  "s5": {
+   "title": "CompanyWall – B-SEVEN Befektető Kft.",
+   "url": "https://www.companywall.hu/keres%C3%A9s?n=B-SEVEN+Befektet%C5%91"
+  },
+  "s6": {
+   "title": "CompanyWall – Drexler & Co. Holding Kft.",
+   "url": "https://www.companywall.hu/keres%C3%A9s?n=Drexler+%26+Co"
+  },
+  "s7": {
+   "title": "Világgazdaság: Újabb felvásárlásokkal erősítené piaci pozícióit a Dome (2023)",
+   "url": "https://www.vg.hu/cegvilag/2023/04/ujabb-felvasarlasokkal-erositene-piaci-pozicioit-a-dome"
+  },
+  "s8": {
+   "title": "CompanyWall – Dome Capital Kft.",
+   "url": "https://www.companywall.hu/v%C3%A1llalat/dome-capital-kft/MMCbcBb0"
+  },
+  "s9": {
+   "title": "LinkedIn – Dome Group Hungary chose SINGU CAFM",
+   "url": "https://pl.linkedin.com/in/tomasz-bak-"
+  },
+  "s10": {
+   "title": "Portfolio – Fischer Róbert előadói profil",
+   "url": "https://www.portfolio.hu/rendezvenyek/eloado/fischer-robert/5595"
+  },
+  "s11": {
+   "title": "Portfolio – Dúcz Pál előadói profil",
+   "url": "https://www.portfolio.hu/en/events/speaker/pal-ducz/8291"
+  },
+  "s12": {
+   "title": "Diplomacy & Trade: Shopper Park Plus Signs Dome for Facility Management (2025)",
+   "url": "https://dteurope.com/?p=74753"
+  },
+  "s13": {
+   "title": "CompanyWall – Pentolt Kft.",
+   "url": "https://www.companywall.hu/v%C3%A1llalat/pentolt-kft/MMKXS4sD"
+  }
+ },
+ "goodToKnow": [
+  {
+   "date": "2025-08-04",
+   "kind": "hír",
+   "text": "A Shopper Park Plus (14 Tesco-horgonyú bevásárlópark) szándéknyilatkozatot írt alá a Dome-mal a műszaki üzemeltetés folytatásáról, jelentős költségcsökkentés mellett.",
+   "check": "egy forrás",
+   "src": [
+    "s12"
+   ]
+  },
+  {
+   "date": "2026",
+   "kind": "hír",
+   "text": "A Dome csoportszinten a SINGU CAFM-platformra állt át; terepi (Field Service) modul 2027 elejére tervezve.",
+   "check": "egy forrás",
+   "src": [
+    "s9"
+   ]
+  }
+ ]
+}

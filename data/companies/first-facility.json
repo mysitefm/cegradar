@@ -1,0 +1,324 @@
+{
+  "id": "first-facility",
+  "name": "First Facility Kft.",
+  "updated": "2026-12-04",
+  "segment": "FM-szolgáltató",
+  "status": "figyelés",
+  "priority": "magas",
+  "summary": "Bécsi hátterű FM-cég, a szlovák first facility-Slovakia s.r.o. tulajdonában. Ügyvezető: Hock Zoltán. Gyorsan nő: a bevétel 4,09 → 5,25 → 6,54 Mrd Ft (2023–2025), az adózott eredmény 2025-ben 402 M Ft, a létszám 127 fő. Nagyobb és dinamikusabb, mint amit a korábbi források mutattak.",
+  "basics": {
+    "fullName": "First Facility Kft.",
+    "shortName": "First Facility Kft.",
+    "regNo": "01-09-739524",
+    "taxNo": "13519728-2-41",
+    "seat": "1053 Budapest, Szép utca 2.",
+    "activity": "Ingatlankezelés, FM",
+    "founded": "2005",
+    "capital": "nem ismert",
+    "formerNames": [],
+    "rating": "AA−− (CompanyWall, 2026)",
+    "src": [
+      "s1",
+      "s4"
+    ]
+  },
+  "group": {
+    "ownerChain": [
+      {
+        "name": "first facility-Slovakia s.r.o.",
+        "role": "Közvetlen tulajdonos",
+        "src": "s4"
+      },
+      {
+        "name": "first facility csoport (Bécs)",
+        "role": "Csoport",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      }
+    ],
+    "related": [],
+    "facts": [
+      {
+        "label": "Csoport mérete",
+        "value": "201–500 fő (LinkedIn), CEE-régió",
+        "src": "s3"
+      }
+    ],
+    "note": ""
+  },
+  "financials": {
+    "unit": "M Ft",
+    "years": [
+      {
+        "year": 2021,
+        "basis": "–",
+        "revenue": null,
+        "netProfit": null,
+        "ebitda": null,
+        "equity": null,
+        "totalAssets": null,
+        "fixedAssets": null,
+        "headcount": null
+      },
+      {
+        "year": 2022,
+        "basis": "–",
+        "revenue": null,
+        "netProfit": null,
+        "ebitda": null,
+        "equity": null,
+        "totalAssets": null,
+        "fixedAssets": null,
+        "headcount": null
+      },
+      {
+        "year": 2023,
+        "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+        "revenue": {
+          "v": 4093,
+          "src": "s4",
+          "check": "egy forrás"
+        },
+        "netProfit": {
+          "v": 308,
+          "src": "s4",
+          "check": "egy forrás"
+        },
+        "ebitda": null,
+        "equity": {
+          "v": 389,
+          "src": "s4",
+          "check": "egy forrás"
+        },
+        "totalAssets": null,
+        "fixedAssets": {
+          "v": 52,
+          "src": "s4",
+          "check": "egy forrás"
+        },
+        "headcount": {
+          "v": 78,
+          "src": "s4",
+          "check": "egy forrás"
+        }
+      },
+      {
+        "year": 2024,
+        "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+        "revenue": {
+          "v": 5250,
+          "src": "s4",
+          "check": "egy forrás"
+        },
+        "netProfit": {
+          "v": 295,
+          "src": "s4",
+          "check": "egy forrás"
+        },
+        "ebitda": null,
+        "equity": {
+          "v": 437,
+          "src": "s4",
+          "check": "egy forrás"
+        },
+        "totalAssets": null,
+        "fixedAssets": {
+          "v": 67,
+          "src": "s4",
+          "check": "egy forrás"
+        },
+        "headcount": {
+          "v": 101,
+          "src": "s4",
+          "check": "egy forrás"
+        }
+      },
+      {
+        "year": 2025,
+        "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+        "revenue": {
+          "v": 6540,
+          "src": "s4",
+          "check": "egy forrás"
+        },
+        "netProfit": {
+          "v": 402,
+          "src": "s4",
+          "check": "egy forrás"
+        },
+        "ebitda": null,
+        "equity": {
+          "v": 599,
+          "src": "s4",
+          "check": "egy forrás"
+        },
+        "totalAssets": null,
+        "fixedAssets": {
+          "v": 105,
+          "src": "s4",
+          "check": "egy forrás"
+        },
+        "headcount": {
+          "v": 127,
+          "src": "s4",
+          "check": "egy forrás"
+        }
+      }
+    ],
+    "extra2025": [
+      {
+        "label": "Bevételnövekedés 2023–2025",
+        "value": "+60%",
+        "src": "s4",
+        "year": 2025
+      },
+      {
+        "label": "Nettó eredményhányad",
+        "value": "6,1%",
+        "src": "s4",
+        "year": 2025
+      }
+    ],
+    "gaps": "Az adatok a CompanyWall pénzügyi összefoglalójából valók (teljes bevétel, nem csak nettó árbevétel). EBITDA és mérlegfőösszeg nincs benne, ezek az e-beszámolóból pótolhatók. A 2021–2022-es évek (JLL: 2021 és 2025) nincsenek lekérve."
+  },
+  "people": [
+    {
+      "name": "Hock Zoltán",
+      "role": "Ügyvezető",
+      "note": "",
+      "src": "s4"
+    }
+  ],
+  "contact": {
+    "phone": "nem ismert",
+    "email": "nem ismert",
+    "web": "http://www.firstfacility.net",
+    "career": "http://www.firstfacility.net",
+    "linkedin": "https://www.linkedin.com/company/first-facility",
+    "src": "s1"
+  },
+  "sites": [
+    {
+      "city": "Budapest",
+      "address": "Szép utca 2."
+    }
+  ],
+  "sitesSrc": "s1",
+  "references": [
+    {
+      "client": "Deutsche Bank Real Estate (Akadémia Bank Center), Hapimag (budai vár), kiskereskedelmi áruházak",
+      "scope": "Műszaki üzemeltetés (2006-os adat, lehet elavult)",
+      "basis": "sajtó (2006)",
+      "src": "s2"
+    }
+  ],
+  "industries": "",
+  "services": [
+    "Integrált FM",
+    "Property management",
+    "FM-tanácsadás"
+  ],
+  "certifications": [],
+  "jobs": {
+    "checked": "",
+    "totalPortal": 0,
+    "totalProfession": 0,
+    "src": [],
+    "items": [],
+    "otherSummary": "Az állások ennél a cégnél még nincsenek ellenőrizve. A következő frissítéskor pótolandó."
+  },
+  "news": [],
+  "state": {
+    "summary": "Állami megbízás nem található.",
+    "publicShare": {
+      "value": "Nem ismert.",
+      "src": "s1",
+      "check": "egy forrás"
+    },
+    "procurements": [],
+    "subsidies": [],
+    "financing": []
+  },
+  "political": {
+    "summary": "Osztrák hátterű cég, politikai kapcsolat nem található.",
+    "items": [],
+    "proceedings": [],
+    "policy": []
+  },
+  "risk": {
+    "rating": {
+      "value": "Nem ismert.",
+      "src": []
+    },
+    "scores": [
+      {
+        "dim": "Állami bevételfüggés",
+        "score": 1,
+        "why": "Magánügyfelek (régi adat)."
+      },
+      {
+        "dim": "Politikai kitettség",
+        "score": 1,
+        "why": "Kapcsolat nem található."
+      },
+      {
+        "dim": "Kormányzati intézkedések, szerződéses kockázat",
+        "score": 1,
+        "why": "Közvetlenül nem érintett."
+      },
+      {
+        "dim": "Pénzügyi stabilitás, likviditás",
+        "score": 1,
+        "why": "Gyors növekedés, stabil 6% körüli nettó marzs, AA−− minősítés."
+      },
+      {
+        "dim": "Tulajdonosi stabilitás",
+        "score": 2,
+        "why": "Ismert nemzetközi csoporttulajdonos."
+      },
+      {
+        "dim": "Ügyfél- és ágazati koncentráció",
+        "score": 2,
+        "why": "Irodai és kiskereskedelmi ügyfelek."
+      }
+    ],
+    "overall": "Kevés adat. Politikai kockázat nem található, a pénzügyi helyzet ismeretlen.",
+    "forJobSeeker": "Kisebb szereplő. Érdemes a cégjegyzékből lekérni a tulajdonost és a beszámolót, mielőtt foglalkozol vele.",
+    "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+  },
+  "checks": [
+    {
+      "item": "Referenciák",
+      "result": "egy forrás",
+      "detail": "Csak 2006-os sajtóadat."
+    },
+    {
+      "item": "Pénzügyek, tulajdonos, vezető",
+      "result": "egy forrás",
+      "detail": "CompanyWall, 2023–2025."
+    }
+  ],
+  "myNotes": "",
+  "sources": {
+    "s1": {
+      "title": "EMIS – First Facility Kft.",
+      "url": "https://emis.cn/php/company-profile/HU/First_Facility_Kft_en_3211946.html"
+    },
+    "s2": {
+      "title": "Világgazdaság: Növekedik a First Facility (2006)",
+      "url": "https://www.vg.hu/cegvilag/2006/05/novekedik-a-first-facility"
+    },
+    "s3": {
+      "title": "LinkedIn – First Facility",
+      "url": "https://www.linkedin.com/company/first-facility"
+    },
+    "s4": {
+      "title": "CompanyWall – First Facility Kft. (2023–2025 pénzügyi összefoglaló)",
+      "url": "https://www.companywall.hu/v%C3%A1llalat/first-facility-kft/MMFWjEpC"
+    }
+  },
+  "overall": "Alacsony kockázat, gyorsan növő FM-cég.",
+  "forJob": "Kétéves 60%-os növekedés 127 fővel. A gyorsan bővülő FM-szervezetben valószínű az operatív vezetői igény, és a profilod (felépítés nulláról, folyamat- és rendszerépítés) jól illik hozzá. Érdemes Hock Zoltánt megkeresni."
+}

@@ -1,0 +1,465 @@
+{
+ "id": "neo",
+ "name": "NEO Property Services Zrt.",
+ "updated": "2026-12-04",
+ "segment": "Property & facility services, generálkivitelezés",
+ "status": "figyelés",
+ "priority": "magas",
+ "summary": "Magyar tulajdonú ingatlanszolgáltató (FM, property management, generálkivitelezés), az AKKO Invest Nyrt. 100%-os leánya. Bevétele 38,1 → 44,0 → 47,0 Mrd Ft (2023–2025), 2025-ös adózott eredménye 2,9 Mrd Ft, létszáma 651 fő. Igazgatóság: Gyáfrás Sándor, dr. Takács Ernő Zoltán, Noah Milton Steinberg. Vezérigazgató: Vágó László.",
+ "basics": {
+  "fullName": "NEO Property Services Zrt.",
+  "shortName": "NEO Zrt.",
+  "regNo": "01-10-045154",
+  "taxNo": "13357371-2-44",
+  "seat": "1117 Budapest, Szerémi út 4.",
+  "activity": "Ingatlanszolgáltatás, FM",
+  "founded": "1999 (cégközlés), bejegyzés 2004",
+  "capital": "nem ismert",
+  "formerNames": [
+   "Strabag Property and Facility Services Zrt.",
+   "NEO Property Services Zrt. (2019. 04. 29-től)"
+  ],
+  "rating": "AA−− (CompanyWall, 2026)",
+  "src": [
+   "s1",
+   "s2",
+   "s3",
+   "s13"
+  ]
+ },
+ "group": {
+  "ownerChain": [
+   {
+    "name": "AKKO Invest Nyrt. (BÉT Prémium)",
+    "role": "100%-os tulajdonos 2021 óta",
+    "src": [
+     "s4",
+     "s5"
+    ]
+   }
+  ],
+  "related": [
+   {
+    "name": "NEO Construct",
+    "regNo": "",
+    "seat": "",
+    "status": "Generálkivitelezési üzletág",
+    "detail": "Irodai fit-out és több száz lakásos társasházak kivitelezése.",
+    "src": "s6"
+   }
+  ],
+  "facts": [
+   {
+    "label": "AKKO konszolidált árbevétel 2025",
+    "value": "46,1 Mrd Ft, EBITDA 3,9 Mrd Ft",
+    "src": "s5"
+   },
+   {
+    "label": "Tulajdonosi történet",
+    "value": "Strabag PFS → 2019: WING 100% → 2021: AKKO Invest",
+    "src": [
+     "s2",
+     "s3"
+    ]
+   }
+  ],
+  "note": "Az AKKO Invest tulajdonosi köre nincs vizsgálva."
+ },
+ "financials": {
+  "unit": "M Ft",
+  "years": [
+   {
+    "year": 2021,
+    "basis": "–",
+    "revenue": null,
+    "netProfit": null,
+    "ebitda": null,
+    "equity": null,
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": null
+   },
+   {
+    "year": 2022,
+    "basis": "–",
+    "revenue": null,
+    "netProfit": null,
+    "ebitda": null,
+    "equity": null,
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": null
+   },
+   {
+    "year": 2023,
+    "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+    "revenue": {
+     "v": 38145,
+     "src": "s13",
+     "check": "egy forrás"
+    },
+    "netProfit": {
+     "v": 2340,
+     "src": "s13",
+     "check": "egy forrás"
+    },
+    "ebitda": null,
+    "equity": {
+     "v": 3965,
+     "src": "s13",
+     "check": "egy forrás"
+    },
+    "totalAssets": null,
+    "fixedAssets": {
+     "v": 120,
+     "src": "s13",
+     "check": "egy forrás"
+    },
+    "headcount": {
+     "v": 531,
+     "src": "s13",
+     "check": "egy forrás"
+    }
+   },
+   {
+    "year": 2024,
+    "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+    "revenue": {
+     "v": 43974,
+     "src": "s13",
+     "check": "egy forrás"
+    },
+    "netProfit": {
+     "v": 2625,
+     "src": "s13",
+     "check": "egy forrás"
+    },
+    "ebitda": null,
+    "equity": {
+     "v": 4484,
+     "src": "s13",
+     "check": "egy forrás"
+    },
+    "totalAssets": null,
+    "fixedAssets": {
+     "v": 397,
+     "src": "s13",
+     "check": "egy forrás"
+    },
+    "headcount": {
+     "v": 607,
+     "src": "s13",
+     "check": "egy forrás"
+    }
+   },
+   {
+    "year": 2025,
+    "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+    "revenue": {
+     "v": 46997,
+     "src": [
+      "s13",
+      "s5"
+     ],
+     "check": "ellenőrzött",
+     "note": "CompanyWall teljes bevétel 46 997 M Ft. Az AKKO közleménye szerint a nettó árbevétel 46,5 Mrd Ft."
+    },
+    "netProfit": {
+     "v": 2913,
+     "src": "s13",
+     "check": "egy forrás"
+    },
+    "ebitda": null,
+    "equity": {
+     "v": 5035,
+     "src": "s13",
+     "check": "egy forrás"
+    },
+    "totalAssets": null,
+    "fixedAssets": {
+     "v": 644,
+     "src": "s13",
+     "check": "egy forrás"
+    },
+    "headcount": {
+     "v": 651,
+     "src": "s13",
+     "check": "egy forrás"
+    }
+   }
+  ],
+  "extra2025": [
+   {
+    "label": "Követelések",
+    "value": "14 619 M Ft (kb. 3,7 havi bevétel)",
+    "src": "s13",
+    "year": 2025
+   },
+   {
+    "label": "2019-es árbevétel (WING-időszak)",
+    "value": "23,3 Mrd Ft, EBITDA 1,5 Mrd Ft",
+    "src": "s7",
+    "year": 2019
+   },
+   {
+    "label": "2020-as árbevétel",
+    "value": "23,5 Mrd Ft, adózás előtti eredmény 1,7 Mrd Ft",
+    "src": "s4",
+    "year": 2020
+   },
+   {
+    "label": "Árbevétel változása 2024",
+    "value": "+14,4%",
+    "src": "s1",
+    "year": 2024
+   }
+  ],
+  "gaps": "Az adatok a CompanyWall pénzügyi összefoglalójából valók (teljes bevétel, nem csak nettó árbevétel). EBITDA és mérlegfőösszeg nincs benne, ezek az e-beszámolóból pótolhatók. A 2021–2022-es évek (JLL: 2021 és 2025) nincsenek lekérve."
+ },
+ "people": [
+  {
+   "name": "Vágó László",
+   "role": "Vezérigazgató",
+   "note": "",
+   "src": [
+    "s3",
+    "s8"
+   ]
+  },
+  {
+   "name": "Gyáfrás Sándor",
+   "role": "Igazgatósági tag",
+   "note": "",
+   "src": "s13"
+  },
+  {
+   "name": "Dr. Takács Ernő Zoltán",
+   "role": "Igazgatósági tag",
+   "note": "",
+   "src": "s13"
+  },
+  {
+   "name": "Noah Milton Steinberg",
+   "role": "Igazgatósági tag",
+   "note": "",
+   "src": "s13"
+  }
+ ],
+ "contact": {
+  "phone": "+36 1 299 2150",
+  "email": "nem ismert",
+  "web": "http://www.neopropertyservices.hu",
+  "career": "http://www.neopropertyservices.hu",
+  "linkedin": "https://www.linkedin.com/company/neo-property-services",
+  "src": [
+   "s1",
+   "s9"
+  ]
+ },
+ "sites": [
+  {
+   "city": "Budapest",
+   "address": "Szerémi út 4."
+  }
+ ],
+ "sitesSrc": "s1",
+ "references": [
+  {
+   "client": "MÁV Pályaműködtetési Zrt.",
+   "scope": "Épületépítési keretmegállapodás, 3 rész, 36 hónap, 23,4 Mrd Ft keret (2026)",
+   "basis": "BÉT-közzététel",
+   "src": "s10"
+  },
+  {
+   "client": "Le Jardin lakópark (164 lakás)",
+   "scope": "Generálkivitelezés",
+   "basis": "BÉT-közzététel",
+   "src": "s11"
+  }
+ ],
+ "industries": "Irodaházak, nagyvállalatok, lakásépítés, közlekedési infrastruktúra (MÁV)",
+ "services": [
+  "Integrált FM",
+  "Property management",
+  "Generálkivitelezés (NEO Construct)",
+  "Fit-out"
+ ],
+ "certifications": [],
+ "jobs": {
+  "checked": "",
+  "totalPortal": 0,
+  "totalProfession": 0,
+  "src": [],
+  "items": [],
+  "otherSummary": "Az állások ennél a cégnél még nincsenek ellenőrizve. A következő frissítéskor pótolandó."
+ },
+ "news": [
+  {
+   "date": "2026-02-13",
+   "title": "A NEO mindhárom részben megnyerte a MÁV Pályaműködtetés 23,4 Mrd Ft-os keretmegállapodását",
+   "src": "s10"
+  },
+  {
+   "date": "2026-04",
+   "title": "AKKO Invest 2025: 46,1 Mrd Ft konszolidált árbevétel, a NEO 46,5 Mrd Ft-tal rekordot ért el",
+   "src": "s5"
+  }
+ ],
+ "state": {
+  "summary": "Közepes állami kitettség. 2026-ban nagy MÁV-keretmegállapodást nyert, egyébként főleg magánügyfelei vannak.",
+  "publicShare": {
+   "value": "Nem ismert. A MÁV-keret (23,4 Mrd Ft, 3 év) az éves árbevételhez képest jelentős lehet, ha lehívják.",
+   "src": "s10",
+   "check": "egy forrás"
+  },
+  "procurements": [
+   {
+    "title": "Épületépítési keretmegállapodás (3 rész)",
+    "client": "MÁV Pályaműködtetési Zrt.",
+    "value": "23,4 Mrd Ft keret",
+    "period": "36 hónap, 2026-tól",
+    "status": "nyertes (2026. 02. 13.), a lehívás nem automatikus",
+    "src": "s10",
+    "check": "egy forrás"
+   }
+  ],
+  "subsidies": [],
+  "financing": []
+ },
+ "political": {
+  "summary": "Közvetlen politikai kapcsolat nem található. Az anyavállalat (AKKO) tulajdonosi köre nincs vizsgálva.",
+  "items": [],
+  "proceedings": [],
+  "policy": [
+   {
+    "fact": "A kormány felülvizsgálja a 2022. 05. 24. és 2026. 05. 12. között kötött állami beruházási szerződéseket. A MÁV-keret ebben az időszakban jött létre, hogy érinti-e, nem ismert.",
+    "src": "s12",
+    "check": "egy forrás"
+   }
+  ]
+ },
+ "risk": {
+  "rating": {
+   "value": "Nem ismert.",
+   "src": []
+  },
+  "scores": [
+   {
+    "dim": "Állami bevételfüggés",
+    "score": 3,
+    "why": "Nagy MÁV-keretmegállapodás 2026-tól."
+   },
+   {
+    "dim": "Politikai kitettség",
+    "score": 2,
+    "why": "Közvetlen kapcsolat nem található, az AKKO háttere nincs vizsgálva."
+   },
+   {
+    "dim": "Kormányzati intézkedések, szerződéses kockázat",
+    "score": 3,
+    "why": "Az állami beruházási szerződések felülvizsgálata érintheti a MÁV-keretet."
+   },
+   {
+    "dim": "Pénzügyi stabilitás, likviditás",
+    "score": 2,
+    "why": "Rekord árbevétel. Az AKKO 10 Mrd Ft-os tőkeemeléssel rendezte a vételárhátralékot."
+   },
+   {
+    "dim": "Tulajdonosi stabilitás",
+    "score": 2,
+    "why": "Tőzsdei anyavállalat."
+   },
+   {
+    "dim": "Ügyfél- és ágazati koncentráció",
+    "score": 2,
+    "why": "Vegyes ügyfélkör, növekvő építési arány."
+   }
+  ],
+  "overall": "Közepes kockázat. Erős növekedés, a kivitelezés és a MÁV-keret új kitettséget hoz.",
+  "forJobSeeker": "Nagy magyar FM-szereplő, vezérigazgató: Vágó László. A gyors növekedés és a kivitelezés felé nyitás vezetői igényt teremthet. Az FM-üzletágban erős a profilod.",
+  "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+ },
+ "checks": [
+  {
+   "item": "2025-ös árbevétel (46,5 Mrd Ft)",
+   "result": "egy forrás",
+   "detail": "Az AKKO közleménye a Privátbankár szerint."
+  },
+  {
+   "item": "MÁV-tender",
+   "result": "egy forrás",
+   "detail": "Diplomacy & Trade, az AKKO BÉT-közzétételére hivatkozva."
+  },
+  {
+   "item": "2025-ös árbevétel",
+   "result": "ellenőrzött",
+   "detail": "A CompanyWall (47,0 Mrd Ft teljes bevétel) és az AKKO-közlemény (46,5 Mrd Ft) összhangban van."
+  }
+ ],
+ "myNotes": "",
+ "sources": {
+  "s1": {
+   "title": "EMIS – NEO Property Services Zrt.",
+   "url": "https://www.emis.cn/php/company-profile/HU/NEO_Property_Services_Zrt_en_2436416.html"
+  },
+  "s2": {
+   "title": "Property Forum: Wing buys property management company (2019)",
+   "url": "https://www.property-forum.eu/news/wing-buys-property-management-company/3935"
+  },
+  "s3": {
+   "title": "Economx: NEO – interjú Vágó Lászlóval",
+   "url": "https://www.economx.hu/ingatlan/ingatlanpiac-neo-property-interju-vago-laszlo.809479.html"
+  },
+  "s4": {
+   "title": "Portfolio – NEO Property Services címke",
+   "url": "https://www.portfolio.hu/cimke/neo%20property%20services"
+  },
+  "s5": {
+   "title": "Privátbankár: Erős évet zárt az AKKO Invest (2026)",
+   "url": "https://privatbankar.hu/cikkek/vallalat/eros-evet-zart-az-akko-invest-de-egy-tetel-lenyomta-a-profitot.html"
+  },
+  "s6": {
+   "title": "Portfolio: NEO Construct (2026. 06.)",
+   "url": "https://www.portfolio.hu/premium/20260608/neo-construct-komplex-kivitelezes-egy-kezbol-834398"
+  },
+  "s7": {
+   "title": "Privátbankár: eladták a NEO-t (2020)",
+   "url": "https://privatbankar.hu/cikkek/vallalat/on-is-lekesett-egy-magyar-ingatlanos-oriascegrol-eladtak-.html"
+  },
+  "s8": {
+   "title": "Economx: Így lett megkerülhetetlen szereplő a NEO (2025)",
+   "url": "https://www.economx.hu/prcikk/a-siker-ot-epitoeleme-igy-lett-megkerulhetetlen-piaci-szereplo-a-neo-x.820604.html"
+  },
+  "s9": {
+   "title": "ZoomInfo – NEO Property Services",
+   "url": "https://www.zoominfo.com/c/neo-property-services/535331111"
+  },
+  "s10": {
+   "title": "Diplomacy & Trade: NEO wins MÁV subsidiary tender (2026. 02.)",
+   "url": "https://dteurope.com/?p=78066"
+  },
+  "s11": {
+   "title": "Diplomacy & Trade: NEO general contracting (Le Jardin)",
+   "url": "https://dteurope.com/?p=59319"
+  },
+  "s12": {
+   "title": "Privátbankár: Megjelentek a felülvizsgálati határozatok (2026. 05.)",
+   "url": "https://privatbankar.hu/cikkek/kozerdeku/megjelent-a-rendelet-ezeket-a-szervezeteket-es-ugyeket-vizsgaljak-felul-magyar-peterek.html"
+  },
+  "s13": {
+   "title": "CompanyWall – NEO Property Services Zrt. (2023–2025 pénzügyi összefoglaló)",
+   "url": "https://www.companywall.hu/v%C3%A1llalat/neo-property-services-zrt/MMItsGiY"
+  }
+ },
+ "goodToKnow": [
+  {
+   "date": "2026-02-15",
+   "kind": "hír",
+   "text": "A NEO nyert a MÁV Pályaműködtetési Zrt. épületépítési keretmegállapodás-tenderén. Állami (MÁV) megrendelő.",
+   "check": "egy forrás",
+   "src": [
+    "s10"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,313 @@
+{
+ "id": "pannon-facility",
+ "name": "Pannonfacility Kft. (VIDEOTON-csoport)",
+ "updated": "2026-12-04",
+ "segment": "Ingatlanüzemeltetés, IFM",
+ "status": "figyelés",
+ "priority": "közepes",
+ "summary": "A VIDEOTON HOLDING Zrt. 100%-os ingatlanüzemeltető leánya Székesfehérváron (1994). Bevétel 600 → 643 → 683 M Ft (2023–2025), adózott eredmény 2025-ben 118 M Ft (17%), stabil 28 fő. Ügyvezető: Badacsonyi Gyula. BIM-alapú létesítmény-információs rendszer, 140 000 m².",
+ "basics": {
+  "fullName": "Pannonfacility Ingatlan Üzemeltető Kft.",
+  "shortName": "Pannonfacility Kft.",
+  "regNo": "07-09-006558",
+  "taxNo": "11203740-2-07",
+  "seat": "8000 Székesfehérvár, Berényi út 72–100.",
+  "activity": "8110 Építményüzemeltetés",
+  "founded": "1994",
+  "capital": "20–50 M Ft",
+  "formerNames": [],
+  "rating": "AA (CompanyWall, 2026)",
+  "src": [
+   "s1",
+   "s2",
+   "s3"
+  ]
+ },
+ "group": {
+  "ownerChain": [
+   {
+    "name": "VIDEOTON HOLDING Zártkörűen működő Részvénytársaság",
+    "role": "Közvetlen tulajdonos (CompanyWall)",
+    "src": "s3"
+   }
+  ],
+  "related": [],
+  "facts": [],
+  "note": ""
+ },
+ "financials": {
+  "unit": "M Ft",
+  "years": [
+   {
+    "year": 2021,
+    "basis": "–",
+    "revenue": null,
+    "netProfit": null,
+    "ebitda": null,
+    "equity": null,
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": null
+   },
+   {
+    "year": 2022,
+    "basis": "–",
+    "revenue": null,
+    "netProfit": null,
+    "ebitda": null,
+    "equity": null,
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": null
+   },
+   {
+    "year": 2023,
+    "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+    "revenue": {
+     "v": 600,
+     "src": "s3",
+     "check": "egy forrás"
+    },
+    "netProfit": {
+     "v": 84,
+     "src": "s3",
+     "check": "egy forrás"
+    },
+    "ebitda": null,
+    "equity": {
+     "v": 172,
+     "src": "s3",
+     "check": "egy forrás"
+    },
+    "totalAssets": null,
+    "fixedAssets": {
+     "v": 0,
+     "src": "s3",
+     "check": "egy forrás"
+    },
+    "headcount": {
+     "v": 28,
+     "src": "s3",
+     "check": "egy forrás"
+    }
+   },
+   {
+    "year": 2024,
+    "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+    "revenue": {
+     "v": 643,
+     "src": "s3",
+     "check": "egy forrás"
+    },
+    "netProfit": {
+     "v": 105,
+     "src": "s3",
+     "check": "egy forrás"
+    },
+    "ebitda": null,
+    "equity": {
+     "v": 201,
+     "src": "s3",
+     "check": "egy forrás"
+    },
+    "totalAssets": null,
+    "fixedAssets": {
+     "v": 0,
+     "src": "s3",
+     "check": "egy forrás"
+    },
+    "headcount": {
+     "v": 28,
+     "src": "s3",
+     "check": "egy forrás"
+    }
+   },
+   {
+    "year": 2025,
+    "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+    "revenue": {
+     "v": 683,
+     "src": "s3",
+     "check": "egy forrás"
+    },
+    "netProfit": {
+     "v": 118,
+     "src": "s3",
+     "check": "egy forrás"
+    },
+    "ebitda": null,
+    "equity": {
+     "v": 225,
+     "src": "s3",
+     "check": "egy forrás"
+    },
+    "totalAssets": null,
+    "fixedAssets": {
+     "v": 0,
+     "src": "s3",
+     "check": "egy forrás"
+    },
+    "headcount": {
+     "v": 28,
+     "src": "s3",
+     "check": "egy forrás"
+    }
+   }
+  ],
+  "extra2025": [
+   {
+    "label": "Kezelt terület",
+    "value": "140 000 m² (honlap)",
+    "src": "s1",
+    "year": 2026
+   }
+  ],
+  "gaps": "2023–2025: CompanyWall (teljes bevétel). EBITDA és mérlegfőösszeg nincs benne; ezek az e-beszámolóból pótolhatók."
+ },
+ "people": [
+  {
+   "name": "Badacsonyi Gyula",
+   "role": "Ügyvezető",
+   "note": "",
+   "src": "s2"
+  }
+ ],
+ "contact": {
+  "phone": "+36 22 533 441",
+  "email": "pannonfacility@pannonfacility.hu",
+  "web": "https://www.pannonfacility.hu/",
+  "career": "",
+  "linkedin": "",
+  "src": "s1"
+ },
+ "sites": [
+  {
+   "city": "Székesfehérvár",
+   "address": "Berényi út 72–100. (Videoton ipari park)"
+  }
+ ],
+ "sitesSrc": "s1",
+ "references": [],
+ "industries": "",
+ "services": [
+  "Műszaki FM",
+  "Infrastrukturális FM (takarítás, őrzés, recepció, zöldterület, hulladék)",
+  "Gazdasági FM (számlakontroll, költségaudit)",
+  "BIM-alapú létesítményinformációs rendszer"
+ ],
+ "certifications": [],
+ "jobs": {
+  "checked": "",
+  "totalPortal": 0,
+  "totalProfession": 0,
+  "src": [],
+  "items": [],
+  "otherSummary": "Az állások ennél a cégnél még nincsenek ellenőrizve. A következő frissítéskor pótolandó."
+ },
+ "news": [],
+ "state": {
+  "summary": "Nincs vizsgálva.",
+  "publicShare": {
+   "value": "Nem ismert.",
+   "src": "s1",
+   "check": "egy forrás"
+  },
+  "procurements": [],
+  "subsidies": [],
+  "financing": []
+ },
+ "political": {
+  "summary": "A VIDEOTON-csoport tulajdonosi köre nincs vizsgálva.",
+  "items": [],
+  "proceedings": [],
+  "policy": []
+ },
+ "risk": {
+  "rating": {
+   "value": "Nem ismert.",
+   "src": []
+  },
+  "scores": [
+   {
+    "dim": "Állami bevételfüggés",
+    "score": 1,
+    "why": "Ipari park, magánügyfelek."
+   },
+   {
+    "dim": "Politikai kitettség",
+    "score": 2,
+    "why": "Az anyacsoport háttere nincs vizsgálva."
+   },
+   {
+    "dim": "Kormányzati intézkedések, szerződéses kockázat",
+    "score": 1,
+    "why": "Nincs adat."
+   },
+   {
+    "dim": "Pénzügyi stabilitás, likviditás",
+    "score": 1,
+    "why": "Nagyon nyereséges, stabil anyacsoport."
+   },
+   {
+    "dim": "Tulajdonosi stabilitás",
+    "score": 2,
+    "why": "Nagy magyar ipari csoport."
+   },
+   {
+    "dim": "Ügyfél- és ágazati koncentráció",
+    "score": 3,
+    "why": "Valószínűleg a Videoton-telephelyre koncentrál."
+   }
+  ],
+  "overall": "Alacsony kockázat, kicsi, csoporton belüli üzemeltető.",
+  "forJobSeeker": "Captive (csoporton belüli) üzemeltető ipari parkban – műszaki FM-vezetői szerephez illik, de a szervezet kicsi. A Videoton-csoport más tagjainál is lehet ingatlanos/üzemeltetési vezetői igény.",
+  "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+ },
+ "checks": [
+  {
+   "item": "Videoton-tagság",
+   "result": "cég álláspontja",
+   "detail": "A honlap Videoton-linkekből és sales@videoton.hu címből következik."
+  },
+  {
+   "item": "Pénzügyek 2023–2025, tulajdonos, vezetők",
+   "result": "egy forrás",
+   "detail": "CompanyWall (bejelentkezett lekérés, 2026-12-04)."
+  }
+ ],
+ "myNotes": "",
+ "sources": {
+  "s1": {
+   "title": "Pannonfacility – honlap",
+   "url": "https://www.pannonfacility.hu/"
+  },
+  "s2": {
+   "title": "Nemzeti Cégtár – Pannonfacility Kft.",
+   "url": "https://www.nemzeticegtar.hu/pannonfacility-kft-c0709006558.html"
+  },
+  "s3": {
+   "title": "CompanyWall – Pannonfacility Kft. (VIDEOTON-csoport) (2023–2025)",
+   "url": "https://www.companywall.hu/v%C3%A1llalat/pannonfacility-kft/MMKPIdRC"
+  },
+  "s4": {
+   "title": "Videoton – csoportbemutató 2026",
+   "url": "https://www.vtep.videoton.hu/wp-content/uploads/sites/12/2026/01/vtep_general-presentation-short_hun_2026_01.pdf"
+  },
+  "s5": {
+   "title": "Portfolio – Videoton expands abroad",
+   "url": "https://www.portfolio.hu/en/business/20250723/videoton-expands-abroad-with-acquisitions-in-germany-and-usa-775931"
+  }
+ },
+ "goodToKnow": [
+  {
+   "date": "2026-07",
+   "kind": "háttér",
+   "text": "A Pannonfacility a Videoton-csoport szolgáltató cégei közé tartozik (Pannonjob, Ipari Park, VT ARtrans mellett). A csoport 2025-ben Limtronikot vett Németországban és az USA-ban.",
+   "check": "egy forrás",
+   "src": [
+    "s4",
+    "s5"
+   ]
+  }
+ ]
+}

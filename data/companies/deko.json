@@ -1,0 +1,283 @@
+{
+  "id": "deko",
+  "name": "DEKO Group",
+  "updated": "2026-12-04",
+  "segment": "Ipari szolgáltatások (benne létesítményüzemeltetés)",
+  "status": "figyelés",
+  "priority": "alacsony",
+  "summary": "Sokágú ipari szolgáltató csoport: műanyag-fröccsöntés, CNC és szerszámgyártás, lézervágás, intralogisztika, hegesztés, energetika, munkavédelem, létesítményüzemeltetés, bontás, szállítmányozás. A névadó DEKO Group Kft. maga kicsi (2025: 41 M Ft, 2 fő, veszteséges), a tevékenység valószínűleg más csoporttagokban zajlik – ezek még nincsenek azonosítva.",
+  "basics": {
+    "fullName": "DEKO Group Kft.",
+    "shortName": "DEKO Group",
+    "regNo": "01-09-909560",
+    "taxNo": "14563232-2-41",
+    "seat": "1047 Budapest, Wolfner utca 4. 7. em. 713.",
+    "activity": "4664 Egyéb gép, berendezés nagykereskedelme",
+    "founded": "2008",
+    "capital": "3–5 M Ft",
+    "formerNames": [],
+    "rating": "nem ismert",
+    "src": [
+      "s1",
+      "s2",
+      "s3"
+    ]
+  },
+  "group": {
+    "ownerChain": [
+      {
+        "name": "Kristyán Dániel",
+        "role": "Közvetlen tulajdonos (CompanyWall)",
+        "src": "s3"
+      },
+      {
+        "name": "Szentgyörgyi Balázs",
+        "role": "Közvetlen tulajdonos (CompanyWall)",
+        "src": "s3"
+      }
+    ],
+    "related": [],
+    "facts": [],
+    "note": "A „DEKO Group” márka több cégből állhat; a honlap nem nevezi meg őket. Nincs ellenőrizve, hogy a DEKO Group Kft. a márkatulajdonos."
+  },
+  "financials": {
+    "unit": "M Ft",
+    "years": [
+      {
+        "year": 2021,
+        "basis": "–",
+        "revenue": null,
+        "netProfit": null,
+        "ebitda": null,
+        "equity": null,
+        "totalAssets": null,
+        "fixedAssets": null,
+        "headcount": null
+      },
+      {
+        "year": 2022,
+        "basis": "–",
+        "revenue": null,
+        "netProfit": null,
+        "ebitda": null,
+        "equity": null,
+        "totalAssets": null,
+        "fixedAssets": null,
+        "headcount": null
+      },
+      {
+        "year": 2023,
+        "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+        "revenue": {
+          "v": 51,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "netProfit": {
+          "v": 5,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "ebitda": null,
+        "equity": {
+          "v": 16,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "totalAssets": null,
+        "fixedAssets": null,
+        "headcount": {
+          "v": 2,
+          "src": "s3",
+          "check": "egy forrás"
+        }
+      },
+      {
+        "year": 2024,
+        "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+        "revenue": {
+          "v": 40,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "netProfit": {
+          "v": 0,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "ebitda": null,
+        "equity": {
+          "v": 17,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "totalAssets": null,
+        "fixedAssets": null,
+        "headcount": {
+          "v": 1,
+          "src": "s3",
+          "check": "egy forrás"
+        }
+      },
+      {
+        "year": 2025,
+        "basis": "egyedi; CompanyWall „teljes bevétel” (nettó árbevétel + egyéb bevétel)",
+        "revenue": {
+          "v": 41,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "netProfit": {
+          "v": -2,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "ebitda": null,
+        "equity": {
+          "v": 15,
+          "src": "s3",
+          "check": "egy forrás"
+        },
+        "totalAssets": null,
+        "fixedAssets": null,
+        "headcount": {
+          "v": 1,
+          "src": "s3",
+          "check": "egy forrás"
+        }
+      }
+    ],
+    "extra2025": [],
+    "gaps": "2023–2025: CompanyWall (teljes bevétel). EBITDA és mérlegfőösszeg nincs benne; ezek az e-beszámolóból pótolhatók."
+  },
+  "people": [
+    {
+      "name": "Kristyán Dániel",
+      "role": "Ügyvezető (DEKO Group Kft.)",
+      "note": "",
+      "src": "s2"
+    },
+    {
+      "name": "Szentgyörgyi Balázs",
+      "role": "Ügyvezető (DEKO Group Kft.)",
+      "note": "",
+      "src": "s2"
+    }
+  ],
+  "contact": {
+    "phone": "",
+    "email": "",
+    "web": "https://dekogroup.hu/",
+    "career": "",
+    "linkedin": "",
+    "src": "s1"
+  },
+  "sites": [],
+  "sitesSrc": "s1",
+  "references": [],
+  "industries": "",
+  "services": [
+    "Fröccsöntés, CNC, szerszámgyártás",
+    "Intralogisztika, raktározás",
+    "Hegesztés, csővezeték-kivitelezés",
+    "Energetika, elektromos kivitelezés",
+    "Létesítményüzemeltetés",
+    "Bontás, tereprendezés",
+    "Szállítmányozás"
+  ],
+  "certifications": [],
+  "jobs": {
+    "checked": "",
+    "totalPortal": 0,
+    "totalProfession": 0,
+    "src": [],
+    "items": [],
+    "otherSummary": "Az állások ennél a cégnél még nincsenek ellenőrizve. A következő frissítéskor pótolandó."
+  },
+  "news": [],
+  "state": {
+    "summary": "Nincs vizsgálva.",
+    "publicShare": {
+      "value": "Nem ismert.",
+      "src": "s1",
+      "check": "egy forrás"
+    },
+    "procurements": [],
+    "subsidies": [],
+    "financing": []
+  },
+  "political": {
+    "summary": "Nincs vizsgálva; dokumentált politikai kapcsolatra utaló jel nem látható.",
+    "items": [],
+    "proceedings": [],
+    "policy": []
+  },
+  "risk": {
+    "rating": {
+      "value": "Nem ismert.",
+      "src": []
+    },
+    "scores": [
+      {
+        "dim": "Állami bevételfüggés",
+        "score": 1,
+        "why": "Ipari ügyfelek."
+      },
+      {
+        "dim": "Politikai kitettség",
+        "score": 1,
+        "why": "Nincs utaló jel."
+      },
+      {
+        "dim": "Kormányzati intézkedések, szerződéses kockázat",
+        "score": 1,
+        "why": "Nincs adat."
+      },
+      {
+        "dim": "Pénzügyi stabilitás, likviditás",
+        "score": 3,
+        "why": "A névadó cég veszteséges, csoportadat nincs."
+      },
+      {
+        "dim": "Tulajdonosi stabilitás",
+        "score": 3,
+        "why": "Tulajdonos nem ismert."
+      },
+      {
+        "dim": "Ügyfél- és ágazati koncentráció",
+        "score": 2,
+        "why": "Sokágú portfólió."
+      }
+    ],
+    "overall": "Átláthatatlan csoport; az FM csak egy mellékág.",
+    "forJobSeeker": "Az FM itt mellékterület egy ipari szolgáltató csoportban. Akkor érdekes, ha üzemeltetési üzletágat akarnak építeni – ezt érdemes rákérdezni.",
+    "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+  },
+  "checks": [
+    {
+      "item": "Azonosítás",
+      "result": "egy forrás",
+      "detail": "A honlap nem ad cégadatot; a DEKO Group Kft. névegyezés alapján került ide."
+    },
+    {
+      "item": "Pénzügyek 2023–2025, tulajdonos, vezetők",
+      "result": "egy forrás",
+      "detail": "CompanyWall (bejelentkezett lekérés, 2026-12-04)."
+    }
+  ],
+  "myNotes": "",
+  "sources": {
+    "s1": {
+      "title": "DEKO Group – honlap",
+      "url": "https://dekogroup.hu/"
+    },
+    "s2": {
+      "title": "Nemzeti Cégtár – DEKO Group Kft.",
+      "url": "https://www.nemzeticegtar.hu/deko-group-kft-e10407291.html"
+    },
+    "s3": {
+      "title": "CompanyWall – DEKO Group (2023–2025)",
+      "url": "https://www.companywall.hu/v%C3%A1llalat/deko-group-kft/MMC6l3kq"
+    }
+  }
+}

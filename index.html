@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cégradar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap">
+<style>
+/* VOICE work: céges adatlap, amit egy tárgyalás előtt átnézel
+   IDEA cégakta egy tervezőiroda asztalán: vonalazott táblák, margón a forrás
+   PICTURE az 5 éves árbevétel-oszlopsor az eredménnyel, egy pillantásra
+   COLOUR kő alap, fekete tinta, tégla kiemelés, fehér lapok; éjjel szénbarna
+   TYPE Schibsted Grotesk 700 címekhez, 400/500 szöveghez
+   LAYOUT bal oldalt céglista, jobbra az akta; mobilon lista felül, akta alatta */
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#fff,#211e1b);--ink:light-dark(#141210,#efebe5);--mute:light-dark(#5f5a53,#a59e94);--rule:light-dark(#d3cec6,#3a3530);--brick:light-dark(#c8371e,#ff6a4d);--soft:light-dark(#f4e3de,#3a211b);--ok:light-dark(#2f6b3a,#7fcf8c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+a{color:inherit;text-underline-offset:3px}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--brick);outline-offset:2px}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.gtk{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.gtk li{display:grid;grid-template-columns:90px 92px minmax(0,1fr);gap:10px;align-items:baseline;padding-bottom:10px;border-bottom:1px solid var(--rule)}
+.gtk time{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+.gk{font-size:12px;padding:2px 8px;border-radius:999px;border:1px solid currentColor;justify-self:start;white-space:nowrap}
+.gk-állítás{color:var(--brick)}
+.gk-állás{color:var(--s1,#2a6fdb)}
+@media (max-width:640px){.gtk li{grid-template-columns:1fr}.gtk time{order:-1}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;padding:18px max(4vw,16px);border-bottom:2px solid var(--ink)}
+.top h1{font-size:30px}
+.top p{margin:2px 0 0;color:var(--mute);font-size:14px}
+.views{display:flex;gap:6px}
+.views a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--ink);border-radius:4px;text-decoration:none;font-weight:500}
+.views a[aria-current=page]{background:var(--ink);color:var(--bg)}
+</style>
+<header class="top">
+  <div><h1>Cégradar</h1><p id="stamp">Cégadatok, pénzügyek, vezetők és állások egy helyen</p></div>
+  <nav class="views" aria-label="Nézetek"><a href="#" id="v-co">Cégek</a><a href="#osszehasonlitas" id="v-stats">Összehasonlítás</a><a href="#mi-erdekel" id="v-schema">Mi érdekel</a></nav>
+</header>
+
+<style>
+.wrap{display:grid;grid-template-columns:260px minmax(0,1fr);gap:0;min-height:calc(100vh - 90px)}
+.side{border-right:1px solid var(--rule);padding:18px 16px}
+.side label{display:block;font-size:13px;color:var(--mute);margin-bottom:6px}
+.side input{width:100%;min-height:44px;padding:8px 12px;border:1px solid var(--rule);border-radius:4px;background:var(--panel);font-size:16px}
+.list{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:6px}
+.list button{width:100%;text-align:left;min-height:52px;padding:10px 12px;border:1px solid var(--rule);border-radius:4px;background:var(--panel);cursor:pointer}
+.list button[aria-current=true]{border-color:var(--ink);box-shadow:inset 4px 0 0 var(--brick)}
+.list b{display:block}.list span{font-size:13px;color:var(--mute)}.lrev{color:var(--ink);font-weight:500}
+.list li{position:relative}.list .xt{position:absolute;top:8px;right:8px;width:auto;min-height:28px;padding:0 8px;font-size:12px;border-radius:14px;background:var(--panel);color:var(--mute);border:1px solid var(--rule);z-index:1}
+.list .xt:hover{border-color:var(--brick);color:var(--brick)}
+.list .xt[aria-pressed=true]{background:var(--brick);border-color:var(--brick);color:#fff}
+.list li button[data-id]{padding-right:84px}
+.list li.off button[data-id]{opacity:.55}
+.inc{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:12px 16px;margin-bottom:18px}.inc summary{cursor:pointer;font-weight:500}
+.hint{font-size:13px;color:var(--mute);margin-top:16px}
+main{padding:22px max(3vw,16px) 48px}
+@media(max-width:760px){.wrap{grid-template-columns:minmax(0,1fr)}.side{border-right:0;border-bottom:1px solid var(--rule)}.list{grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}}
+</style>
+<style>
+:root{--s1:light-dark(#257de0,#338ced);--s2:light-dark(#f47230,#e76624);--s3:light-dark(#00b894,#00a888);--s4:light-dark(#f2a600,#d28e05)}
+.stwrap{grid-column:1/-1;padding:22px max(3vw,16px) 48px}
+.filters{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:end;padding:14px 16px;background:var(--panel);border:1px solid var(--rule);border-radius:6px;margin-bottom:18px}
+.filters label{display:grid;gap:4px;font-size:13px;color:var(--mute)}
+.filters select{min-height:40px;padding:0 10px;border:1px solid var(--rule);border-radius:4px;background:var(--panel);color:var(--ink);font:inherit;font-size:15px}
+.fchips{display:flex;flex-wrap:wrap;gap:6px}
+.fchip{min-height:40px;padding:0 12px;border:1px solid var(--rule);border-radius:20px;background:var(--panel);color:var(--ink);font:inherit;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.fchip i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.fchip[aria-pressed=false]{opacity:.45;text-decoration:line-through}
+.tgl{display:flex!important;grid-auto-flow:column;align-items:center;gap:6px!important;min-height:40px;color:var(--ink)!important;font-size:14px!important}
+.tgl input{width:18px;height:18px;accent-color:var(--brick)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:18px}
+.kp{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:14px 16px}
+.kp small{display:block;font-size:13px;color:var(--mute)}.kp b{display:block;font-size:30px;line-height:1.15;font-weight:700;letter-spacing:-.01em}
+.kp span{font-size:13px;color:var(--mute)}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,540px),1fr));gap:16px;margin-bottom:16px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:16px 18px;min-width:0}
+.card h3{font-size:18px;margin:0 0 2px}.card p.sub{margin:0 0 10px;font-size:13px;color:var(--mute)}
+.card svg{display:block;width:100%;height:auto;overflow:visible}
+.card svg text{fill:var(--ink);font:12px "Schibsted Grotesk",system-ui,sans-serif}
+.card svg .ax{fill:var(--mute)}
+.card svg .grid{stroke:var(--rule);stroke-width:1}
+.card svg .hit{fill:transparent;cursor:pointer}
+.card svg .hit:hover+.mk,.card svg g.row:hover .mk{opacity:.8}
+.card svg g.row:hover text{font-weight:700}
+.dotc{stroke:var(--panel);stroke-width:2;cursor:pointer}
+.dotc:hover{stroke:var(--ink)}
+.lg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute);margin-top:8px}
+.lg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+#tip{position:fixed;z-index:50;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;line-height:1.4;padding:8px 10px;border-radius:4px;max-width:280px;opacity:0;transition:opacity .08s}
+#tip b{display:block;font-size:14px}
+.stbl th{cursor:pointer;white-space:nowrap;user-select:none}.stbl th[aria-sort]::after{content:" ↓";color:var(--brick)}.stbl th[aria-sort=ascending]::after{content:" ↑"}
+.stbl td,.stbl th{padding:8px 10px}.stbl td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.stbl tbody tr{cursor:pointer}.stbl tbody tr:hover{background:var(--soft)}
+.stbl .gdot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+.hm td.c{text-align:center;font-variant-numeric:tabular-nums;font-weight:500;min-width:44px}
+.hm th.d{font-size:12px;line-height:1.2;text-align:center;vertical-align:bottom;min-width:64px}
+.foot{font-size:13px;color:var(--mute);margin-top:10px}
+</style>
+<div class="wrap">
+  <section class="stwrap" id="stats" hidden></section>
+  <aside class="side">
+    <label for="q">Keresés a cégek között · sorrend: 2025-ös árbevétel</label>
+    <input id="q" type="search" placeholder="Cégnév, szegmens, város" autocomplete="off">
+    <ul class="list" id="list"></ul>
+    <p class="hint">Új cég vagy frissítés: írd be a chatbe, hogy „vedd fel a Cégradarba: …” vagy „frissítsd a Leadecet”.</p>
+  </aside>
+  <main id="main"><p>Betöltés…</p></main>
+</div>
+<div id="tip" role="tooltip"></div>
+
+<style>
+.head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 28px;align-items:start;padding-bottom:18px;border-bottom:1px solid var(--rule)}
+.head h2{font-size:clamp(32px,4.4vw,48px)}
+.head .sum{max-width:68ch;margin:10px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.chip{font-size:13px;padding:3px 10px;border-radius:99px;background:var(--panel);border:1px solid var(--rule)}
+.chip.hot{background:var(--soft);border-color:var(--brick);color:var(--ink)}
+.act{display:grid;gap:8px;justify-items:end;font-size:13px;color:var(--mute)}
+.btn{min-height:44px;padding:0 16px;border:1px solid var(--ink);border-radius:4px;background:var(--ink);color:var(--bg);font-weight:500;cursor:pointer}
+.btn:hover{background:var(--brick);border-color:var(--brick)}
+@media(max-width:600px){.head{grid-template-columns:minmax(0,1fr)}.act{justify-items:start}}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));border-bottom:1px solid var(--rule)}
+.kpi{padding:16px 16px 16px 0}
+.kpi small{display:block;font-size:13px;color:var(--mute)}
+.kpi strong{display:block;font-size:clamp(26px,3vw,34px);line-height:1.1;letter-spacing:-.02em}
+.kpi em{font-style:normal;font-size:13px}
+.up{color:var(--ok)}.down{color:var(--brick)}
+</style>
+
+<style>
+.grid2{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;margin-top:24px}
+@media(max-width:980px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:18px}
+.panel h3{font-size:20px;margin-bottom:12px}
+.bars{display:grid;gap:10px}
+.bar{display:grid;grid-template-columns:3.2em minmax(0,1fr) 6.5em;gap:10px;align-items:center}
+.bar .tr{position:relative;height:30px;background:color-mix(in srgb,var(--rule) 40%,transparent);border-radius:2px}
+.bar .fill{position:absolute;inset:0 auto 0 0;background:var(--ink);border-radius:2px}
+.bar .pf{position:absolute;inset:auto auto 0 0;height:8px;background:var(--brick)}
+.bar .v{text-align:right;font-weight:700}
+.bar .y{font-weight:500}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--mute);margin-top:12px}
+.legend i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px;background:var(--ink)}
+.legend i.r{background:var(--brick);height:6px;vertical-align:2px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+th{font-weight:500;color:var(--mute);font-size:13px}
+td.n,th.n{text-align:right}
+.na{color:var(--mute)}
+sup a{font-size:11px;color:var(--brick);text-decoration:none;margin-left:2px}
+.warn{border-left:3px solid var(--brick);padding:8px 12px;background:var(--soft);font-size:14px;margin-top:12px}
+.meter{display:flex;align-items:center;gap:12px;font-size:14px}
+.meter .tr{flex:1;height:10px;background:color-mix(in srgb,var(--rule) 50%,transparent);border-radius:99px;overflow:hidden}
+.meter .tr span{display:block;height:100%;background:var(--ok)}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.bar{grid-template-columns:2.8em minmax(0,1fr) 5.6em}}
+</style>
+
+<style>
+.sec{margin-top:34px}
+.sec>h3{font-size:24px;padding-bottom:8px;border-bottom:2px solid var(--ink);margin-bottom:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:14px 16px}
+.card b{display:block}
+.card p{margin:6px 0 0;font-size:15px}
+.card .meta{font-size:13px;color:var(--mute)}
+.dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 18px;margin:0}
+.dl dt{color:var(--mute);font-size:14px}.dl dd{margin:0}
+.chain{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px}
+.chain .card{flex:1 1 200px}
+.tag{display:inline-block;white-space:nowrap;font-size:12px;padding:1px 8px;border-radius:99px;border:1px solid var(--rule);margin-left:6px;color:var(--mute)}
+.tag.lead{border-color:var(--brick);color:var(--brick)}
+.news{list-style:none;padding:0;margin:0}
+.news li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;padding:8px 0;border-bottom:1px solid var(--rule)}
+.news time{color:var(--mute);font-size:14px}
+.note{background:var(--soft);border-radius:6px;padding:14px 16px}
+.src{columns:2 320px;font-size:14px;padding-left:1.4em}
+.src li{break-inside:avoid;margin-bottom:4px}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:1px;background:var(--mute)}
+.dot.ok,.ck.ok{background:var(--ok)}.dot.bad,.ck.bad{background:var(--brick)}.dot.claim,.ck.claim{background:#b7791f}
+.ck{display:inline-block;white-space:nowrap;font-size:12px;line-height:1.4;padding:1px 8px;border-radius:99px;color:#fff;background:var(--mute);margin-right:8px}
+.keyline{margin:8px 0 0;font-size:13px;color:var(--mute)}
+.verdict{font-size:18px;font-weight:500;margin:0 0 14px}
+.risk{display:grid;gap:10px}
+.rrow{display:grid;grid-template-columns:minmax(0,13em) auto 2.6em;gap:4px 12px;align-items:center}
+.rrow .rw{grid-column:1/-1;font-size:14px;color:var(--mute);padding-bottom:8px;border-bottom:1px solid var(--rule)}
+.rb{display:flex;gap:3px}.rb i{width:22px;height:12px;border-radius:2px;background:color-mix(in srgb,var(--rule) 60%,transparent)}
+.rb i.on.s1,.rb i.on.s2{background:var(--ok)}.rb i.on.s3{background:#b7791f}.rb i.on.s4,.rb i.on.s5{background:var(--brick)}
+.rs{text-align:right;font-weight:700}
+.facts{list-style:none;padding:0;margin:0}
+.facts li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:10px;padding:8px 0;border-bottom:1px solid var(--rule)}
+.facts .ck{justify-self:start;align-self:start;margin-top:3px}
+h3.sub{font-size:18px;margin:18px 0 6px}
+@media(max-width:600px){.dl{grid-template-columns:minmax(0,1fr)}.facts li{grid-template-columns:minmax(0,1fr);gap:4px}.rrow{grid-template-columns:minmax(0,1fr) auto 2.6em}.dl dd{margin-bottom:8px}.news li{grid-template-columns:minmax(0,1fr);gap:0}}
+</style>
+
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>n==null?'–':Math.round(n).toLocaleString('hu-HU');
+const mrd=n=>(n/1000).toLocaleString('hu-HU',{minimumFractionDigits:1,maximumFractionDigits:1});
+const $=id=>document.getElementById(id);
+let index=null,schema=null,cache={},current=null,query='';
+const EXCL=new Set((()=>{try{return JSON.parse(localStorage.getItem('cegradar.kizart')||'[]')}catch(e){return[]}})());
+function saveExcl(){try{localStorage.setItem('cegradar.kizart',JSON.stringify([...EXCL]))}catch(e){}}
+function toggleExcl(id){EXCL.has(id)?EXCL.delete(id):EXCL.add(id);saveExcl();renderList();if(!$('stats').hidden)renderStats();}
+
+async function getJSON(p){const r=await fetch(p,{cache:'no-store'});if(!r.ok)throw new Error(p+' ('+r.status+')');return r.json();}
+function ref(c,id){const s=c.sources?.[id];if(!s)return'';const n=id.replace('s','');return `<sup><a href="${esc(s.url)}" title="${esc(s.title)}" target="_blank" rel="noopener">[${esc(n)}]</a></sup>`;}
+function refs(c,ids){return [].concat(ids||[]).map(i=>ref(c,i)).join('');}
+const CK={'ellenőrzött':'ok','egy forrás':'one','ellentmondó':'bad','állítás':'claim','cég álláspontja':'claim'};
+function dot(ch){return ch?`<span class="dot ${CK[ch]||'one'}" title="${esc(ch)}" aria-label="${esc(ch)}"></span>`:'';}
+function badge(ch){return ch?`<span class="ck ${CK[ch]||'one'}">${esc(ch)}</span>`:'';}
+function val(c,cell){if(!cell)return '<span class="na">–</span>';const note=cell.note?` <span title="${esc(cell.note)}" style="color:var(--brick)">*</span>`:'';return `${dot(cell.check)}${fmt(cell.v)}${note}${refs(c,cell.src)}`;}
+
+function resolve(obj,path){
+  const parts=path.split('.');let cur=[obj];
+  for(const p of parts){const arr=p.endsWith('[]');const k=arr?p.slice(0,-2):p;let nx=[];
+    for(const o of cur){const v=o?.[k];if(arr&&Array.isArray(v))nx.push(...v);else if(v!=null&&!arr)nx.push(v);}
+    cur=nx;}
+  return cur.some(v=>v!=null&&v!==''&&!(Array.isArray(v)&&!v.length)&&!(typeof v==='object'&&'v' in v&&v.v==null));
+}
+function coverage(c){const f=schema.fields.filter(x=>x.active);const ok=f.filter(x=>resolve(c,x.path));return {ok:ok.length,all:f.length,miss:f.filter(x=>!ok.includes(x))};}
+
+function renderList(){
+  const q=query.toLowerCase();
+  const rv=c=>c.revenue??-1;
+  $('list').innerHTML=[...index.companies].sort((a,b)=>rv(b)-rv(a)).filter(c=>!q||(c.name+' '+c.segment+' '+c.city).toLowerCase().includes(q)).map(c=>`<li class="${EXCL.has(c.id)?'off':''}"><button class="xt" data-x="${esc(c.id)}" aria-pressed="${EXCL.has(c.id)}" title="${EXCL.has(c.id)?'Kizárva az összehasonlításból – kattints a visszavételhez':'Kizárom az összehasonlításból'}">${EXCL.has(c.id)?'Kizárva':'Kizárom'}</button><button data-id="${esc(c.id)}" aria-current="${c.id===current}"><b>${esc(c.name)}</b><span>${c.revenue!=null?`<strong class="lrev">${mrd(c.revenue)} Mrd Ft${c.revenueYear!==2025?` (${c.revenueYear})`:''}</strong> · `:''}${esc(c.segment)} · ${esc(c.city)}</span></button></li>`).join('')||'<li class="hint">Nincs találat.</li>';
+}
+
+function headline(ys){
+  let r=ys.filter(y=>y.revenue?.v);if(r.length<2)return 'Árbevétel';
+  const lastBasis=r[r.length-1].basis;const mixed=r.some(y=>y.basis!==lastBasis);
+  if(mixed){const same=r.filter(y=>y.basis===lastBasis);if(same.length<2)return `Árbevétel, vegyes adatalap (egyedi és konszolidált)`;r=same;}
+  const a=r[0],b=r[r.length-1],x=b.revenue.v/a.revenue.v;
+  if(mixed){const d=((x-1)*100).toFixed(1).replace('.',',');return `${a.year}–${b.year} között ${x>=1?'+':''}${d}%, ${esc(lastBasis)}; a korábbi évek más adatalapon`;}
+  const f=x.toLocaleString('hu-HU',{maximumFractionDigits:1});
+  return x>=1.15?`${a.year}–${b.year} között ${f}-szeresére nőtt az árbevétel`:x<=0.9?`${a.year}–${b.year} között csökkent az árbevétel`:`${a.year}–${b.year} között közel stabil az árbevétel`;
+}
+function kpi(label,cur,prev,unit){
+  if(!cur)return `<div class="kpi"><small>${label}</small><strong class="na">–</strong></div>`;
+  let ch='';if(prev&&prev.v){const d=(cur.v-prev.v)/Math.abs(prev.v)*100;ch=`<em class="${d>=0?'up':'down'}">${d>=0?'+':''}${d.toFixed(1).replace('.',',')}% az előző évhez</em>`;}
+  return `<div class="kpi"><small>${label}</small><strong class="num">${unit(cur.v)}</strong>${ch}</div>`;
+}
+
+function renderCompany(c){
+  const ys=c.financials.years,last=ys[ys.length-1],prev0=ys[ys.length-2],prev=prev0&&prev0.basis===last.basis?prev0:null;
+  const max=Math.max(...ys.map(y=>y.revenue?.v||0));
+  const cov=coverage(c);
+  const rows=[['Nettó árbevétel','revenue'],['Adózott eredmény','netProfit'],['EBITDA','ebitda'],['Saját tőke','equity'],['Mérlegfőösszeg','totalAssets'],['Befektetett eszközök','fixedAssets'],['Átlagos létszám (fő)','headcount']];
+  $('main').innerHTML=`
+  <section class="head">
+    <div><h2>${esc(c.name)}</h2><p class="sum">${esc(c.summary)}</p>
+      <div class="chips"><span class="chip">${esc(c.segment)}</span><span class="chip hot">Prioritás: ${esc(c.priority)}</span><span class="chip">Státusz: ${esc(c.status)}</span></div></div>
+    <div class="act"><button class="btn" id="refresh" type="button">Frissítés kérése</button><span id="rmsg">Adatok frissítve: ${esc(c.updated)}</span></div>
+  </section>
+  <section class="kpis">
+    ${kpi('Árbevétel '+last.year+', Mrd Ft',last.revenue,prev?.revenue,mrd)}
+    ${kpi('Adózott eredmény '+last.year+', M Ft',last.netProfit,prev?.netProfit,fmt)}
+    ${kpi('Átlagos létszám '+last.year+', fő',last.headcount,prev?.headcount,fmt)}
+    ${kpi('Saját tőke '+last.year+', M Ft',last.equity,prev?.equity,fmt)}
+  </section>
+  <div class="grid2">
+    <div class="panel"><h3>${headline(ys)}</h3>
+      <div class="bars">${ys.map(y=>{const r=y.revenue?.v||0,p=y.netProfit?.v||0;return `<div class="bar"><span class="y num">${y.year}</span><div class="tr" title="Adózott eredmény: ${fmt(p)} M Ft"><div class="fill" style="width:${(r/max*100).toFixed(1)}%"></div><div class="pf" style="width:${Math.max(0,Math.min(100,p/max*100*10)).toFixed(1)}%"></div></div><span class="v num">${r?mrd(r)+' Mrd':'–'}</span></div>`}).join('')}</div>
+      <div class="legend">${new Set(ys.filter(y=>y.revenue).map(y=>y.basis)).size>1?`<span style="color:var(--brick)">Vegyes adatalap, lásd a táblázatot.</span>`:''}<span><i></i>Nettó árbevétel</span><span><i class="r"></i>Adózott eredmény, tízszeres nagyításban</span></div>
+    </div>
+    <div class="panel"><h3>Adatok állapota</h3>
+      <div class="meter"><b>Kitöltöttség</b><div class="tr"><span style="width:${(cov.ok/cov.all*100).toFixed(0)}%"></span></div><span class="num">${cov.ok} / ${cov.all}</span></div>
+      ${cov.miss.length?`<p style="margin:8px 0 0;font-size:14px;color:var(--mute)">Hiányzik: ${cov.miss.map(m=>esc(m.label)).join(', ')}</p>`:''}
+      <div class="scroll" style="margin-top:12px"><table><tbody>${c.financials.extra2025.map(e=>`<tr><td>${esc(e.label)}${e.year?` (${e.year})`:""}</td><td class="n">${esc(e.value)}${refs(c,e.src)}</td></tr>`).join('')}</tbody></table></div>
+      <div class="warn">${esc(c.financials.gaps)}</div>
+    </div>
+  </div>
+  <div class="panel" style="margin-top:20px"><h3>Pénzügyi táblázat, M Ft</h3>
+    <div class="scroll"><table><thead><tr><th>Mutató</th>${ys.map(y=>`<th class="n">${y.year}</th>`).join('')}</tr></thead>
+    <tbody><tr><td>Adatalap</td>${ys.map(y=>`<td class="n" style="font-size:13px;color:var(--mute)">${esc(y.basis||'–')}</td>`).join('')}</tr>${rows.map(([l,k])=>`<tr><td>${l}</td>${ys.map(y=>`<td class="n num">${val(c,y[k])}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
+    <p class="keyline">${['ellenőrzött','egy forrás','ellentmondó'].map(k=>`${dot(k)} ${k}`).join(' · ')} · <span style="color:var(--brick)">*</span> megjegyzés, vidd fölé az egeret · [szám] forrás</p>
+  </div>
+
+  ${c.risk?`<section class="sec"><h3>Politikai és állami kockázat</h3>
+    <div class="grid2" style="margin-top:0">
+      <div class="panel"><p class="verdict">${esc(c.risk.overall)}</p>
+        <div class="risk">${c.risk.scores.map(r=>`<div class="rrow"><span class="rd">${esc(r.dim)}</span><span class="rb">${[1,2,3,4,5].map(i=>`<i class="${i<=r.score?'on s'+r.score:''}"></i>`).join('')}</span><span class="rs num">${r.score}/5</span><span class="rw">${esc(r.why)}</span></div>`).join('')}</div>
+        <p class="keyline">1 = alacsony, 5 = magas kockázat. ${esc(c.risk.method)}</p></div>
+      <div class="panel"><h3>Mit jelent ez neked</h3><p>${esc(c.risk.forJobSeeker)}</p>
+        <h3 style="margin-top:16px">Hitelminősítés</h3><p>${esc(c.risk.rating.value)}${refs(c,c.risk.rating.src)}</p></div>
+    </div></section>`:''}
+
+  ${c.state?`<section class="sec"><h3>Állami kapcsolatok</h3>
+    <p style="margin-top:0">${esc(c.state.summary)}</p>
+    <p><b>Állami ügyfelek súlya:</b> ${esc(c.state.publicShare.value)} ${badge(c.state.publicShare.check)}${refs(c,c.state.publicShare.src)}</p>
+    ${c.state.procurements.length?`<div class="scroll"><table><thead><tr><th>Közbeszerzés, keretszerződés</th><th>Ajánlatkérő</th><th class="n">Érték</th><th>Időszak</th><th>Állapot</th><th>Ellenőrzés</th></tr></thead><tbody>${c.state.procurements.map(p=>`<tr><td>${esc(p.title)}${refs(c,p.src)}</td><td>${esc(p.client)}</td><td class="n">${esc(p.value)}</td><td>${esc(p.period)}</td><td>${esc(p.status)}</td><td>${badge(p.check)}</td></tr>`).join('')}</tbody></table></div>`:''}
+    <div class="cards" style="margin-top:12px">${[...c.state.subsidies.map(s=>({h:'Támogatás',...s})),...c.state.financing.map(s=>({h:'Állami finanszírozás',...s}))].map(s=>`<div class="card"><span class="meta">${esc(s.h)} · ${esc(s.date)}</span>${s.amount&&s.amount!=='–'?`<b>${esc(s.amount)}</b>`:''}<p>${esc(s.title)}${refs(c,s.src)}</p>${badge(s.check)}</div>`).join('')}</div>
+  </section>`:''}
+
+  ${c.political?`<section class="sec"><h3>Politikai kitettség</h3>
+    <p style="margin-top:0">${esc(c.political.summary)}</p>
+    <ul class="facts">${c.political.items.map(p=>`<li>${badge(p.type==='tény'?p.check:p.type)}<span>${esc(p.fact)}${refs(c,p.src)}</span></li>`).join('')}</ul>
+    <h3 class="sub">Hatósági eljárások</h3><ul class="facts">${c.political.proceedings.map(p=>`<li>${badge(p.check)}<span>${esc(p.fact)}${refs(c,p.src)}</span></li>`).join('')}</ul>
+    <h3 class="sub">2026-os kormányzati intézkedések</h3><ul class="facts">${c.political.policy.map(p=>`<li>${badge(p.check)}<span>${esc(p.fact)}${refs(c,p.src)}</span></li>`).join('')}</ul>
+  </section>`:''}
+
+  <section class="sec"><h3>Cégcsoport és tulajdonosok</h3>
+    <div class="chain">${c.group.ownerChain.map(o=>`<div class="card"><span class="meta">${esc(o.role)}</span><b>${esc(o.name)}${ref(c,o.src)}</b></div>`).join('')}</div>
+    <div class="cards" style="margin-top:12px">${c.group.related.map(r=>`<div class="card"><b>${esc(r.name)}</b><span class="meta">${esc([r.regNo,r.seat].filter(Boolean).join(' · '))}</span><p><b style="display:inline">${esc(r.status)}.</b> ${esc(r.detail)}${refs(c,r.src)}</p></div>`).join('')}</div>
+    <p style="font-size:14px;color:var(--mute)">${esc(c.group.note)}</p>
+    <div class="scroll"><table><tbody>${c.group.facts.map(f=>`<tr><td>${esc(f.label)}</td><td>${esc(f.value)}${ref(c,f.src)}</td></tr>`).join('')}</tbody></table></div>
+  </section>
+
+  <section class="sec"><h3>Cégadatok és vezetők</h3>
+    <div class="grid2" style="margin-top:0">
+      <dl class="dl">
+        <dt>Teljes név</dt><dd>${esc(c.basics.fullName)}</dd>
+        <dt>Cégjegyzékszám</dt><dd class="num">${esc(c.basics.regNo)}</dd>
+        <dt>Adószám</dt><dd class="num">${esc(c.basics.taxNo)}</dd>
+        <dt>Székhely</dt><dd>${esc(c.basics.seat)}</dd>
+        <dt>Főtevékenység</dt><dd>${esc(c.basics.activity)}</dd>
+        <dt>Alapítás</dt><dd>${esc(c.basics.founded)}, jegyzett tőke ${esc(c.basics.capital)}</dd>
+        <dt>Korábbi nevek</dt><dd>${c.basics.formerNames.map(esc).join(' → ')}</dd>
+        <dt>Minősítés</dt><dd>${esc(c.basics.rating)}${refs(c,c.basics.src)}</dd>
+        <dt>Telefon</dt><dd class="num">${esc(c.contact.phone)}</dd>
+        <dt>E-mail</dt><dd>${esc(c.contact.email)}</dd>
+        <dt>Web</dt><dd><a href="${esc(c.contact.web)}" target="_blank" rel="noopener">Honlap</a> · <a href="${esc(c.contact.career)}" target="_blank" rel="noopener">Karrierportál</a> · <a href="${esc(c.contact.linkedin)}" target="_blank" rel="noopener">LinkedIn</a></dd>
+      </dl>
+      <div class="cards" style="grid-template-columns:minmax(0,1fr)">${c.people.map(p=>`<div class="card"><b>${esc(p.name)}</b><span class="meta">${esc(p.role)}</span>${p.note?`<p>${esc(p.note)}</p>`:''}${refs(c,p.src)}</div>`).join('')}</div>
+    </div>
+  </section>
+
+  <section class="sec"><h3>Referenciák és szolgáltatások</h3>
+    <div class="cards">${c.references.map(r=>`<div class="card"><b>${esc(r.client)}</b><span class="meta">Forrás: ${esc(r.basis)}</span><p>${esc(r.scope)}${ref(c,r.src)}</p></div>`).join('')}</div>
+    <p><b>Iparágak:</b> ${esc(c.industries)}</p>
+    <p><b>Szolgáltatások:</b> ${c.services.map(esc).join(', ')}</p>
+    <p><b>Tanúsítványok:</b> ${c.certifications.map(esc).join(', ')}</p>
+  </section>
+
+  <section class="sec"><h3>Nyitott pozíciók</h3>
+    <p style="margin-top:0">${c.jobs.totalPortal} hirdetés a karrierportálon, ${c.jobs.totalProfession} a profession.hu-n (ellenőrizve: ${esc(c.jobs.checked)})${refs(c,c.jobs.src)}. Vezetői és szakértői szintű hirdetések:</p>
+    <div class="scroll"><table><thead><tr><th>Pozíció</th><th>Helyszín</th><th>Szint</th><th>Feladva</th></tr></thead><tbody>
+      ${c.jobs.items.map(j=>`<tr><td><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>${j.note?`<br><span class="meta" style="font-size:13px;color:var(--mute)">${esc(j.note)}</span>`:''}</td><td>${esc(j.location)}</td><td><span class="tag ${j.level==='vezető'?'lead':''}" style="margin:0">${esc(j.level)}</span></td><td class="num">${esc(j.posted||'–')}</td></tr>`).join('')}
+    </tbody></table></div>
+    <p style="font-size:14px;color:var(--mute)">${esc(c.jobs.otherSummary)}</p>
+  </section>
+
+  <section class="sec"><h3>Hírek</h3>
+    <ul class="news">${c.news.map(n=>`<li><time>${esc(n.date)}</time><span>${esc(n.title)}${ref(c,n.src)}</span></li>`).join('')}</ul>
+  </section>
+
+  ${(c.goodToKnow||[]).length?`<section class="sec"><h3>Jó ha tudod</h3>
+    <p style="margin-top:0;font-size:14px;color:var(--mute)">Háttér, friss hírek, állás-tippek és nem igazolt állítások („pletykák”). Az <b>állítás</b> jelölésű tétel nem bizonyított, csak kiindulópont a további ellenőrzéshez.</p>
+    <ul class="gtk">${[...c.goodToKnow].sort((a,b)=>String(b.date).localeCompare(String(a.date))).map(n=>`<li><time>${esc(n.date)}</time><span class="gk gk-${esc(n.kind)}">${esc(n.kind)}</span><span>${esc(n.text)}${(n.src||[]).length?refs(c,n.src):''} ${n.kind==='állítás'?'':badge(n.check)}</span></li>`).join('')}</ul>
+  </section>`:''}
+
+  <section class="sec"><h3>Telephelyek (${c.sites.length})</h3>
+    <div class="scroll"><table><thead><tr><th>Város</th><th>Cím</th></tr></thead><tbody>${c.sites.map(s=>`<tr><td>${esc(s.city)}</td><td>${esc(s.address)}</td></tr>`).join('')}</tbody></table></div>
+    <p style="font-size:13px;color:var(--mute)">Forrás: ${ref(c,c.sitesSrc)}</p>
+  </section>
+
+  <section class="sec"><h3>Saját jegyzet</h3><div class="note">${esc(c.myNotes)}</div></section>
+
+  ${c.checks?`<section class="sec"><h3>Találatok ellenőrzése</h3>
+    <div class="scroll"><table><thead><tr><th>Adat</th><th>Eredmény</th><th>Részletek</th></tr></thead><tbody>${c.checks.map(k=>`<tr><td>${esc(k.item)}</td><td>${badge(k.result)}</td><td>${esc(k.detail)}</td></tr>`).join('')}</tbody></table></div>
+  </section>`:''}
+
+  <section class="sec"><h3>Források</h3>
+    <ol class="src">${Object.entries(c.sources).map(([k,s])=>`<li value="${esc(k.replace('s',''))}"><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join('')}</ol>
+  </section>`;
+  $('refresh').addEventListener('click',async()=>{
+    const t=`Frissítsd a Cégradarban a(z) ${c.name} adatlapját: pénzügyek, létszám, vezetők, állások, hírek, forrásokkal.`;
+    try{await navigator.clipboard.writeText(t);$('rmsg').textContent='Kérés kimásolva, illeszd be a chatbe.';}
+    catch(e){$('rmsg').textContent='Írd be a chatbe: '+t;}
+  });
+}
+
+function renderSchema(){
+  const cats=schema.categories;
+  const covs=index.companies.map(x=>({x,c:cache[x.id]})).filter(o=>o.c);
+  $('main').innerHTML=`
+  <section class="head"><div><h2>Mi érdekel egy cégről</h2><p class="sum">${esc(schema.description)} Új adatpontot a chatben tudsz kérni, például: „vedd fel a Mi érdekel listába a közbeszerzéseket”.</p></div>
+    <div class="act"><span>Séma: v${esc(schema.version)}, ${esc(schema.updated)}</span><span>${schema.fields.filter(f=>f.active).length} aktív adatpont</span></div></section>
+  ${covs.length?`<div class="panel" style="margin-top:20px">${covs.map(({x,c})=>{const v=coverage(c);return `<div class="meter" style="margin:4px 0"><b style="min-width:9em">${esc(x.name)}</b><div class="tr"><span style="width:${(v.ok/v.all*100).toFixed(0)}%"></span></div><span class="num">${v.ok} / ${v.all}</span></div>`}).join('')}</div>`:''}
+  <div class="grid2"><div class="panel"><h3>Ellenőrzési jelölések</h3><dl class="dl">${Object.entries(schema.verification||{}).map(([k,v])=>`<dt>${badge(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl></div>
+  <div class="panel"><h3>Kockázatbecslés szempontjai</h3><p style="margin-top:0">${esc(schema.riskMethod?.scale||'')}</p><ol>${(schema.riskMethod?.dimensions||[]).map(d=>`<li>${esc(d)}</li>`).join('')}</ol><p class="keyline">${esc(schema.riskMethod?.note||'')}</p></div></div>
+  ${cats.map(cat=>{const f=schema.fields.filter(x=>x.category===cat);if(!f.length)return'';return `<section class="sec"><h3>${esc(cat)}</h3><div class="scroll"><table><thead><tr><th>Adatpont</th><th>Időtáv</th><th>Elsődleges forrás</th><th>Tartalék</th><th>Frissítés</th><th>Prioritás</th></tr></thead><tbody>
+    ${f.map(x=>`<tr><td>${esc(x.label)}${x.note?`<br><span style="font-size:13px;color:var(--mute)">${esc(x.note)}</span>`:''}</td><td>${esc(x.period)}</td><td>${esc(x.source)}</td><td>${esc(x.backup)}</td><td>${esc(x.refresh)}</td><td><span class="tag ${x.priority==='kötelező'?'lead':''}" style="margin:0">${esc(x.priority)}</span></td></tr>`).join('')}
+  </tbody></table></div></section>`}).join('')}`;
+}
+
+
+/* ===== Összehasonlítás / statisztika ===== */
+const GROUPS=['FM-szolgáltató','Ingatlantanácsadó','Ingatlantulajdonos','Csak üzemeltetés'];
+const GCOL={'FM-szolgáltató':'var(--s1)','Ingatlantanácsadó':'var(--s2)','Ingatlantulajdonos':'var(--s3)','Csak üzemeltetés':'var(--s4)'};
+function grp(c){const s=(c.segment||'').toLowerCase();if(/csak üzemeltetés|építőipar/.test(s))return'Csak üzemeltetés';if(/tanácsadó/.test(s))return'Ingatlantanácsadó';if(/szit|ingatlanbefektet/.test(s))return'Ingatlantulajdonos';return'FM-szolgáltató';}
+const METRICS={
+ revenue:{l:'Árbevétel',u:'M Ft',f:n=>fmt(n)},
+ netProfit:{l:'Adózott eredmény',u:'M Ft',f:n=>fmt(n)},
+ margin:{l:'Nettó eredményhányad',u:'%',f:n=>n.toLocaleString('hu-HU',{maximumFractionDigits:1})},
+ headcount:{l:'Átlagos létszám',u:'fő',f:n=>fmt(n)},
+ revPerHead:{l:'Árbevétel / fő',u:'M Ft/fő',f:n=>n.toLocaleString('hu-HU',{maximumFractionDigits:1})},
+ equity:{l:'Saját tőke',u:'M Ft',f:n=>fmt(n)},
+ growth:{l:'Árbevétel-változás két év alatt',u:'%',f:n=>n.toLocaleString('hu-HU',{maximumFractionDigits:0})},
+ risk:{l:'Kockázati átlag (1–5)',u:'pont',f:n=>n.toLocaleString('hu-HU',{maximumFractionDigits:1})}
+};
+const st={year:2025,metric:'revenue',groups:new Set(GROUPS),hideSmall:false,sort:'revenue',dir:-1};
+function yrow(c,y){return (c.financials?.years||[]).find(r=>r.year===y);}
+function pick(c,y,f){for(const yy of [y,y-1]){const r=yrow(c,yy);const v=r?.[f]?.v;if(v!=null)return {v,y:yy,basis:r.basis||''};}return null;}
+function riskAvg(c){const s=(c.risk?.scores||[]).map(x=>x.score).filter(n=>n!=null);return s.length?s.reduce((a,b)=>a+b,0)/s.length:null;}
+function m(c,key,y){
+ if(key==='risk'){const v=riskAvg(c);return v==null?null:{v,y,basis:''};}
+ if(['revenue','netProfit','headcount','equity'].includes(key))return pick(c,y,key);
+ const r=pick(c,y,'revenue');if(!r)return null;
+ if(key==='margin'){for(const yy of [y,y-1]){const row=yrow(c,yy);const rv=row?.revenue?.v,p=row?.netProfit?.v;if(rv>0&&p!=null)return {v:p/rv*100,y:yy,basis:row.basis||''};}return null;}
+ if(key==='revPerHead'){const h=yrow(c,r.y)?.headcount?.v;return !h||h<3?null:{v:r.v/h,y:r.y,basis:r.basis};}
+ if(key==='growth'){const a=yrow(c,r.y-2)?.revenue?.v;const ba=yrow(c,r.y-2)?.basis;return !a||a<=0||(ba&&ba!==r.basis)?null:{v:(r.v/a-1)*100,y:r.y,basis:r.basis};}
+}
+const mixed=b=>/konszolid|csoport/.test(b||'');
+function pool(){return index.companies.map(x=>cache[x.id]).filter(Boolean).filter(c=>st.groups.has(grp(c))&&!EXCL.has(c.id)&&!(st.hideSmall&&!((m(c,'revenue',st.year)?.v||0)>=500)));}
+const med=a=>{if(!a.length)return null;const s=[...a].sort((x,y)=>x-y),k=s.length>>1;return s.length%2?s[k]:(s[k-1]+s[k])/2;};
+function tipAttr(t){return `data-tip="${esc(t)}"`;}
+const shortName=n=>n.replace(/\s*\(.*?\)\s*/g,' ').replace(/ (Zrt|Kft|Nyrt)\.?$/,'').trim();
+
+let CW=760;
+function barChart(list,key){
+ const M=METRICS[key];const rows=list.map(c=>({c,r:m(c,key,st.year)})).filter(x=>x.r).sort((a,b)=>b.r.v-a.r.v);
+ if(!rows.length)return '<p class="sub">Nincs adat ehhez a mutatóhoz.</p>';
+ const W=CW,L=W<520?118:200,R=W<520?62:84,rh=26,H=rows.length*rh+24,NL=W<520?15:28;const lo=Math.min(0,...rows.map(x=>x.r.v)),hi=Math.max(0,...rows.map(x=>x.r.v));
+ const sx=v=>L+(v-lo)/(hi-lo||1)*(W-L-R);const z=sx(0);
+ return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(M.l)} cégenként">
+ <line class="grid" x1="${z}" x2="${z}" y1="0" y2="${H-20}"/>
+ ${rows.map((x,i)=>{const y=i*rh+4,x1=Math.min(z,sx(x.r.v)),w=Math.max(1,Math.abs(sx(x.r.v)-z));const flag=(x.r.y!==st.year?` (${x.r.y})`:'')+(mixed(x.r.basis)?' *':'');
+  const t=`${x.c.name}\n${M.l}: ${M.f(x.r.v)} ${M.u}${x.r.y!==st.year?' – '+x.r.y+'. évi adat':''}${mixed(x.r.basis)?'\nAdatalap: '+x.r.basis:''}`;
+  return `<g class="row" data-go="${esc(x.c.id)}" ${tipAttr(t)}><rect class="hit" x="0" y="${y-2}" width="${W}" height="${rh}"/>
+  <text x="${L-8}" y="${y+14}" text-anchor="end">${esc(shortName(x.c.name).slice(0,NL))}</text>
+  <rect class="mk" x="${x1}" y="${y+3}" width="${w}" height="14" rx="3" fill="${GCOL[grp(x.c)]}"/>
+  <text x="${Math.max(x1+w,z)+6}" y="${y+14}">${M.f(x.r.v)}${flag}</text></g>`}).join('')}
+ <text class="ax" x="${L}" y="${H-4}">${esc(M.u)}</text></svg>`;
+}
+
+function scatter(list){
+ const pts=list.map(c=>({c,r:m(c,'revenue',st.year),mg:m(c,'margin',st.year),h:m(c,'headcount',st.year)})).filter(p=>p.r&&p.mg&&p.r.v>0);
+ if(!pts.length)return '<p class="sub">Nincs adat.</p>';
+ const W=CW,H=Math.round(Math.min(380,Math.max(260,W*0.55))),L=44,B=40,T=12,R=16;const xs=pts.map(p=>Math.log10(p.r.v));const x0=Math.floor(Math.min(...xs)),x1=Math.ceil(Math.max(...xs));
+ const ys=pts.map(p=>p.mg.v);const y0=Math.min(0,Math.floor(Math.min(...ys)/10)*10),y1=Math.ceil(Math.max(...ys)/10)*10;
+ const sx=v=>L+(Math.log10(v)-x0)/(x1-x0||1)*(W-L-R),sy=v=>T+(y1-v)/(y1-y0||1)*(H-T-B);
+ const xt=[];for(let e=x0;e<=x1;e++)xt.push(10**e);const yt=[];for(let v=y0;v<=y1;v+=10)yt.push(v);
+ const hiR=[...pts].sort((a,b)=>b.r.v-a.r.v)[0],hiM=[...pts].sort((a,b)=>b.mg.v-a.mg.v)[0];
+ const labels=[...new Set([hiR,hiM])].map(p=>{const x=sx(p.r.v),y=sy(p.mg.v);const right=x>W-160;return `<text x="${right?x:x+10}" y="${y-12}" text-anchor="${right?'end':'start'}">${esc(shortName(p.c.name).slice(0,22))}</text>`;}).join('');
+ return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Árbevétel és nettó eredményhányad">
+ ${yt.map(v=>`<line class="grid" x1="${L}" x2="${W-R}" y1="${sy(v)}" y2="${sy(v)}"${v===0?' style="stroke:var(--mute)"':''}/><text class="ax" x="${L-6}" y="${sy(v)+4}" text-anchor="end">${v}%</text>`).join('')}
+ ${xt.map(v=>`<text class="ax" x="${sx(v)}" y="${H-B+18}" text-anchor="middle">${v>=1000?(v/1000).toLocaleString('hu-HU')+' Mrd':v+' M'}</text>`).join('')}
+ <text class="ax" x="${W-R}" y="${H-4}" text-anchor="end">Árbevétel (logaritmikus skála, Ft)</text>
+ ${pts.map(p=>{const t=`${p.c.name}\nÁrbevétel: ${fmt(p.r.v)} M Ft (${p.r.y})\nNettó eredményhányad: ${METRICS.margin.f(p.mg.v)}%${p.mg.y!==p.r.y?' ('+p.mg.y+')':''}${p.h?'\nLétszám: '+fmt(p.h.v)+' fő':''}`;
+  return `<circle class="dotc" data-go="${esc(p.c.id)}" ${tipAttr(t)} cx="${sx(p.r.v)}" cy="${sy(p.mg.v)}" r="7" fill="${GCOL[grp(p.c)]}"/>`}).join('')}
+ ${labels}
+ </svg>`;
+}
+
+function spark(c){const v=[2021,2022,2023,2024,2025].map(y=>yrow(c,y)?.revenue?.v??null);const ok=v.filter(x=>x!=null);if(ok.length<2)return '<span class="na">–</span>';
+ const W=90,H=24,mx=Math.max(...ok),mn=Math.min(...ok);const pts=v.map((x,i)=>x==null?null:[i*(W-4)/4+2,H-3-((x-mn)/(mx-mn||1))*(H-6)]).filter(Boolean);
+ return `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" aria-hidden="true"><polyline points="${pts.map(p=>p.join(',')).join(' ')}" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linejoin="round"/><circle cx="${pts.at(-1)[0]}" cy="${pts.at(-1)[1]}" r="3" fill="var(--brick)"/></svg>`;}
+
+function table(list){
+ const cols=[['name','Cég'],['revenue','Árbevétel, M Ft'],['growth','Változás 2 év, %'],['netProfit','Eredmény, M Ft'],['margin','Marzs, %'],['headcount','Létszám'],['revPerHead','M Ft/fő'],['equity','Saját tőke, M Ft'],['risk','Kockázat']];
+ const rows=list.map(c=>({c,v:Object.fromEntries(cols.slice(1).map(([k])=>[k,m(c,k,st.year)]))}));
+ rows.sort((a,b)=>{if(st.sort==='name')return st.dir*a.c.name.localeCompare(b.c.name,'hu');const x=a.v[st.sort]?.v,y=b.v[st.sort]?.v;if(x==null)return 1;if(y==null)return -1;return st.dir*(x-y);});
+ return `<div class="scroll"><table class="stbl"><thead><tr>${cols.map(([k,l])=>`<th data-sort="${k}" ${st.sort===k?`aria-sort="${st.dir<0?'descending':'ascending'}"`:''} class="${k==='name'?'':'n'}">${l}</th>`).join('')}<th>Árbevétel 2021–25</th></tr></thead><tbody>
+ ${rows.map(r=>`<tr data-go="${esc(r.c.id)}"><td><span class="gdot" style="background:${GCOL[grp(r.c)]}"></span>${esc(r.c.name)}</td>${cols.slice(1).map(([k])=>{const x=r.v[k];return `<td class="n">${x?METRICS[k].f(x.v)+(x.y!==st.year&&k!=='risk'?` <small class="na">(${x.y})</small>`:'')+(mixed(x.basis)&&k==='revenue'?' <span title="'+esc(x.basis)+'" style="color:var(--brick)">*</span>':''):'<span class="na">–</span>'}</td>`}).join('')}<td>${spark(r.c)}</td></tr>`).join('')}
+ </tbody></table></div>`;
+}
+
+function heat(list){
+ const dims=schema.riskMethod?.dimensions||[];const short=['Állami bevétel','Politikai','Kormányzati intézk.','Pénzügyi','Tulajdonosi','Koncentráció'];
+ const rows=list.filter(c=>c.risk?.scores?.length).sort((a,b)=>riskAvg(b)-riskAvg(a));
+ return `<div class="scroll"><table class="hm"><thead><tr><th>Cég</th>${dims.map((d,i)=>`<th class="d" title="${esc(d)}">${esc(short[i]||d)}</th>`).join('')}<th class="d">Átlag</th></tr></thead><tbody>
+ ${rows.map(c=>{const sc=dims.map(d=>c.risk.scores.find(s=>s.dim===d));return `<tr data-go="${esc(c.id)}" style="cursor:pointer"><td>${esc(shortName(c.name))}</td>${sc.map((s,i)=>{const v=s?.score;const pct=v?[0,12,30,50,72,95][v]:0;return `<td class="c" ${tipAttr(`${c.name}\n${dims[i]}: ${v??'–'}/5\n${s?.why||''}`)} style="background:color-mix(in oklab,var(--brick) ${pct}%,var(--panel));color:${v>=4?'#fff':'var(--ink)'}">${v??'–'}</td>`}).join('')}<td class="c"><b>${riskAvg(c).toLocaleString('hu-HU',{maximumFractionDigits:1})}</b></td></tr>`}).join('')}
+ </tbody></table></div><p class="foot">1 = alacsony, 5 = magas kockázat. Claude értékelése a hivatkozott forrásokból, nem tényállítás.</p>`;
+}
+
+function renderStats(){
+ const cw=Math.max(300,($('stats').clientWidth||1000)-2*Math.max(16,innerWidth*0.03));CW=Math.round(cw>=1100?(cw-16)/2-38:cw-38);
+ const list=pool();const yrs=[2025,2024,2023];
+ const rv=list.map(c=>m(c,'revenue',st.year)).filter(Boolean),mg=list.map(c=>m(c,'margin',st.year)).filter(Boolean),hc=list.map(c=>m(c,'headcount',st.year)).filter(Boolean);
+ const cnt=g=>index.companies.map(x=>cache[x.id]).filter(c=>c&&grp(c)===g).length;
+ $('stats').innerHTML=`
+ <section class="head"><div><h2>Összehasonlítás</h2><p class="sum">A Cégradar összes cége egy nézetben. Szűrj csoportra és évre; a diagramok és a táblázat sorára kattintva megnyílik a cég adatlapja.</p></div></section>
+ <div class="filters" role="group" aria-label="Szűrők">
+  <label>Év<select id="f-year">${yrs.map(y=>`<option ${y===st.year?'selected':''}>${y}</option>`).join('')}</select></label>
+  <label>Rangsor mutatója<select id="f-metric">${Object.entries(METRICS).map(([k,v])=>`<option value="${k}" ${k===st.metric?'selected':''}>${v.l}</option>`).join('')}</select></label>
+  <div><span style="font-size:13px;color:var(--mute);display:block;margin-bottom:4px">Csoport</span><div class="fchips">${GROUPS.map(g=>`<button class="fchip" data-g="${g}" aria-pressed="${st.groups.has(g)}"><i style="background:${GCOL[g]}"></i>${g} (${cnt(g)})</button>`).join('')}</div></div>
+  <label class="tgl"><input type="checkbox" id="f-small" ${st.hideSmall?'checked':''}>Csak 500 M Ft feletti cégek</label>
+ </div>
+ <details class="inc"${EXCL.size?' open':''}><summary>Cégek a nézetben: ${index.companies.length-EXCL.size} / ${index.companies.length}${EXCL.size?` · ${EXCL.size} kizárva`:''} <span class="na">– kattints egy cégre a kizáráshoz vagy visszavételhez</span></summary>
+  <div class="fchips" style="margin-top:10px">${[...index.companies].sort((a,b)=>(b.revenue??-1)-(a.revenue??-1)).map(c=>`<button class="fchip" data-x="${esc(c.id)}" aria-pressed="${!EXCL.has(c.id)}">${esc(shortName(c.name))}</button>`).join('')}</div>
+  ${EXCL.size?'<p style="margin:10px 0 0"><button class="fchip" data-xall="1" aria-pressed="true">Mindenkit visszaveszek</button></p>':''}</details>
+ <div class="kpis">
+  <div class="kp"><small>Cégek a nézetben</small><b>${list.length}</b><span>az összes ${index.companies.length} cégből</span></div>
+  <div class="kp"><small>Összes árbevétel, ${st.year}</small><b>${mrd(rv.reduce((a,b)=>a+b.v,0))} Mrd</b><span>${rv.length} cég adatából, csoport- és egyedi adat vegyesen</span></div>
+  <div class="kp"><small>Medián árbevétel</small><b>${rv.length?mrd(med(rv.map(x=>x.v)))+' Mrd':'–'}</b><span>Ft</span></div>
+  <div class="kp"><small>Medián nettó eredményhányad</small><b>${mg.length?METRICS.margin.f(med(mg.map(x=>x.v)))+'%':'–'}</b><span>${mg.length} cég</span></div>
+  <div class="kp"><small>Összes létszám</small><b>${fmt(hc.reduce((a,b)=>a+b.v,0))}</b><span>fő, ${hc.length} cég</span></div>
+ </div>
+ <div class="sgrid">
+  <div class="card"><h3>${esc(METRICS[st.metric].l)}, ${st.year}</h3><p class="sub">Rangsor. Zárójelben az év, ha az adott évi adat hiányzik; * = csoport- vagy konszolidált adat.</p>${barChart(list,st.metric)}</div>
+  <div class="card"><h3>Méret és jövedelmezőség</h3><p class="sub">Árbevétel (vízszintes) és nettó eredményhányad (függőleges), ${st.year}. Felirat a legnagyobb és a legjövedelmezőbb cégen; a többit vidd fölé az egeret, vagy nézd a táblázatot.</p>${scatter(list)}
+   <div class="lg">${GROUPS.filter(g=>st.groups.has(g)).map(g=>`<span><i style="background:${GCOL[g]}"></i>${g}</span>`).join('')}</div></div>
+ </div>
+ <div class="card" style="margin-bottom:16px"><h3>Kockázati hőtérkép</h3><p class="sub">Hat szempont, cégenként. Sorrend: átlagos kockázat szerint csökkenő.</p>${heat(list)}</div>
+ <div class="card"><h3>Mutatók táblázatban</h3><p class="sub">Kattints az oszlopfejre a rendezéshez. A görbe a 2021–2025-ös árbevétel-trend.</p>${table(list)}
+  <p class="foot">Az adatok forrása cégenként eltér (CompanyWall „teljes bevétel”, Nemzeti Cégtár, konszolidált beszámoló), részletek a cég adatlapján. A „Változás 2 év” csak azonos adatalapú évekből számolódik.</p></div>`;
+}
+function bindStats(){
+ const S=$('stats');
+ S.addEventListener('change',e=>{if(e.target.id==='f-year')st.year=+e.target.value;else if(e.target.id==='f-metric')st.metric=e.target.value;else if(e.target.id==='f-small')st.hideSmall=e.target.checked;else return;renderStats();});
+ S.addEventListener('click',e=>{const xa=e.target.closest('[data-xall]');if(xa){EXCL.clear();saveExcl();renderList();renderStats();return;}const xb=e.target.closest('.fchip[data-x]');if(xb){toggleExcl(xb.dataset.x);return;}const ch=e.target.closest('.fchip[data-g]');if(ch){const g=ch.dataset.g;st.groups.has(g)?st.groups.delete(g):st.groups.add(g);renderStats();return;}
+  const th=e.target.closest('th[data-sort]');if(th){const k=th.dataset.sort;st.dir=st.sort===k?-st.dir:(k==='name'?1:-1);st.sort=k;renderStats();return;}
+  const go=e.target.closest('[data-go]');if(go)location.hash=go.dataset.go;});
+ const tip=$('tip');
+ S.addEventListener('mousemove',e=>{const t=e.target.closest('[data-tip]');if(!t){tip.style.opacity=0;return;}const [h,...rest]=t.dataset.tip.split('\n');tip.innerHTML=`<b>${esc(h)}</b>${rest.map(esc).join('<br>')}`;tip.style.opacity=1;
+  const x=Math.min(e.clientX+14,innerWidth-tip.offsetWidth-8),y=e.clientY+16+tip.offsetHeight>innerHeight?e.clientY-tip.offsetHeight-10:e.clientY+16;tip.style.left=x+'px';tip.style.top=y+'px';});
+ S.addEventListener('mouseleave',()=>tip.style.opacity=0);
+}
+
+async function route(){
+  const h=decodeURIComponent(location.hash.slice(1));
+  $('v-schema').setAttribute('aria-current',h==='mi-erdekel'?'page':'false');
+  $('v-stats').setAttribute('aria-current',h==='osszehasonlitas'?'page':'false');
+  $('v-co').setAttribute('aria-current',(h==='mi-erdekel'||h==='osszehasonlitas')?'false':'page');
+  const isStats=h==='osszehasonlitas';$('stats').hidden=!isStats;document.querySelector('.side').hidden=isStats;$('main').hidden=isStats;
+  if(isStats){await Promise.all(index.companies.map(load));renderStats();window.scrollTo(0,0);return;}
+  if(h==='mi-erdekel'){await Promise.all(index.companies.map(load));current=null;renderList();renderSchema();return;}
+  const id=index.companies.some(c=>c.id===h)?h:index.companies[0]?.id;
+  if(!id){$('main').innerHTML='<p>Még nincs cég a listában.</p>';return;}
+  current=id;renderList();
+  try{renderCompany(await load(index.companies.find(c=>c.id===id)));}
+  catch(e){$('main').innerHTML=`<p>A cég adatfájlja nem tölthető be: ${esc(e.message)}</p>`;}
+}
+async function load(c){if(!cache[c.id])cache[c.id]=await getJSON(c.file);return cache[c.id];}
+
+$('list').addEventListener('click',e=>{const x=e.target.closest('button[data-x]');if(x){toggleExcl(x.dataset.x);return;}const b=e.target.closest('button[data-id]');if(b)location.hash=b.dataset.id;});
+$('q').addEventListener('input',e=>{query=e.target.value;renderList();});
+window.addEventListener('hashchange',route);
+bindStats();
+let rsT;addEventListener('resize',()=>{clearTimeout(rsT);rsT=setTimeout(()=>{if(!$('stats').hidden)renderStats();},200);});
+
+(async()=>{
+  try{[index,schema]=await Promise.all([getJSON('data/companies.json'),getJSON('data/schema-mi-erdekel.json')]);
+    $('stamp').textContent=`${index.companies.length} cég · adatok frissítve: ${index.updated}`;route();}
+  catch(e){$('main').innerHTML=`<p>Az adatfájlok nem tölthetők be (${esc(e.message)}). Saját gépen webszerverről nyisd meg, például: <code>python3 -m http.server</code>.</p>`;}
+})();
+}
+</script>
+</body>
+</html>

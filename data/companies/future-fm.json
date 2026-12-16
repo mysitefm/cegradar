@@ -1,0 +1,417 @@
+{
+ "id": "future-fm",
+ "name": "Future FM Zrt. (csoport)",
+ "updated": "2026-12-04",
+ "segment": "FM, takarítás, vagyonvédelem",
+ "status": "figyelés",
+ "priority": "magas",
+ "summary": "100%-ban magyar FM-csoport. Csoportszinten – Future FM Zrt. és Airport Facility Management Kft. együtt, nem konszolidált – a bevétel 15,5 → 16,8 → 16,8 Mrd Ft (2023–2025), az adózott eredmény 2025-ben 782 M Ft, a létszám 113 fő (a Zrt. alvállalkozókkal dolgozik). A repülőtéri ág a Budapest Airport és a Future Airport Holding közös cége. Igazgatóság: Klucsik Zoltán, Borné Takács Katalin, dr. Jerebákné Surányi Zita; kulcsszemély Mikó Zoltán Pál. 2026-ban kisebbségi tulajdonos lett a Sziget Zrt.-ben.",
+ "basics": {
+  "fullName": "Future FM Létesítménygazdálkodási Zrt.",
+  "shortName": "Future FM Zrt.",
+  "regNo": "01-10-045958",
+  "taxNo": "11942548-2-42",
+  "seat": "1148 Budapest, Fogarasi út 5. 1. em. 1.",
+  "activity": "Egyéb üzleti támogató szolgáltatás",
+  "founded": "1999. 12. 09.",
+  "capital": "nem ismert",
+  "formerNames": [],
+  "rating": "A-- (CompanyWall, 2026)",
+  "src": [
+   "s1",
+   "s8"
+  ]
+ },
+ "group": {
+  "ownerChain": [
+   {
+    "name": "Magyar magánszemélyek (név szerint nincs ellenőrizve)",
+    "role": "100% magyar tulajdon a cég közlése szerint",
+    "src": "s2"
+   }
+  ],
+  "related": [
+   {
+    "name": "Airport Facility Management Kft.",
+    "regNo": "01-09-911822",
+    "seat": "1185 Budapest, BUD Nemzetközi Repülőtér",
+    "status": "Tulajdonosok: Budapest Airport Zrt. és Future Airport Holding Kft.",
+    "detail": "Bevétel 4,02 → 4,89 → 5,40 Mrd Ft (2023–2025), adózott eredmény 2025: 160 M Ft, 107 fő. Ügyvezetők: Kuti Zsolt, Mikó Zoltán Pál.",
+    "src": "s8"
+   },
+   {
+    "name": "Future Airport Holding Kft.",
+    "regNo": "01-09-350067",
+    "seat": "1148 Budapest, Fogarasi út 5.",
+    "status": "Tulajdonos: Future FM Zrt.",
+    "detail": "Holding; osztalékbevétel 2025: 150 M Ft. Ügyvezetők: Mikó Zoltán Pál, Borné Takács Katalin.",
+    "src": "s9"
+   }
+  ],
+  "facts": [
+   {
+    "label": "Sziget-részesedés",
+    "value": "2026-ban kisebbségi tulajdonos lett a Sziget Kulturális Menedzser Iroda Zrt.-ben",
+    "src": "s5"
+   }
+  ],
+  "note": ""
+ },
+ "financials": {
+  "unit": "M Ft",
+  "years": [
+   {
+    "year": 2021,
+    "basis": "–",
+    "revenue": null,
+    "netProfit": null,
+    "ebitda": null,
+    "equity": null,
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": null
+   },
+   {
+    "year": 2022,
+    "basis": "–",
+    "revenue": null,
+    "netProfit": null,
+    "ebitda": null,
+    "equity": null,
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": null
+   },
+   {
+    "year": 2023,
+    "basis": "csoport: magyar üzemeltető tagok egyszerű összege (nem konszolidált)",
+    "revenue": {
+     "v": 15465,
+     "src": [
+      "s1",
+      "s8"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: Future FM Zrt, 11,44 Mrd, Airport Facility Management Kft, 4,02 Mrd"
+    },
+    "netProfit": {
+     "v": 351,
+     "src": [
+      "s1",
+      "s8"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: Future FM Zrt, 0,15 Mrd, Airport Facility Management Kft, 0,20 Mrd"
+    },
+    "ebitda": null,
+    "equity": {
+     "v": 1020,
+     "src": [
+      "s1",
+      "s8"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: Future FM Zrt, 0,56 Mrd, Airport Facility Management Kft, 0,46 Mrd"
+    },
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": {
+     "v": 106,
+     "src": [
+      "s1",
+      "s8"
+     ],
+     "check": "egy forrás"
+    }
+   },
+   {
+    "year": 2024,
+    "basis": "csoport: magyar üzemeltető tagok egyszerű összege (nem konszolidált)",
+    "revenue": {
+     "v": 16818,
+     "src": [
+      "s1",
+      "s8"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: Future FM Zrt, 11,92 Mrd, Airport Facility Management Kft, 4,89 Mrd"
+    },
+    "netProfit": {
+     "v": 925,
+     "src": [
+      "s1",
+      "s8"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: Future FM Zrt, 0,78 Mrd, Airport Facility Management Kft, 0,15 Mrd"
+    },
+    "ebitda": null,
+    "equity": {
+     "v": 1345,
+     "src": [
+      "s1",
+      "s8"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: Future FM Zrt, 1,13 Mrd, Airport Facility Management Kft, 0,21 Mrd"
+    },
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": {
+     "v": 106,
+     "src": [
+      "s1",
+      "s8"
+     ],
+     "check": "egy forrás"
+    }
+   },
+   {
+    "year": 2025,
+    "basis": "csoport: magyar üzemeltető tagok egyszerű összege (nem konszolidált)",
+    "revenue": {
+     "v": 16755,
+     "src": [
+      "s1",
+      "s8"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: Future FM Zrt, 11,36 Mrd, Airport Facility Management Kft, 5,40 Mrd"
+    },
+    "netProfit": {
+     "v": 782,
+     "src": [
+      "s1",
+      "s8"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: Future FM Zrt, 0,62 Mrd, Airport Facility Management Kft, 0,16 Mrd"
+    },
+    "ebitda": null,
+    "equity": {
+     "v": 1477,
+     "src": [
+      "s1",
+      "s8"
+     ],
+     "check": "egy forrás",
+     "note": "Összeg: Future FM Zrt, 1,26 Mrd, Airport Facility Management Kft, 0,22 Mrd"
+    },
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": {
+     "v": 113,
+     "src": [
+      "s1",
+      "s8"
+     ],
+     "check": "egy forrás"
+    }
+   }
+  ],
+  "extra2025": [
+   {
+    "label": "Airport Facility Management Kft. bevétele",
+    "value": "5 398 M Ft, 107 fő",
+    "src": "s8",
+    "year": 2025
+   },
+   {
+    "label": "Future FM Zrt. befektetett eszközei",
+    "value": "2 753 M Ft (részesedések)",
+    "src": "s8",
+    "year": 2025
+   }
+  ],
+  "gaps": "A 2023–2025-ös sorok csoportszintűek: Future FM Zrt., Airport Facility Management Kft. egyszerű összege (CompanyWall teljes bevétel), nem konszolidált. Az Airport Facility Management Kft. a Budapest Airport és a Future Airport Holding közös cége (arány nem ismert), ezért 100%-kal szerepel. Ha a Future FM Zrt. alvállalkozója, az kettős számolást okoz. Az egyes cégek számai a Cégcsoport részben."
+ },
+ "people": [
+  {
+   "name": "Borné Takács Katalin",
+   "role": "Vezető (D&B)",
+   "note": "",
+   "src": "s6"
+  },
+  {
+   "name": "Klucsik Zoltán",
+   "role": "Igazgatósági tag",
+   "note": "",
+   "src": "s8"
+  },
+  {
+   "name": "Dr. Jerebákné Surányi Zita",
+   "role": "Igazgatósági tag",
+   "note": "",
+   "src": "s8"
+  },
+  {
+   "name": "Mikó Zoltán Pál",
+   "role": "Ügyvezető (Airport FM, Future Airport Holding); korábban vezérigazgató",
+   "note": "",
+   "src": [
+    "s8",
+    "s2"
+   ]
+  }
+ ],
+ "contact": {
+  "phone": "nem ismert",
+  "email": "nem ismert",
+  "web": "http://www.future-fm.hu",
+  "career": "http://www.future-fm.hu",
+  "linkedin": "",
+  "src": "s1"
+ },
+ "sites": [],
+ "sitesSrc": "s1",
+ "references": [
+  {
+   "client": "Budapest Airport",
+   "scope": "Földi kiszolgálási létesítmények műszaki üzemeltetése (2015-től)",
+   "basis": "BÉT50-cikk",
+   "src": "s7"
+  }
+ ],
+ "industries": "",
+ "services": [
+  "Takarítás",
+  "Kertészet",
+  "Vagyonvédelem",
+  "Catering",
+  "Dokumentumkezelés",
+  "Flottakezelés",
+  "Műszaki üzemeltetés"
+ ],
+ "certifications": [],
+ "jobs": {
+  "checked": "",
+  "totalPortal": 0,
+  "totalProfession": 0,
+  "src": [],
+  "items": [],
+  "otherSummary": "Az állások ennél a cégnél még nincsenek ellenőrizve. A következő frissítéskor pótolandó."
+ },
+ "news": [],
+ "state": {
+  "summary": "Közvetett állami/infrastruktúra-kitettség: a repülőtéri ág a Budapest Airport közös vállalata (a BA 2024 óta többségében állami tulajdonú – ez itt nincs ellenőrizve).",
+  "publicShare": {
+   "value": "Nem ismert.",
+   "src": "s1",
+   "check": "egy forrás"
+  },
+  "procurements": [],
+  "subsidies": [],
+  "financing": []
+ },
+ "political": {
+  "summary": "Dokumentált politikai kapcsolat nem található. A Sziget-részesedés üzleti tény.",
+  "items": [],
+  "proceedings": [],
+  "policy": []
+ },
+ "risk": {
+  "rating": {
+   "value": "Nem ismert.",
+   "src": []
+  },
+  "scores": [
+   {
+    "dim": "Állami bevételfüggés",
+    "score": 3,
+    "why": "Jelentős repülőtéri bevétel a Budapest Airporttal közös cégen keresztül."
+   },
+   {
+    "dim": "Politikai kitettség",
+    "score": 1,
+    "why": "Nincs utaló jel."
+   },
+   {
+    "dim": "Kormányzati intézkedések, szerződéses kockázat",
+    "score": 1,
+    "why": "Nincs adat."
+   },
+   {
+    "dim": "Pénzügyi stabilitás, likviditás",
+    "score": 2,
+    "why": "Nyereséges, tőke 1,26 Mrd Ft; a 6 fős Zrt. alvállalkozói modellje kockázatos lehet."
+   },
+   {
+    "dim": "Tulajdonosi stabilitás",
+    "score": 2,
+    "why": "Stabil magyar családi/alapítói tulajdon."
+   },
+   {
+    "dim": "Ügyfél- és ágazati koncentráció",
+    "score": 3,
+    "why": "Repülőtéri koncentráció."
+   }
+  ],
+  "overall": "Közepes méretű magyar FM-csoport, kevés nyilvános adattal.",
+  "forJobSeeker": "Repülőtéri műszaki üzemeltetés + soft FM: a csoportszintű vezetői szerep illhet. A csoport cégei a CompanyWall-belépés után összesítendők.",
+  "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+ },
+ "checks": [
+  {
+   "item": "Csoportszerkezet",
+   "result": "egy forrás",
+   "detail": "Az Airport Facility Management Kft. kapcsolódása a future-fm domainből látszik (companydata.com), nincs cégjegyzékből ellenőrizve."
+  },
+  {
+   "item": "Pénzügyek 2023–2025, tulajdonos, vezetők",
+   "result": "egy forrás",
+   "detail": "CompanyWall (bejelentkezett lekérés, 2026-12-04)."
+  },
+  {
+   "item": "Csoportszintű számok",
+   "result": "egy forrás",
+   "detail": "Saját összeadás a CompanyWall cégenkénti adataiból (Future FM Zrt., Airport Facility Management Kft.). Nem konszolidált."
+  }
+ ],
+ "myNotes": "",
+ "sources": {
+  "s1": {
+   "title": "EMIS – Future FM Zrt.",
+   "url": "https://www.emis.cn/php/company-profile/HU/Future_FM_Zrt_en_2420175.html"
+  },
+  "s2": {
+   "title": "Diplomacy & Trade: Future FM, the Solution Provider (2023)",
+   "url": "https://dteurope.com/?p=59698"
+  },
+  "s5": {
+   "title": "HVG: megint milliárdokat bukott a Sziget mögött álló cég (2026)",
+   "url": "https://hvg.hu/kkv/20260528_sziget-fesztival-gerendai-karoly-ceges-beszamolo"
+  },
+  "s6": {
+   "title": "D&B – Future FM Zrt.",
+   "url": "https://www.dnb.com/business-directory/company-profiles.future_fm_létesítménygazdálkodási_zártkörűen_működő_részvénytársaság.52d86cc950a47e9d548f01f085feedcc.html"
+  },
+  "s7": {
+   "title": "BÉT50: A clean business – Future FM (2017)",
+   "url": "https://bet.hu/Kibocsatok/bet50/2017/BET50-vallalatok-2017/Tiszta-uzlet-Future-FM-Zrt/$acpid0x114030x13?lang=en"
+  },
+  "s8": {
+   "title": "CompanyWall – Airport Facility Management Kft.",
+   "url": "https://www.companywall.hu/v%C3%A1llalat/airport-facility-management-kft/MM9atdHY"
+  },
+  "s9": {
+   "title": "CompanyWall – Future Airport Holding Kft.",
+   "url": "https://www.companywall.hu/v%C3%A1llalat/future-airport-holding-kft/MMFDKoXq"
+  },
+  "s10": {
+   "title": "Portfolio – Új vezető a Future FM élén",
+   "url": "https://www.portfolio.hu/ingatlan?page=57"
+  }
+ },
+ "forJob": "11 Mrd Ft-os csoport, kis menedzsmenttel és repülőtéri műszaki üzemeltetéssel – műszaki/operatív igazgatói szerep illhet. Mikó Zoltán Pál a kulcsszemély.",
+ "goodToKnow": [
+  {
+   "date": "2026-01-01",
+   "kind": "hír",
+   "text": "Január 1-től Borné Takács Kata a vezérigazgató, Mikó Zoltánt váltotta.",
+   "check": "egy forrás",
+   "src": [
+    "s10"
+   ]
+  }
+ ]
+}

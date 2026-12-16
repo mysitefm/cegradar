@@ -1,0 +1,674 @@
+{
+  "id": "prizma",
+  "name": "Prizma Csoport (PRIZMA FM Zrt.)",
+  "updated": "2026-12-04",
+  "segment": "FM, takarítás, közétkeztetés",
+  "status": "figyelés",
+  "priority": "közepes",
+  "summary": "Magyar FM-csoport. A korábbi PQS és Junior Zrt. tartozik bele, holdingja a PRIZMA FM Zrt. Műszaki üzemeltetés, takarítás, közétkeztetés, vagyonvédelem, építés. Állami kórházi munkája a múlté: az állami kórházak üzemeltetését 2023 óta központilag a B+N végzi. 2025-ben a 10 leány bevétele együtt 28,2 Mrd Ft volt (nem konszolidált, csoporton belüli tételekkel), adózott eredménye 2,5 Mrd Ft. A bejelentett létszám kb. 1 070 fő, a cég 1 500 főt kommunikál. Minden tag nyereséges, kivéve a BBM Zrt.-t.",
+  "basics": {
+    "fullName": "PRIZMA FM Zrt. (holding) és leányvállalatai",
+    "shortName": "Prizma Csoport",
+    "regNo": "01-10-046748 (holding)",
+    "taxNo": "22920872-2-41 (holding)",
+    "seat": "1134 Budapest, Róbert Károly körút 76–78.",
+    "activity": "Létesítményüzemeltetés, közétkeztetés",
+    "founded": "holding: 2010. 08. 24.; Junior: 1994",
+    "capital": "nem ismert",
+    "formerNames": [
+      "PQS",
+      "Junior Zrt."
+    ],
+    "rating": "AA−− (holding, CompanyWall 2026)",
+    "src": [
+      "s1",
+      "s11"
+    ]
+  },
+  "group": {
+    "ownerChain": [
+      {
+        "name": "PRIZMA FM Befektetési Zrt. (01-10-046748, adószám 22920872-2-41)",
+        "role": "Holding (TEÁOR 6421), 2010. Igazgatóság: Laczikó Péter (elnök), Boros Attila, Szabó Attila István. A holding részvényesei nyilvánosan nem láthatók.",
+        "src": "s11"
+      }
+    ],
+    "related": [
+      {
+        "name": "Prizma-Junior Zrt.",
+        "regNo": "01-10-143249",
+        "seat": "1202 Budapest, Lázár u. 5.",
+        "status": "Tulajdonos: nem látható (Zrt.)",
+        "detail": "2025: bevétel 9 869 M Ft  adózott eredmény 911 M Ft  335 fő (2023: 8 791 M Ft  434 fő). Adószám 10929764-2-43.",
+        "src": "s12"
+      },
+      {
+        "name": "Prizma FM Services Kft.",
+        "regNo": "01-09-444085",
+        "seat": "1202 Budapest, Lázár u. 5.",
+        "status": "Tulajdonos: PRIZMA FM Zrt.",
+        "detail": "2025: bevétel 6 054 M Ft  adózott eredmény 414 M Ft  3 fő (2023: 5 218 M Ft  2 fő). Adószám 11457688-2-43.",
+        "src": "s13"
+      },
+      {
+        "name": "Prizma Food Kft.",
+        "regNo": "01-09-446253",
+        "seat": "1202 Budapest, Lázár u. 5.",
+        "status": "Tulajdonos: PRIZMA FM Zrt.",
+        "detail": "2025: bevétel 4 583 M Ft  adózott eredmény 355 M Ft  225 fő (2023: 3 344 M Ft  133 fő). Adószám 25447936-2-43.",
+        "src": "s14"
+      },
+      {
+        "name": "Prizma Cleaning Kft.",
+        "regNo": "01-09-445908",
+        "seat": "1202 Budapest, Lázár u. 5.",
+        "status": "Tulajdonos: PRIZMA FM Zrt.",
+        "detail": "2025: bevétel 1 790 M Ft  adózott eredmény 119 M Ft  196 fő (2023: 1 511 M Ft  246 fő). Adószám 25734825-2-43.",
+        "src": "s15"
+      },
+      {
+        "name": "Prizma Build Zrt.",
+        "regNo": "01-10-045340",
+        "seat": "",
+        "status": "Tulajdonos: nem látható (Zrt.)",
+        "detail": "2025: bevétel 1 464 M Ft  adózott eredmény 504 M Ft  3 fő (2023: 442 M Ft  3 fő). Adószám 13613059-2-41.",
+        "src": "s16"
+      },
+      {
+        "name": "Prizma Operate Kft.",
+        "regNo": "01-09-445598",
+        "seat": "1202 Budapest, Lázár u. 5.",
+        "status": "Tulajdonos: PRIZMA FM Zrt.",
+        "detail": "2025: bevétel 1 349 M Ft  adózott eredmény 77 M Ft  120 fő (2023: 912 M Ft  98 fő). Adószám 14432323-2-43.",
+        "src": "s17"
+      },
+      {
+        "name": "Prizma Work Kft.",
+        "regNo": "01-09-445793",
+        "seat": "1202 Budapest, Lázár u. 5.",
+        "status": "Tulajdonos: PRIZMA FM Zrt.",
+        "detail": "2025: bevétel 1 315 M Ft  adózott eredmény 137 M Ft  70 fő (2023: 851 M Ft  59 fő). Adószám 13742887-2-43.",
+        "src": "s18"
+      },
+      {
+        "name": "BBM Zrt.",
+        "regNo": "01-10-044755",
+        "seat": "1202 Budapest, Lázár u. 5.",
+        "status": "Tulajdonos: nem látható (Zrt.), székhelye a csoportközpontban",
+        "detail": "2025: bevétel 682 M Ft  adózott eredmény -100 M Ft  47 fő (2023: 931 M Ft  84 fő). Adószám 12839023-2-43.",
+        "src": "s19"
+      },
+      {
+        "name": "Prizma Security Kft.",
+        "regNo": "01-09-445689",
+        "seat": "1202 Budapest, Lázár u. 5.",
+        "status": "Tulajdonos: Prizma Build Zrt.",
+        "detail": "2025: bevétel 599 M Ft  adózott eredmény 33 M Ft  61 fő (2023: 188 M Ft  14 fő). Adószám 12772771-2-43.",
+        "src": "s20"
+      },
+      {
+        "name": "Prizma Flottakezelő Kft.",
+        "regNo": "01-09-445623",
+        "seat": "1202 Budapest, Lázár u. 5.",
+        "status": "Tulajdonos: PRIZMA FM Zrt.",
+        "detail": "2025: bevétel 480 M Ft  adózott eredmény 38 M Ft  3 fő (2023: 285 M Ft  2 fő). Adószám 24215215-2-43.",
+        "src": "s21"
+      }
+    ],
+    "facts": [
+      {
+        "label": "Csoport létszáma (cégközlés)",
+        "value": "kb. 1 500 fő",
+        "src": "s1"
+      },
+      {
+        "label": "Bejelentett átlaglétszám, 11 cég összesen",
+        "value": "2023: 2 081 fő → 2024: 1 182 fő → 2025: 1 069 fő",
+        "src": [
+          "s11",
+          "s12",
+          "s13",
+          "s14",
+          "s15",
+          "s16",
+          "s17",
+          "s18",
+          "s19",
+          "s20",
+          "s21"
+        ]
+      },
+      {
+        "label": "2024-es átszervezés",
+        "value": "2023-ban a holding maga 18,2 Mrd Ft bevételt és 1 006 főt jelentett, 2024-től már csak 6 főt. A tevékenység a leányokba került.",
+        "src": "s11"
+      }
+    ],
+    "note": "Nincs konszolidált beszámoló. A Prizma FM Services Kft. 3 fővel 6 Mrd Ft bevételt ér el, ami arra utal, hogy a szerződéseket ez a cég köti, a munkát pedig a többi leány végzi. Ezért a leányok bevételének összege a csoporton belüli számlázást is tartalmazza."
+  },
+  "financials": {
+    "unit": "M Ft",
+    "years": [
+      {
+        "year": 2021,
+        "basis": "–",
+        "revenue": null,
+        "netProfit": null,
+        "ebitda": null,
+        "equity": null,
+        "totalAssets": null,
+        "fixedAssets": null,
+        "headcount": null
+      },
+      {
+        "year": 2022,
+        "basis": "–",
+        "revenue": null,
+        "netProfit": null,
+        "ebitda": null,
+        "equity": null,
+        "totalAssets": null,
+        "fixedAssets": null,
+        "headcount": null
+      },
+      {
+        "year": 2023,
+        "basis": "leányok összege; a holding 2023-ban még maga is 18,2 Mrd Ft-ot és 1 006 főt működtetett, ezért 2024-gyel nem összevethető",
+        "revenue": {
+          "v": 22473,
+          "src": [
+            "s11",
+            "s12",
+            "s13",
+            "s14",
+            "s15",
+            "s16",
+            "s17",
+            "s18",
+            "s19",
+            "s20",
+            "s21"
+          ],
+          "check": "egy forrás",
+          "note": "10 leány „teljes bevétel” összege a holding nélkül. Csoporton belüli tételeket is tartalmaz, a valós csoport-árbevétel ennél kisebb."
+        },
+        "netProfit": {
+          "v": 1208,
+          "src": [
+            "s11",
+            "s12",
+            "s13",
+            "s14",
+            "s15",
+            "s16",
+            "s17",
+            "s18",
+            "s19",
+            "s20",
+            "s21"
+          ],
+          "check": "egy forrás",
+          "note": "Leányok összege, a holding osztalékbevétele nélkül."
+        },
+        "ebitda": null,
+        "equity": null,
+        "totalAssets": null,
+        "fixedAssets": null,
+        "headcount": {
+          "v": 2081,
+          "src": [
+            "s11",
+            "s12",
+            "s13",
+            "s14",
+            "s15",
+            "s16",
+            "s17",
+            "s18",
+            "s19",
+            "s20",
+            "s21"
+          ],
+          "check": "egy forrás",
+          "note": "11 cég bejelentett átlaglétszáma a holdinggal együtt."
+        }
+      },
+      {
+        "year": 2024,
+        "basis": "csoport, leányok egyszerű összege (nem konszolidált)",
+        "revenue": {
+          "v": 27799,
+          "src": [
+            "s11",
+            "s12",
+            "s13",
+            "s14",
+            "s15",
+            "s16",
+            "s17",
+            "s18",
+            "s19",
+            "s20",
+            "s21"
+          ],
+          "check": "egy forrás",
+          "note": "10 leány „teljes bevétel” összege a holding nélkül. Csoporton belüli tételeket is tartalmaz, a valós csoport-árbevétel ennél kisebb."
+        },
+        "netProfit": {
+          "v": 1908,
+          "src": [
+            "s11",
+            "s12",
+            "s13",
+            "s14",
+            "s15",
+            "s16",
+            "s17",
+            "s18",
+            "s19",
+            "s20",
+            "s21"
+          ],
+          "check": "egy forrás",
+          "note": "Leányok összege, a holding osztalékbevétele nélkül."
+        },
+        "ebitda": null,
+        "equity": null,
+        "totalAssets": null,
+        "fixedAssets": null,
+        "headcount": {
+          "v": 1182,
+          "src": [
+            "s11",
+            "s12",
+            "s13",
+            "s14",
+            "s15",
+            "s16",
+            "s17",
+            "s18",
+            "s19",
+            "s20",
+            "s21"
+          ],
+          "check": "egy forrás",
+          "note": "11 cég bejelentett átlaglétszáma a holdinggal együtt."
+        }
+      },
+      {
+        "year": 2025,
+        "basis": "csoport, leányok egyszerű összege (nem konszolidált)",
+        "revenue": {
+          "v": 28185,
+          "src": [
+            "s11",
+            "s12",
+            "s13",
+            "s14",
+            "s15",
+            "s16",
+            "s17",
+            "s18",
+            "s19",
+            "s20",
+            "s21"
+          ],
+          "check": "egy forrás",
+          "note": "10 leány „teljes bevétel” összege a holding nélkül. Csoporton belüli tételeket is tartalmaz, a valós csoport-árbevétel ennél kisebb."
+        },
+        "netProfit": {
+          "v": 2487,
+          "src": [
+            "s11",
+            "s12",
+            "s13",
+            "s14",
+            "s15",
+            "s16",
+            "s17",
+            "s18",
+            "s19",
+            "s20",
+            "s21"
+          ],
+          "check": "egy forrás",
+          "note": "Leányok összege, a holding osztalékbevétele nélkül."
+        },
+        "ebitda": null,
+        "equity": null,
+        "totalAssets": null,
+        "fixedAssets": null,
+        "headcount": {
+          "v": 1069,
+          "src": [
+            "s11",
+            "s12",
+            "s13",
+            "s14",
+            "s15",
+            "s16",
+            "s17",
+            "s18",
+            "s19",
+            "s20",
+            "s21"
+          ],
+          "check": "egy forrás",
+          "note": "11 cég bejelentett átlaglétszáma a holdinggal együtt."
+        }
+      }
+    ],
+    "extra2025": [
+      {
+        "label": "Holding (PRIZMA FM Zrt.) bevétele / adózott eredménye",
+        "value": "2 721 / 2 033 M Ft (főleg leányoktól kapott osztalék és díj)",
+        "src": "s11",
+        "year": 2025
+      },
+      {
+        "label": "Holding saját tőkéje",
+        "value": "5 800 M Ft",
+        "src": "s11",
+        "year": 2025
+      },
+      {
+        "label": "Legnagyobb leány: Prizma-Junior Zrt. (közétkeztetés)",
+        "value": "9 869 M Ft, 335 fő",
+        "src": "s12",
+        "year": 2025
+      },
+      {
+        "label": "Veszteséges tag: BBM Zrt. (takarítás)",
+        "value": "−100 M Ft (2024: −86 M Ft), 47 fő",
+        "src": "s19",
+        "year": 2025
+      },
+      {
+        "label": "Hitelminősítés (CompanyWall)",
+        "value": "holding AA−−, Food és Operate AA−, Junior A+",
+        "src": [
+          "s11",
+          "s14",
+          "s17",
+          "s12"
+        ],
+        "year": 2026
+      }
+    ],
+    "gaps": "Nincs konszolidált beszámoló. A 2023–2025-ös sorok a 10 leány bevételének egyszerű összegei, csoporton belüli számlázással. EBITDA és mérlegfőösszeg csoportszinten nem képezhető. 2021–2022 nincs lekérve."
+  },
+  "people": [
+    {
+      "name": "Laczikó Péter",
+      "role": "Az igazgatóság elnöke (holding); vezető a legtöbb leányban",
+      "note": "",
+      "src": "s11"
+    },
+    {
+      "name": "Boros Attila",
+      "role": "Igazgatósági tag (holding), ügyvezető (Food)",
+      "note": "",
+      "src": [
+        "s11",
+        "s14"
+      ]
+    },
+    {
+      "name": "Szabó Attila István",
+      "role": "Igazgatósági tag (holding), ügyvezető (Operate)",
+      "note": "",
+      "src": [
+        "s11",
+        "s17"
+      ]
+    },
+    {
+      "name": "Szűcs Tibor László",
+      "role": "Ügyvezető, Prizma Operate Kft. (műszaki üzemeltetés)",
+      "note": "",
+      "src": "s17"
+    },
+    {
+      "name": "Máté Péter",
+      "role": "Ügyvezető, Prizma Security Kft.",
+      "note": "",
+      "src": "s9"
+    }
+  ],
+  "contact": {
+    "phone": "+36 1 371 1720",
+    "email": "info@prizma.hu",
+    "web": "https://prizma.hu/",
+    "career": "https://prizma.hu/",
+    "linkedin": "https://www.linkedin.com/search/results/companies/?keywords=Prizma",
+    "src": "s1"
+  },
+  "sites": [
+    {
+      "city": "Budapest",
+      "address": "Róbert Károly körút 76–78. (központ)"
+    },
+    {
+      "city": "Budapest",
+      "address": "Lázár utca 5."
+    },
+    {
+      "city": "Péteri",
+      "address": "Bereki utca 30."
+    }
+  ],
+  "sitesSrc": "s1",
+  "references": [
+    {
+      "client": "Kórházak (múltbeli)",
+      "scope": "Kórházhigiénés kontrolling projekt Széchenyi 2020-támogatással – a honlapon szereplő, korábbi referencia",
+      "basis": "cég honlapja (régi)",
+      "src": "s1"
+    },
+    {
+      "client": "Tömegközlekedés",
+      "scope": "Metrókocsik takarítása",
+      "basis": "cég közlése",
+      "src": "s1"
+    },
+    {
+      "client": "Önkormányzatok",
+      "scope": "Szociális és oktatási közétkeztetés",
+      "basis": "közbeszerzési eredmények",
+      "src": "s8"
+    }
+  ],
+  "industries": "Iroda, közlekedés, önkormányzati közétkeztetés (korábban egészségügy)",
+  "services": [
+    "Műszaki üzemeltetés",
+    "Takarítás",
+    "Közétkeztetés és munkahelyi étkeztetés",
+    "Vagyonvédelem",
+    "Kertészet",
+    "Fit-out és felújítás",
+    "Flottakezelés"
+  ],
+  "certifications": [],
+  "jobs": {
+    "checked": "",
+    "totalPortal": 0,
+    "totalProfession": 0,
+    "src": [],
+    "items": [],
+    "otherSummary": "Az állások ennél a cégnél még nincsenek ellenőrizve. A következő frissítéskor pótolandó."
+  },
+  "news": [],
+  "state": {
+    "summary": "Jelenlegi állami megrendelő nem azonosítható. Az állami kórházak üzemeltetését 2023 óta központosították, és a B+N nyerte el mindhárom tendert (81 kórház), így a Prizma kórházi referenciája a múlté. Önkormányzati megbízásai (közétkeztetés, kerületi egészségügyi szolgálat, tömegközlekedés) nem számítanak államinak.",
+    "publicShare": {
+      "value": "Jelenlegi állami ügyfél nem azonosított.",
+      "src": [
+        "s22"
+      ],
+      "check": "egy forrás"
+    },
+    "procurements": [],
+    "subsidies": [
+      {
+        "title": "Kórházhigiénés kontrolling projekt Széchenyi 2020-támogatással (korábbi)",
+        "amount": "nem közölt",
+        "date": "2020 előtt (nincs pontos dátum)",
+        "src": "s1",
+        "check": "egy forrás"
+      }
+    ],
+    "financing": []
+  },
+  "political": {
+    "summary": "Politikai kapcsolatra utaló forrás nem található. A tulajdonosok nem azonosíthatók a meglévő eszközökkel, ezért ez a rész hiányos.",
+    "items": [],
+    "proceedings": [],
+    "policy": []
+  },
+  "risk": {
+    "rating": {
+      "value": "Prizma-Junior Zrt.: A+ (CompanyWall, 2026).",
+      "src": [
+        "s3"
+      ]
+    },
+    "scores": [
+      {
+        "dim": "Állami bevételfüggés",
+        "score": 1,
+        "why": "Jelenlegi állami megrendelő nem azonosított; a kórházi munka a központosítás (B+N) óta a múlté."
+      },
+      {
+        "dim": "Politikai kitettség",
+        "score": 2,
+        "why": "Kapcsolat nem található, de a tulajdonos nincs azonosítva."
+      },
+      {
+        "dim": "Kormányzati intézkedések, szerződéses kockázat",
+        "score": 2,
+        "why": "Közvetlenül nem érintett; közvetve a kórházi üzemeltetés 2027-es újratenderezése lehetőség lehet."
+      },
+      {
+        "dim": "Pénzügyi stabilitás, likviditás",
+        "score": 2,
+        "why": "Nyereséges csoport (2025: 2,5 Mrd Ft a leányoknál, holding saját tőke 5,8 Mrd Ft), jó minősítések. Átláthatósági hiány: nincs konszolidált beszámoló."
+      },
+      {
+        "dim": "Tulajdonosi stabilitás",
+        "score": 3,
+        "why": "A holding mögötti részvényesek nyilvánosan nem láthatók. A vezetés stabil (ugyanaz a 3 fő minden cégben)."
+      },
+      {
+        "dim": "Ügyfél- és ágazati koncentráció",
+        "score": 2,
+        "why": "Széles szolgáltatási kör."
+      }
+    ],
+    "overall": "Közepes kockázat. Ingyen kevés az adat, a tulajdonosi kört érdemes lekérni.",
+    "forJobSeeker": "1 500 fős integrált csoport, erős közétkeztetési lábbal. Az FM- és a takarítási ág az erősségeidhez illik. A kórházi tenderek (2027) itt lehetőséget is jelenthetnek.",
+    "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+  },
+  "checks": [
+    {
+      "item": "Csoportösszetétel",
+      "result": "ellenőrzött",
+      "detail": "A prizma.hu (PQS + Junior egy márka alatt) és az EMIS-leányprofilok egyeznek."
+    },
+    {
+      "item": "Leánycégek pénzügyi adatai (11 cég, 2023–2025)",
+      "result": "egy forrás",
+      "detail": "CompanyWall, a böngésződből olvasva. 2 tétel független forrásban is egyezik: Security (Nemzeti Cégtár) és Flottakezelő (OPTEN, nettó 392,8 M Ft, a CompanyWall teljes bevétele 480 M Ft)."
+    },
+    {
+      "item": "Google AI 25,8 Mrd Ft-os összege",
+      "result": "ellentmondó",
+      "detail": "Nettó árbevételt adott össze, de kimaradt belőle a Prizma Cleaning (1,79 Mrd Ft, 196 fő) és a Prizma Build (1,46 Mrd Ft). A holding saját árbevételét viszont tartalmazta. Az én összegem: 28,2 Mrd Ft teljes bevétel a holding nélkül. Egyik sem konszolidált."
+    },
+    {
+      "item": "Létszám (1 500 fő)",
+      "result": "ellentmondó",
+      "detail": "A bejelentett átlaglétszám 2025-ben kb. 1 070 fő, 2023-ban kb. 2 080 fő. A különbséget kölcsönzött vagy alvállalkozói munkaerő okozhatja, ez nincs ellenőrizve."
+    },
+    {
+      "item": "Tulajdonosok",
+      "result": "egy forrás",
+      "detail": "A leányok tulajdonosa a PRIZMA FM Zrt., a Security tulajdonosa a Prizma Build Zrt. A holding részvényesei nem láthatók."
+    },
+    {
+      "item": "Kórházi megbízások",
+      "result": "ellenőrzött",
+      "detail": "A felhasználó jelezte; a sajtó szerint 2023 óta a B+N üzemelteti mind a 81 állami kórházat. Egy 2025-ös kerületi (önkormányzati) egészségügyi takarítási tenderben a Prizma FM Services szerepel, de a nyertes nem azonosítható, és ez nem állami."
+    }
+  ],
+  "myNotes": "",
+  "sources": {
+    "s1": {
+      "title": "Prizma Csoport – honlap",
+      "url": "https://prizma.hu/"
+    },
+    "s3": {
+      "title": "CompanyWall – Prizma-Junior Zrt.",
+      "url": "https://www.companywall.hu/v%C3%A1llalat/prizma-junior-zrt/MMKkbkdY"
+    },
+    "s8": {
+      "title": "EU Publications Office – szociális közétkeztetés, nyertes: Prizma-Junior",
+      "url": "https://op.europa.eu/en/web/public-procurement/procurement-details/-/procurement/eb70f26d-ae10-451b-8da6-4d161583a022"
+    },
+    "s9": {
+      "title": "Nemzeti Cégtár – Prizma Security Kft.",
+      "url": "https://www.nemzeticegtar.hu/prizma-security-kft-c0709008379.html"
+    },
+    "s11": {
+      "title": "CompanyWall – PRIZMA FM Zrt. (holding)",
+      "url": "https://www.companywall.hu/v%C3%A1llalat/prizma-fm-zrt/MMKkaVYC"
+    },
+    "s12": {
+      "title": "CompanyWall – Prizma-Junior Zrt.",
+      "url": "https://www.companywall.hu/v%C3%A1llalat/prizma-junior-zrt/MMKkbkdY"
+    },
+    "s13": {
+      "title": "CompanyWall – Prizma FM Services Kft.",
+      "url": "https://www.companywall.hu/v%C3%A1llalat/prizma-fm-services-kft/MMKka6eR"
+    },
+    "s14": {
+      "title": "CompanyWall – Prizma Food Kft.",
+      "url": "https://www.companywall.hu/v%C3%A1llalat/prizma-food-kft/MMKkaZT0"
+    },
+    "s15": {
+      "title": "CompanyWall – Prizma Cleaning Kft.",
+      "url": "https://www.companywall.hu/v%C3%A1llalat/prizma-cleaning-kft/MMhNQDkR"
+    },
+    "s16": {
+      "title": "CompanyWall – Prizma Build Zrt.",
+      "url": "https://www.companywall.hu/v%C3%A1llalat/prizma-build-zrt/MMKkZwHC"
+    },
+    "s17": {
+      "title": "CompanyWall – Prizma Operate Kft.",
+      "url": "https://www.companywall.hu/v%C3%A1llalat/prizma-operate-kft/MMKkbKOY"
+    },
+    "s18": {
+      "title": "CompanyWall – Prizma Work Kft.",
+      "url": "https://www.companywall.hu/v%C3%A1llalat/prizma-work-kft/MMhndQkq"
+    },
+    "s19": {
+      "title": "CompanyWall – BBM Zrt.",
+      "url": "https://www.companywall.hu/v%C3%A1llalat/bbm-zrt/MMBHS4C0"
+    },
+    "s20": {
+      "title": "CompanyWall – Prizma Security Kft.",
+      "url": "https://www.companywall.hu/v%C3%A1llalat/prizma-security-kft/MMKkbRFR"
+    },
+    "s21": {
+      "title": "CompanyWall – Prizma Flottakezelő Kft.",
+      "url": "https://www.companywall.hu/v%C3%A1llalat/prizma-flottakezelo-kft/MMKkaLkY"
+    },
+    "s22": {
+      "title": "Telex: 400 milliárdot kapott a magyar kórházakat üzemeltető cég (2024. 11.)",
+      "url": "https://telex.hu/belfold/2024/11/26/korhaz-takaritas-400-milliard-forint"
+    },
+    "s23": {
+      "title": "EU Publications Office – Zuglói Egészségügyi Szolgálat takarítás (2025)",
+      "url": "https://op.europa.eu/en/web/public-procurement/procurement-details/-/procurement/e7639288-b3e5-4e0b-944c-e7b96188a2e4"
+    }
+  }
+}

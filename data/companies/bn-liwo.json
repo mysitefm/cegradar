@@ -1,0 +1,1020 @@
+{
+ "id": "bn-liwo",
+ "name": "LIWO FM Zrt. (B+N)",
+ "updated": "2026-12-04",
+ "segment": "Létesítményüzemeltetés / FM",
+ "status": "kizárt munkáltatóként, figyelés",
+ "priority": "közepes",
+ "summary": "A 2026 márciusáig B+N Referencia Zrt. néven működő magyar FM-csoport holdingja. A magyar működést 2025. október 1. óta a B+N Magyarország Kft. viszi, közel 16 000 fővel. A csoport 9 országban van jelen, kb. 30 000 fővel, 2025-ös konszolidált árbevétele 368,5 Mrd Ft. Fő ügyfelei állami intézmények, elsősorban a kórházak. 2026 őszén az állami kifizetések késése miatt likviditási gondjai lettek, a Scope B--ra minősítette le. A kormány új tendereket készít elő a kórházak üzemeltetésére.",
+ "basics": {
+  "fullName": "LIWO FM Zártkörűen Működő Részvénytársaság (korábban B + N Referencia Ipari, Kereskedelmi és Szolgáltató Zrt.)",
+  "shortName": "LIWO FM Zrt.",
+  "regNo": "01-10-143608",
+  "taxNo": "23480874-2-44",
+  "seat": "1133 Budapest, Váci út 116–118. (AGORA Tower 1, 15. em.)",
+  "activity": "Holding, létesítményüzemeltetés",
+  "founded": "1993 (B+N Bt.), Zrt. 2011",
+  "capital": "nem ismert",
+  "formerNames": [
+   "B+N Referencia Bt. (1993)",
+   "B+N Referencia Kft. (1997)",
+   "B + N Referencia Zrt. (2011, Tardona, 05-10-000479)",
+   "LIWO FM Zrt. (2026. 03. 01-től)"
+  ],
+  "rating": "Scope: B- (2026. 10. 20., felülvizsgálat alatt, korábban BB-)",
+  "src": [
+   "s1",
+   "s2",
+   "s3",
+   "s4"
+  ]
+ },
+ "group": {
+  "ownerChain": [
+   {
+    "name": "Singulium I., II. és III. magántőkealap",
+    "role": "Részvényesek",
+    "src": "s5"
+   },
+   {
+    "name": "LSHF Hungary Kft. (tulajdonosai: Kis-Szölgyémi Ferenc és Kis-Szölgyémi Johanna)",
+    "role": "Részvényes",
+    "src": [
+     "s5",
+     "s6"
+    ]
+   },
+   {
+    "name": "Kis-Szölgyémi Ferenc",
+    "role": "Végső tényleges tulajdonos, vezérigazgató",
+    "src": "s5"
+   }
+  ],
+  "related": [
+   {
+    "name": "B+N Magyarország Kft.",
+    "regNo": "",
+    "seat": "Budapest",
+    "status": "Leányvállalat, 2025. 10. 01-jén kiválással jött létre",
+    "detail": "Ez viszi a magyar operatív működést és az állami szerződéseket (kórházak takarítása, üzemeltetése), közel 16 000 fővel. 2026-ban az Airport Services Zrt. beolvad.",
+    "src": [
+     "s5",
+     "s7"
+    ]
+   },
+   {
+    "name": "RWi Textilservice Zrt.",
+    "regNo": "",
+    "seat": "",
+    "status": "Leányvállalat",
+    "detail": "Mosoda, bevételének jelentős része kórházaktól származik.",
+    "src": [
+     "s5",
+     "s8"
+    ]
+   },
+   {
+    "name": "Airport Services Zrt.",
+    "regNo": "",
+    "seat": "",
+    "status": "Leányvállalat (2023 óta 100%)",
+    "detail": "35%-os részesedés a magyar Menzies-csoportban, további 16%-ra opcióval.",
+    "src": "s5"
+   },
+   {
+    "name": "PFM Zrt., B+N Referencia Security Kft.",
+    "regNo": "",
+    "seat": "",
+    "status": "Leányvállalatok",
+    "detail": "A Security Kft. 2022–2024 között veszteséges volt, saját tőkéje negatív.",
+    "src": [
+     "s8",
+     "s9"
+    ]
+   },
+   {
+    "name": "Köberl Group (München)",
+    "regNo": "",
+    "seat": "Németország",
+    "status": "Leányvállalat, 2025. 02. 07. óta",
+    "detail": "Hét operatív cég, kb. 117 M EUR éves árbevétel, 600 fő. A vételárat magyar EXIM-hitel finanszírozta.",
+    "src": [
+     "s5",
+     "s10"
+    ]
+   },
+   {
+    "name": "Külföldi leányok",
+    "regNo": "",
+    "seat": "CZ, SK, RO, SI, PL (Inwemer), BG, IT (Sagad)",
+    "status": "Leányvállalatok",
+    "detail": "A csoport kb. 30 000 fővel 9 országban működik. 2025-ben a bevétel kb. harmada devizában keletkezett.",
+    "src": [
+     "s5",
+     "s8"
+    ]
+   },
+   {
+    "name": "Bükk Optimum Kft.",
+    "regNo": "",
+    "seat": "",
+    "status": "Társcég: Kis-Szölgyémi közvetlen tulajdona, nem a csoport része",
+    "detail": "Építményüzemeltetés. A tulajdonszerzést 12 napos késéssel jelentették be, a GVH 672 ezer Ft bírságot szabott ki (2026. 04.).",
+    "src": [
+     "s11",
+     "s12"
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "label": "Csoport árbevétele 2025 (konszolidált)",
+    "value": "368 507 M Ft (2024: 302 306 M Ft)",
+    "src": "s8"
+   },
+   {
+    "label": "Csoport létszáma",
+    "value": "kb. 30 000 fő, 9 ország",
+    "src": [
+     "s5",
+     "s13"
+    ]
+   },
+   {
+    "label": "Magyar operatív cég",
+    "value": "B+N Magyarország Kft., közel 16 000 fő, az ország három legnagyobb munkáltatója között",
+    "src": "s7"
+   },
+   {
+    "label": "Tulajdonos vagyona",
+    "value": "A 100 Leggazdagabb lista 48. helye, becsült vagyon 69,1 Mrd Ft",
+    "src": "s14"
+   }
+  ],
+  "note": "Az alapítás és az első évek adatai a cég saját közléséből származnak."
+ },
+ "financials": {
+  "unit": "M Ft",
+  "years": [
+   {
+    "year": 2021,
+    "basis": "–",
+    "revenue": null,
+    "netProfit": null,
+    "ebitda": null,
+    "equity": null,
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": null
+   },
+   {
+    "year": 2022,
+    "basis": "anyavállalat (egyedi IFRS)",
+    "revenue": {
+     "v": 127064,
+     "src": "s15",
+     "check": "ellenőrzött",
+     "note": "A hvg/Opten is 127 Mrd Ft-ot közöl."
+    },
+    "netProfit": {
+     "v": 10817,
+     "src": "s15",
+     "check": "egy forrás"
+    },
+    "ebitda": null,
+    "equity": null,
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": {
+     "v": 11566,
+     "src": "s16",
+     "check": "egy forrás"
+    }
+   },
+   {
+    "year": 2023,
+    "basis": "anyavállalat (egyedi IFRS)",
+    "revenue": {
+     "v": 111939,
+     "src": "s15",
+     "check": "egy forrás",
+     "note": "A BÉT50 2023-as cikke szerint a csoport árbevétele 180 Mrd Ft felett volt."
+    },
+    "netProfit": {
+     "v": 8581,
+     "src": "s15",
+     "check": "egy forrás"
+    },
+    "ebitda": null,
+    "equity": null,
+    "totalAssets": null,
+    "fixedAssets": null,
+    "headcount": {
+     "v": 16194,
+     "src": "s17",
+     "check": "egy forrás"
+    }
+   },
+   {
+    "year": 2024,
+    "basis": "konszolidált (IFRS)",
+    "revenue": {
+     "v": 302306,
+     "src": "s8",
+     "check": "egy forrás"
+    },
+    "netProfit": {
+     "v": 17381,
+     "src": "s8",
+     "check": "egy forrás"
+    },
+    "ebitda": {
+     "v": 32404,
+     "src": "s8",
+     "check": "egy forrás"
+    },
+    "equity": {
+     "v": 47935,
+     "src": "s8",
+     "check": "egy forrás"
+    },
+    "totalAssets": {
+     "v": 181553,
+     "src": "s8",
+     "check": "egy forrás",
+     "note": "Számított érték: kötelezettségek + saját tőke."
+    },
+    "fixedAssets": null,
+    "headcount": null
+   },
+   {
+    "year": 2025,
+    "basis": "konszolidált (IFRS)",
+    "revenue": {
+     "v": 368507,
+     "src": "s8",
+     "check": "egy forrás"
+    },
+    "netProfit": {
+     "v": 18248,
+     "src": "s8",
+     "check": "egy forrás"
+    },
+    "ebitda": {
+     "v": 32470,
+     "src": "s8",
+     "check": "ellenőrzött",
+     "note": "A vezetőségi jelentés szerint kb. 82 M EUR, ez egyezik."
+    },
+    "equity": {
+     "v": 61889,
+     "src": "s8",
+     "check": "egy forrás"
+    },
+    "totalAssets": {
+     "v": 259709,
+     "src": "s8",
+     "check": "egy forrás",
+     "note": "Számított érték: kötelezettségek + saját tőke."
+    },
+    "fixedAssets": null,
+    "headcount": {
+     "v": 30000,
+     "src": "s5",
+     "check": "ellenőrzött",
+     "note": "Kb. 30 000 fő a csoportban, ebből közel 16 000 Magyarországon."
+    }
+   }
+  ],
+  "extra2025": [
+   {
+    "label": "Nettó adósság",
+    "value": "42 204 M Ft (2024: 11 140 M Ft)",
+    "src": "s8",
+    "year": 2025
+   },
+   {
+    "label": "Nettó adósság / EBITDA",
+    "value": "1,3 (2024: 0,3)",
+    "src": "s8",
+    "year": 2025
+   },
+   {
+    "label": "Kibocsátott kötvények",
+    "value": "23,2 Mrd Ft (NKP), ebből az MNB több mint 16 Mrd Ft-ot vett meg",
+    "src": "s18",
+    "year": 2025
+   },
+   {
+    "label": "Üzemi eredmény",
+    "value": "21 540 M Ft (a jelentés egy másik táblája 25 386 M Ft-ot ír)",
+    "src": "s8",
+    "year": 2025
+   }
+  ],
+  "gaps": "Figyelem: a 2022–2023-as adat az anyavállalat egyedi beszámolója, a 2024–2025-ös a csoport konszolidált adata, ezért közvetlenül nem összevethetők. A konszolidált 2021–2023-as számok és a 2024–2025-ös egyedi számok az e-beszámolóból pótolhatók."
+ },
+ "people": [
+  {
+   "name": "Kis-Szölgyémi Ferenc",
+   "role": "Vezérigazgató, végső tényleges tulajdonos",
+   "note": "A LIWO FM Zrt. és az LSHF Hungary Kft. vezetője.",
+   "src": [
+    "s5",
+    "s6"
+   ]
+  },
+  {
+   "name": "Matskási István",
+   "role": "Vezérigazgató-helyettes (pénzügy), a Köberl-csoport ügyvezetője",
+   "note": "",
+   "src": [
+    "s10",
+    "s19"
+   ]
+  },
+  {
+   "name": "Nagy Norbert",
+   "role": "HR-igazgató, B+N Magyarország Kft. (2026 novemberétől)",
+   "note": "",
+   "src": "s7"
+  }
+ ],
+ "contact": {
+  "phone": "+36 30 670 8752",
+  "email": "liwofm@liwofm.com",
+  "web": "https://liwofm.com/",
+  "career": "https://www.profession.hu/allasok/1,0,0,b%2Bn%20magyarorsz%C3%A1g",
+  "linkedin": "https://www.linkedin.com/search/results/companies/?keywords=LIWO%20FM",
+  "src": [
+   "s5",
+   "s13"
+  ]
+ },
+ "sites": [
+  {
+   "city": "Budapest",
+   "address": "Váci út 116–118., AGORA Tower 1, 15. em. (központ)"
+  },
+  {
+   "city": "Veszprém",
+   "address": "Telephely, főként honvédelmi minisztériumi megbízások"
+  }
+ ],
+ "sitesSrc": "s8",
+ "references": [
+  {
+   "client": "Állami kórházak (KEF / OKFŐ)",
+   "scope": "Takarítás és fertőtlenítés (2020-tól, 300 Mrd Ft-os keret, 93 kórház, 372 telephely, 3,5 M m²; 2025-ben új, 300 Mrd Ft-os, 3 részes tender). Üzemeltetés: 400 Mrd Ft-os keret, 81 egészségügyi intézmény.",
+   "basis": "közbeszerzés, sajtó",
+   "src": [
+    "s20",
+    "s21",
+    "s22"
+   ]
+  },
+  {
+   "client": "MÁV, HÉV, Volánbusz",
+   "scope": "Vonatok, HÉV és buszok takarítása",
+   "basis": "sajtó",
+   "src": [
+    "s23",
+    "s24"
+   ]
+  },
+  {
+   "client": "Honvédelmi Minisztérium",
+   "scope": "Veszprémi telephely, főként HM-megbízások",
+   "basis": "cég jelentése",
+   "src": "s8"
+  },
+  {
+   "client": "KEF-épületek",
+   "scope": "Építés, karbantartás, felújítás, üzemeltetés, nettó 26 Mrd Ft-os keretig",
+   "basis": "sajtó (2020)",
+   "src": "s25"
+  },
+  {
+   "client": "Magánügyfelek",
+   "scope": "BMW-gyár, Bosch-gyárak, Santander, CCC, Dürer Kert, magyar pavilon az oszakai Expón, JTI (Románia), olasz miniszterelnöki hivatal (étkeztetés)",
+   "basis": "cég jelentése",
+   "src": "s5"
+  }
+ ],
+ "industries": "Elsősorban állami egészségügy és közlekedés, emellett ipar, iroda, repülőtér (Menzies), külföldi magánpiac",
+ "services": [
+  "Takarítás és higiénia",
+  "Műszaki üzemeltetés",
+  "Integrált FM",
+  "Vagyonvédelem",
+  "Kertészet",
+  "Fit-out és épületgépészet",
+  "Mosoda (RWi)",
+  "Repülőtéri szolgáltatások"
+ ],
+ "certifications": [
+  "A cég szerint a fő szakmai minősítésekkel rendelkezik (részletek nem nyilvánosak)"
+ ],
+ "jobs": {
+  "checked": "2026-12-04",
+  "totalPortal": 0,
+  "totalProfession": 34,
+  "src": [
+   "s26"
+  ],
+  "items": [
+   {
+    "title": "Projekt koordinátor",
+    "location": "Budapest X.",
+    "level": "középvezető",
+    "posted": "2026-11-30",
+    "url": "https://www.profession.hu/allas/projekt-koordinator-budapest-b-n-magyarorszag-kft-budapest-3061907",
+    "note": "Takarítási szolgáltatás irányítása, szerződéses kötelezettségek"
+   },
+   {
+    "title": "Projekt koordinátor",
+    "location": "Békéscsaba",
+    "level": "középvezető",
+    "posted": "2026-11-12",
+    "url": "https://www.profession.hu/allas/projekt-koordinator-b-n-magyarorszag-kft-bekescsaba-3049432",
+    "note": ""
+   },
+   {
+    "title": "Műszaki koordinátor (épületgépészet)",
+    "location": "Székesfehérvár",
+    "level": "szakértő",
+    "posted": "2026-11-10",
+    "url": "https://www.profession.hu/allas/muszaki-koordinator-epuletgepeszeti-teruletre-szekesfehervar-b-n-magyarorszag-kft-szekesfehervar-3047361",
+    "note": ""
+   },
+   {
+    "title": "Udvaros csoportvezető",
+    "location": "Budapest IX.",
+    "level": "középvezető",
+    "posted": "2026-11-23",
+    "url": "https://www.profession.hu/allas/udvaros-csoportvezeto-ix-kerulet-b-n-magyarorszag-kft-3056667",
+    "note": ""
+   },
+   {
+    "title": "SAP Business Analyst",
+    "location": "Budapest XIII., hibrid",
+    "level": "szakértő",
+    "posted": "2026-11-16",
+    "url": "https://www.profession.hu/allas/sap-business-analyst-budapest-xiii-kerulet-b-n-magyarorszag-kft-budapest-3051412",
+    "note": ""
+   }
+  ],
+  "otherSummary": "A többi hirdetés főleg fizikai munkakör (klímaszerelő, karbantartó, takarító, kazánfűtő, vagyonőr) és back office (beszerző, könyvelő). Felsővezetői hirdetés nem található."
+ },
+ "news": [
+  {
+   "date": "2026-12-04",
+   "title": "Hegedűs Zsolt egészségügyi miniszter: sok kórházvezető elégedetlen a B+N szolgáltatásával, a kormány átalakítja a kórházi üzemeltetést",
+   "src": "s27"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Kormányhatározat: új tenderek az OKFŐ alá tartozó állami kórházak üzemeltetésére. A pénzügy- és az egészségügyi miniszter december 31-ig dolgozza ki a rendszert.",
+   "src": "s22"
+  },
+  {
+   "date": "2026-10-20",
+   "title": "A Scope három fokozattal, BB--ről B--ra minősítette le a LIWO-t, felülvizsgálat alatt",
+   "src": [
+    "s3",
+    "s18"
+   ]
+  },
+  {
+   "date": "2026-10",
+   "title": "Magyar Hang: a B+N Magyarország csak az októberi és novemberi béreket tudja fizetni, a tulajdonos felajánlotta a céget az államnak. A cég ezt cáfolta.",
+   "src": [
+    "s18",
+    "s27"
+   ]
+  },
+  {
+   "date": "2026-04-23",
+   "title": "GVH-bírság Kis-Szölgyémi Ferencnek a Bükk Optimum Kft. késve bejelentett megszerzése miatt (672 ezer Ft)",
+   "src": [
+    "s11",
+    "s12"
+   ]
+  },
+  {
+   "date": "2026-03-01",
+   "title": "Névváltás: a B+N Referencia Zrt.-ből LIWO FM Zrt. lett, tulajdonosváltás nélkül",
+   "src": [
+    "s13",
+    "s2"
+   ]
+  },
+  {
+   "date": "2025-10-01",
+   "title": "Kiválással létrejött a B+N Magyarország Kft.",
+   "src": "s28"
+  },
+  {
+   "date": "2025-02-07",
+   "title": "Megvásárolták a müncheni Köberl-csoportot",
+   "src": "s10"
+  }
+ ],
+ "state": {
+  "summary": "Kiemelten magas állami kitettség. Fő ügyfelei a KEF és az OKFŐ kórházai, a MÁV, a HÉV és a Volánbusz. Finanszírozása is részben állami: MNB NKP-kötvény és EXIM-hitel.",
+  "publicShare": {
+   "value": "Pontos arány nem nyilvános. 2023-ban a cég szerint a bevétel 60%-a volt belföldi, 2025-ben a csoport bevételének kb. harmada keletkezett devizában. A belföldi bevételen belül az állami megrendelések a meghatározók.",
+   "src": [
+    "s29",
+    "s5"
+   ],
+   "check": "egy forrás"
+  },
+  "procurements": [
+   {
+    "title": "Kórházak takarítása (KEF), 4 éves keretszerződés",
+    "client": "KEF",
+    "value": "300 Mrd Ft",
+    "period": "2020–2024",
+    "status": "lezárt / meghosszabbítva",
+    "src": "s20",
+    "check": "ellenőrzött"
+   },
+   {
+    "title": "Kórházak takarítása, 3 részes tender",
+    "client": "KEF",
+    "value": "300 Mrd Ft összérték",
+    "period": "2025-től",
+    "status": "futó; a KDB a jogorvoslatot megszüntette",
+    "src": "s21",
+    "check": "egy forrás"
+   },
+   {
+    "title": "Kórházak műszaki üzemeltetése, keretmegállapodás",
+    "client": "KEF",
+    "value": "nettó 400 Mrd Ft (81 intézmény)",
+    "period": "2023-tól",
+    "status": "futó; 3 szerződés 2027. 06. 25-ig meghosszabbítva (100 Mrd Ft-os plafon)",
+    "src": [
+     "s22",
+     "s5"
+    ],
+    "check": "ellenőrzött"
+   },
+   {
+    "title": "KEF-közbeszerzés és MÁV-megbízások néhány hét alatt",
+    "client": "KEF, MÁV",
+    "value": "106 Mrd Ft felett (ebből KEF 88 Mrd Ft)",
+    "period": "2024",
+    "status": "futó",
+    "src": "s16",
+    "check": "egy forrás"
+   },
+   {
+    "title": "KEF-épületek építése, karbantartása, üzemeltetése",
+    "client": "KEF",
+    "value": "nettó 26 Mrd Ft keret",
+    "period": "2020",
+    "status": "nem ismert",
+    "src": "s25",
+    "check": "egy forrás"
+   }
+  ],
+  "subsidies": [
+   {
+    "title": "Közvetlen állami vagy EU-támogatásról nincs adat. Állami forrás a finanszírozásban van (NKP-kötvény, EXIM-hitel).",
+    "amount": "–",
+    "date": "2026-12-04",
+    "src": [
+     "s31",
+     "s5"
+    ],
+    "check": "egy forrás"
+   }
+  ],
+  "financing": [
+   {
+    "title": "MNB Növekedési Kötvényprogram: B+N 2031/A kötvény",
+    "amount": "13,2 Mrd Ft (2021), összesen 23,2 Mrd Ft kibocsátott kötvény",
+    "date": "2021-től",
+    "src": [
+     "s30",
+     "s18"
+    ],
+    "check": "ellenőrzött"
+   },
+   {
+    "title": "EXIM-hitel a Köberl-felvásárlásra (fix kamatozású, EUR)",
+    "amount": "nem közölt",
+    "date": "2025",
+    "src": "s5",
+    "check": "egy forrás"
+   },
+   {
+    "title": "NKP-kovenáns: az MNB szabályai szerint gyorsított visszafizetés jöhet, ha a besorolás több mint 2 évig B+ alatt marad, vagy CCC-re esik",
+    "amount": "",
+    "date": "2026",
+    "src": [
+     "s3",
+     "s31"
+    ],
+    "check": "ellenőrzött"
+   }
+  ]
+ },
+ "political": {
+  "summary": "A sajtó évek óta kormányközeli cégként írja le. A 2026-os kormányváltás után a fő állami megrendelő átalakítja a rendszert. Az alábbiak forrással dokumentált tények, illetve megnevezett szereplők állításai.",
+  "items": [
+   {
+    "fact": "Az Átlátszó szerint Kis-Szölgyémi Ferenc korábban üzleti kapcsolatban állt Tombor Andrással és Simicska Lajossal.",
+    "type": "állítás",
+    "src": [
+     "s11",
+     "s27"
+    ],
+    "check": "ellenőrzött"
+   },
+   {
+    "fact": "A 444 2024-es cikke szerint a KEF egyik igazgatója korábban évekig a B+N-nél dolgozott, és a KEF-főigazgató felesége is a B+N környezetében tevékenykedik.",
+    "type": "állítás",
+    "src": [
+     "s27",
+     "s32"
+    ],
+    "check": "ellenőrzött"
+   },
+   {
+    "fact": "Magyar Péter, akkor ellenzéki politikus, 2025 februárjában az Orbán-rendszer takarítójának nevezte Kis-Szölgyémi Ferencet.",
+    "type": "állítás",
+    "src": "s33",
+    "check": "egy forrás"
+   },
+   {
+    "fact": "Hegedűs Zsolt egészségügyi miniszter 2026 decemberében Pintér Sándor korábbi üzleti köréhez kötötte a céget.",
+    "type": "állítás",
+    "src": "s27",
+    "check": "egy forrás"
+   },
+   {
+    "fact": "A hvg szerint a GVH egyik közgazdásza azt mondta, hogy felsőbb utasításra leállítottak egy, Kis-Szölgyémi egyik cégét érintő vizsgálatot.",
+    "type": "állítás",
+    "src": "s12",
+    "check": "egy forrás"
+   },
+   {
+    "fact": "A cég a 2026-os nehézségeket az új minisztériumok felállásával és a KEF átszervezésével járó lassulásnak tulajdonítja. Közlése szerint a béreket mindig időben fizették.",
+    "type": "cég álláspontja",
+    "src": [
+     "s27",
+     "s18"
+    ],
+    "check": "ellenőrzött"
+   }
+  ],
+  "proceedings": [
+   {
+    "fact": "GVH: 672 ezer Ft bírság a Bükk Optimum Kft. feletti irányításszerzés késedelmes (12 nap) bejelentéséért. A GVH szerint a fúzió versenyjogilag ártalmatlan volt.",
+    "src": [
+     "s11",
+     "s12"
+    ],
+    "check": "ellenőrzött"
+   },
+   {
+    "fact": "Közbeszerzési Döntőbizottság: a 2025-ös kórháztakarítási tender elleni jogorvoslatot megszüntette, a B+N nyert.",
+    "src": "s21",
+    "check": "egy forrás"
+   }
+  ],
+  "policy": [
+   {
+    "fact": "Új tenderek az állami kórházak üzemeltetésére. A cél a verseny növelése, a működési és finanszírozási modellről december 31-ig kell dönteni.",
+    "src": "s22",
+    "check": "ellenőrzött"
+   },
+   {
+    "fact": "A kormány 2026 májusától felülvizsgálja a 2022. 05. 24. és 2026. 05. 12. között kötött állami beruházási szerződéseket.",
+    "src": [
+     "s34",
+     "s35"
+    ],
+    "check": "ellenőrzött"
+   },
+   {
+    "fact": "Szigorodik a magántőkealapok tényleges tulajdonosainak nyilvánossága (2026. évi LXVIII. tv.). A LIWO részvényesei közt három magántőkealap van, a végső tulajdonost a cég megnevezi.",
+    "src": [
+     "s36",
+     "s5"
+    ],
+    "check": "ellenőrzött"
+   },
+   {
+    "fact": "A vendégmunkás-szabályozás felülvizsgálata érinti a csoport stratégiáját, amely CEE-munkaerőt vinne Németországba, és a hazai munkaerő-ellátást is.",
+    "src": [
+     "s34",
+     "s5"
+    ],
+    "check": "egy forrás"
+   }
+  ]
+ },
+ "risk": {
+  "rating": {
+   "value": "Scope: B- issuer és senior unsecured (2026. 10. 20.), felülvizsgálat alatt, további leminősítés lehetséges. Ok: likviditási nyomás a késedelmes kormányzati kifizetések miatt. A felülvizsgálat napjáig 12,7 Mrd Ft érkezett a kormánytól.",
+   "src": [
+    "s3",
+    "s18",
+    "s31"
+   ]
+  },
+  "scores": [
+   {
+    "dim": "Állami bevételfüggés",
+    "score": 5,
+    "why": "Fő megrendelői a kórházak (KEF/OKFŐ), a MÁV, a HÉV és a Volánbusz, százmilliárdos keretekkel."
+   },
+   {
+    "dim": "Politikai kitettség",
+    "score": 5,
+    "why": "A sajtó és a jelenlegi kormány tagjai a korábbi kormányhoz kötik. Dokumentált személyes szálak a KEF-hez."
+   },
+   {
+    "dim": "Kormányzati intézkedések, szerződéses kockázat",
+    "score": 5,
+    "why": "Új kórházi tenderek jönnek, a meghosszabbított szerződések 2027. 06. 25-ig futnak."
+   },
+   {
+    "dim": "Pénzügyi stabilitás, likviditás",
+    "score": 5,
+    "why": "Scope B-, felülvizsgálat alatt; állami kifizetések késése; NKP-kovenáns kockázata; a nettó adósság 2025-ben megnégyszereződött."
+   },
+   {
+    "dim": "Tulajdonosi stabilitás",
+    "score": 3,
+    "why": "Egy végső tulajdonos, magántőkealapokon keresztül. Sajtóhír szerint felajánlotta a céget az államnak, ezt a cég cáfolta."
+   },
+   {
+    "dim": "Ügyfél- és ágazati koncentráció",
+    "score": 4,
+    "why": "A magyar kórházi szerződések súlya nagy. A külföldi bevétel (kb. 1/3) mérsékli."
+   }
+  ],
+  "overall": "Magas politikai és állami kockázat. A magyar működés jövője az új kórházi tenderektől és az állami kifizetések rendeződésétől függ, a külföldi üzletág stabilabb.",
+  "forJobSeeker": "A magyar egység (B+N Magyarország) átszervezése és szerződésvesztése az adatok alapján valószínű, ezért ott a vezetői pozíció 2027 közepéig bizonytalan. A külföldi leányok, például a Köberl, más kockázati profilúak; a csoport mérete miatt regionális vezetői szerep is szóba jöhet.",
+  "method": "Claude értékelése a hivatkozott forrásokból, nem tényállítás."
+ },
+ "checks": [
+  {
+   "item": "Névváltás B+N → LIWO (2026. 03. 01.)",
+   "result": "ellenőrzött",
+   "detail": "Cégcontrol, a vezetőségi jelentés, a Scope és a LIWO honlapja egyezik."
+  },
+  {
+   "item": "Konszolidált árbevétel 2024–2025 (302,3 / 368,5 Mrd Ft)",
+   "result": "egy forrás",
+   "detail": "A csoport angol nyelvű üzleti jelentéséből. Az EBITDA (kb. 82 M EUR) a magyar vezetőségi jelentéssel egyezik."
+  },
+  {
+   "item": "Anyavállalati árbevétel 2022 (127 Mrd Ft)",
+   "result": "ellenőrzött",
+   "detail": "Az egyedi IFRS-kimutatás és a hvg (Opten) egyezik."
+  },
+  {
+   "item": "Tulajdonosok (Singulium I–III, LSHF, végső tulajdonos)",
+   "result": "ellenőrzött",
+   "detail": "A vezetőségi jelentés és a CompanyWall (LSHF tulajdonosai) egyezik."
+  },
+  {
+   "item": "Scope-leminősítés (B-, 2026. 10. 20.)",
+   "result": "ellenőrzött",
+   "detail": "A Scope-közlemény, az MNB NKP-lista és a Privátbankár egyezik."
+  },
+  {
+   "item": "Bérfizetési nehézség, eladási ajánlat az államnak",
+   "result": "állítás",
+   "detail": "A Magyar Hang értesülése, a Privátbankár és a 444 idézi. A cég cáfolta."
+  },
+  {
+   "item": "Kórházi keretek (300 és 400 Mrd Ft)",
+   "result": "ellenőrzött",
+   "detail": "A Telex, az Átlátszó, a hvg és a Portfolio (24.hu-ra hivatkozva) egyezik."
+  },
+  {
+   "item": "Új kórházi tenderek (2026. 12.)",
+   "result": "ellenőrzött",
+   "detail": "A Portfolio (Magyar Közlöny) és a 444 egyezik. A határozat száma még nincs rögzítve."
+  },
+  {
+   "item": "Politikai kapcsolatok",
+   "result": "állítás",
+   "detail": "Csak a forrással megnevezett állítások szerepelnek, saját következtetés nélkül."
+  },
+  {
+   "item": "Létszámadatok",
+   "result": "ellentmondó",
+   "detail": "2022: 11 566 fő (Opten), 2023: 16 194 fő (Statista), 2025: csoport kb. 30 000 fő, Magyarország közel 16 000 fő. Eltérő kör és időpont."
+  },
+  {
+   "item": "Hivatkozott források elérhetősége",
+   "result": "ellenőrzött",
+   "detail": "Mindegyik forrás megnyitva 2026. 12. 04-én. A Scope teljes szövege csak részben volt olvasható, a fő állítások a keresőtalálatból és a Privátbankárból származnak."
+  }
+ ],
+ "myNotes": "2026-12-04: a korábbi kizárást feloldottad. A kórházi üzemeltetés újratenderezése (2027) piaci lehetőség az FM-szolgáltatóknak, és vezetői igényt teremthet.",
+ "sources": {
+  "s1": {
+   "title": "Cégcontrol – LIWO FM Zrt.",
+   "url": "https://cegcontrol.hu/ceg/b-n-referencia-zrt-23480874/"
+  },
+  "s2": {
+   "title": "LIWO FM Group Business Report 2025 (2026. 04. 30.)",
+   "url": "https://cdn.prod.website-files.com/699c70b867769d7dc735c296/6a8d9a5994abdf012610c6bd_LIWO_FM_Group_Business_Report_2025_20260430.pdf"
+  },
+  "s3": {
+   "title": "Scope: downgrades LIWO FM Zrt. to B- (2026. 10. 20.)",
+   "url": "https://scoperatings.com/announcements/rating-announcement/EN/181188"
+  },
+  "s4": {
+   "title": "CompanyWall – B + N Referencia Zrt. (régi adatlap)",
+   "url": "https://www.companywall.hu/v%C3%A1llalat/b--n-referencia-zrt/MMB50Kfq"
+  },
+  "s5": {
+   "title": "LIWO: Konszolidált vezetőségi jelentés 2025 (BÉT)",
+   "url": "https://bse.hu/newkibdata/129455580/Vezeto%CC%8Bse%CC%81gi%20jelente%CC%81s_20251231_final.pdf"
+  },
+  "s6": {
+   "title": "CompanyWall – LSHF Hungary Kft.",
+   "url": "https://www.companywall.hu/v%C3%A1llalat/lshf-hungary-kft/MMHw27Hq"
+  },
+  "s7": {
+   "title": "Xpatloop: B+N becomes LIWO Group (2026. 03.)",
+   "url": "https://xpatloop.com/channels/2026/specials/hungarys-b-plus-n-rebranding-to-liwo-group.html"
+  },
+  "s8": {
+   "title": "LIWO FM Group – konszolidált számok és leányvállalatok (2025)",
+   "url": "https://cdn.prod.website-files.com/699c70b867769d7dc735c296/6a8d9a5994abdf012610c6bd_LIWO_FM_Group_Business_Report_2025_20260430.pdf"
+  },
+  "s9": {
+   "title": "CompanyWall – B+N Referencia Security Kft.",
+   "url": "https://www.companywall.hu/v%C3%A1llalat/bn-referencia-security-kft/MMB1CN4C"
+  },
+  "s10": {
+   "title": "Economx: A B+N megvette a Köberl-csoportot (2025. 02. 13.)",
+   "url": "https://www.economx.hu/belfold/2025/02/13/koberl-rn-referencia-felvasarlas-tulajdonosresz-804282/"
+  },
+  "s11": {
+   "title": "Telex: A versenyhivatal pénzbírságot szabott ki (2026. 04. 23.)",
+   "url": "https://telex.hu/gazdasag/2026/04/23/gvh-ner-takaritocsaszara-buntetes"
+  },
+  "s12": {
+   "title": "hvg: GVH-bírság, Bükk Optimum (2026. 04. 23.)",
+   "url": "https://hvg.hu/kkv/20260423_kis-szolgyemi-gvh-birsag-fuzio-bejelentes-bukk-optimum"
+  },
+  "s13": {
+   "title": "LIWO Group – Rólunk",
+   "url": "https://liwofm.com/liwo-group"
+  },
+  "s14": {
+   "title": "Privátbankár: Súlyos problémákat talált a hitelminősítő (2026. 10.)",
+   "url": "https://privatbankar.hu/cikkek/kotveny/sulyos-problemakat-talalt-a-hitelminosito-az-egyik-leggazdagabb-ner-es-vallalkozasanal-.html"
+  },
+  "s15": {
+   "title": "B+N Referencia Zrt. egyedi IFRS pénzügyi kimutatások 2023",
+   "url": "https://bplusn.hu/wp-content/uploads/2024/05/EU-altal-befogadott-Nemzetkozi-Penzugyi-Beszamolasi-Standardok-szerint-keszitett-Egyedi-Penzugyi-Kimutatasok_2023.pdf"
+  },
+  "s16": {
+   "title": "hvg: Néhány hét alatt 106 milliárdnyi közbeszerzés (2024. 03.)",
+   "url": "https://hvg.hu/kkv/20240326_b-n-referencia-zrt-takaritas-kef-kozbeszerzes"
+  },
+  "s17": {
+   "title": "Statista: legnagyobb magyar magánmunkáltatók (2023)",
+   "url": "https://www.statista.com/statistics/1376679/video-production-software-market-size-global-forecast"
+  },
+  "s18": {
+   "title": "Privátbankár/Mfor: Scope-leminősítés részletei (2026. 10.)",
+   "url": "https://privatbankar.hu/cikkek/kotveny/sulyos-problemakat-talalt-a-hitelminosito-az-egyik-leggazdagabb-ner-es-vallalkozasanal-.html"
+  },
+  "s19": {
+   "title": "SAP: LIWO FM ügyféltörténet",
+   "url": "https://www.sap.com/mena/asset/dynamic/2026/03/fe04eb16-447f-0010-bca6-c68f7e60039b.html"
+  },
+  "s20": {
+   "title": "Telex: 480 milliárdnyi állami megrendelés egy év alatt (2021. 11.)",
+   "url": "https://telex.hu/g7/kozelet/2021/11/18/a-takaritoceg-amely-egy-ev-alatt-kozel-480-milliard-forintnyi-allami-megrendelest-kapott"
+  },
+  "s21": {
+   "title": "Átlátszó: a B+N nyerte a 300 milliárdos kórházi tendert (2025. 04.)",
+   "url": "https://atlatszo.hu/kozpenz/2025/04/04/hiaba-tamadtak-meg-korhazak-takaritasarol-szolo-300-milliardos-tendert-a-bn-zrt-nyert/"
+  },
+  "s22": {
+   "title": "Portfolio: Új tenderek jönnek az állami kórházak üzemeltetésére (2026. 12. 02.)",
+   "url": "https://www.portfolio.hu/uzlet/20261202/uj-tenderek-jonnek-az-allami-korhazak-uzemeltetesere-880890"
+  },
+  "s23": {
+   "title": "Telex: kapcsolatok a KEF-hez, MÁV-takarítás (2024. 05.)",
+   "url": "https://telex.hu/gazdasag/2024/05/21/b-n-referencia-zrt-kozbeszerzesi-es-ellatasi-foigazgatosag-szemelyes-szalak"
+  },
+  "s24": {
+   "title": "Portfolio – B+N Referencia címke (HÉV, OOI)",
+   "url": "https://www.portfolio.hu/cimke/B+N%20Referencia%20Zrt."
+  },
+  "s25": {
+   "title": "Privátbankár: Milliárdos tiszta haszon (2020)",
+   "url": "https://privatbankar.hu/cikkek/makro/milliardos-tiszta-haszon-az-allam-utan-takaritani.html"
+  },
+  "s26": {
+   "title": "profession.hu – B+N Magyarország Kft. állások",
+   "url": "https://www.profession.hu/allasok/1,0,0,b%2Bn%20magyarorsz%C3%A1g"
+  },
+  "s27": {
+   "title": "444: Elégedetlenek a kórházvezetők, átalakítja a rendszert a kormány (2026. 12. 04.)",
+   "url": "https://444.hu/2026/12/04/elegedetlenek-a-korhazvezetok-a-ner-sok-szaz-milliardos-kozbeszerzeseket-szerzo-takaritocegevel-atalakitja-a-rendszert-a-kormany"
+  },
+  "s28": {
+   "title": "Economx: Új leányvállalatba szervezi magyar tevékenységét a B+N (2025. 09.)",
+   "url": "https://www.economx.hu/magyar-gazdasag/2025/09/23/b-n-referencia-zrt-takaritas-holding-back-office-multik-816568/"
+  },
+  "s29": {
+   "title": "BÉT50: Kiugró siker az FM szektorban – B+N (2023)",
+   "url": "https://www.bet.hu/Kibocsatok/bet50/2023/bet50-vallalatok/kiugro-siker-az-fm-szektorban-bn-referencia-zrt"
+  },
+  "s30": {
+   "title": "BÉT: B+N 2031/A kötvény adatai",
+   "url": "https://bet.hu/newkibdata/128610312/BN2031_XBOND_20210920_EN.pdf"
+  },
+  "s31": {
+   "title": "MNB – Növekedési Kötvényprogram, minősítések listája",
+   "url": "https://www.mnb.hu/monetaris-politika/novekedesi-kotvenyprogram-nkp"
+  },
+  "s32": {
+   "title": "Átlátszó: Kormányközeli cégek a kórházakban, KEF (2024. 08.)",
+   "url": "https://atlatszo.hu/kozpenz/2024/08/29/kormanykozeli-cegek-vedik-es-uzemeltetik-a-korhazakat-a-kef-egyengeti-nekik-az-utat/"
+  },
+  "s33": {
+   "title": "Kontroll: GVH-bírság, Magyar Péter 2025-ös kijelentése (2026. 04. 24.)",
+   "url": "https://kontroll.hu/cikk/belfold/2026/04/24/a-gvh-672-ezer-forintos-buentetest-szabott-ki-a-ner-kedvenc-takaritocegere"
+  },
+  "s34": {
+   "title": "Index: Felülvizsgálati hullámról döntött a Tisza-kormány (2026. 05. 19.)",
+   "url": "https://index.hu/belfold/2026/05/19/torveny-kormany-vizsgalat-magyar-kozlony-egeszsegugy-igazsagugy-mtva-beruhazas-paks-vendegmunkas/"
+  },
+  "s35": {
+   "title": "Privátbankár: Megjelentek a felülvizsgálati határozatok (2026. 05.)",
+   "url": "https://privatbankar.hu/cikkek/kozerdeku/megjelent-a-rendelet-ezeket-a-szervezeteket-es-ugyeket-vizsgaljak-felul-magyar-peterek.html"
+  },
+  "s36": {
+   "title": "2026. évi LXVIII. törvény (zártkörű tőkealapok átláthatósága)",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2026-68-00-00"
+  },
+  "s37": {
+   "title": "Xpatloop – LIWO Group Hungary",
+   "url": "https://xpatloop.com/channels/2026/specials/liwo-group-hungary-scaled-from-a-family-home-to-a-regional-giant.html"
+  },
+  "s38": {
+   "title": "Portfolio – Property Investment Forum 2026 program",
+   "url": "https://www.portfolio.hu/en/events/conference-property/property-investment-forum-2026/2034/program"
+  },
+  "s39": {
+   "title": "444 – Semmelweis-rend",
+   "url": "https://444.hu/2026/05/01/lex-guriga-utan-jon-a-semmelweis-rend-az-o-dolguk-lesz-hogy-mindig-legyen-wc-papir-es-szappan-a-korhazakban"
+  }
+ },
+ "goodToKnow": [
+  {
+   "date": "2026-03-04",
+   "kind": "hír",
+   "text": "A B+N Csoport LIWO Group néven folytatja; 9 országban, közel 30 000 fővel, kb. 21 000 helyszínen.",
+   "check": "egy forrás",
+   "src": [
+    "s7"
+   ]
+  },
+  {
+   "date": "2026",
+   "kind": "háttér",
+   "text": "Magyarországon kb. 16 000 munkavállaló.",
+   "check": "egy forrás",
+   "src": [
+    "s37"
+   ]
+  },
+  {
+   "date": "2026",
+   "kind": "háttér",
+   "text": "Kapcsolat: Kokas János, Head of Hard FM Hungary (Portfolio Property Investment Forum 2026 előadó).",
+   "check": "egy forrás",
+   "src": [
+    "s38"
+   ]
+  },
+  {
+   "date": "2026-05-01",
+   "kind": "háttér",
+   "text": "Az új egészségügyi miniszter, Hegedűs Zsolt Semmelweis-rendet hozott létre a kórházi fertőzések visszaszorítására, a takarításért felelősöket is bevonva. A kórházi takarítás így politikailag figyelt terület (Claude értékelése, nem a LIWO-ról szóló hír).",
+   "check": "egy forrás",
+   "src": [
+    "s39"
+   ]
+  }
+ ]
+}
